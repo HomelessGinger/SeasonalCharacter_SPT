@@ -1,0 +1,18 @@
+{
+  // Kord Breach, the season that comes with the game. false leaves only the ones in the seasons folder.
+  "builtInSeason": true,
+
+  // Season-wide modifiers. Each can be switched off while creating a character. Set one to false here to remove it completely.
+  "commonModifiers": {
+    "No Insurance": true,
+    "Handyman": true,
+    "Seasoned PMCs": true,
+    "No FiR for Hideout": true
+  },
+
+  // Lucky, Unlucky, Armor Shortage and Black Division only ever did anything on the official servers.
+  "hideModifiersWithNoEffect": true,
+
+  // Weekly payment from the Street Tax modifier.
+  "streetTaxRoubles": 100000
+}

@@ -1,0 +1,102 @@
+using BepInEx;
+using BepInEx.Logging;
+using BepInEx.Unity.IL2CPP;
+using EFT;
+using EFT.UI;
+using HarmonyLib;
+
+namespace SeasonalCharacter;
+
+/// <summary>
+/// The game applies season modifiers to any character that has them, and has finished screens for choosing and viewing them.
+/// It only hides those screens outside the PvP season, so this opens them for PvE.
+/// </summary>
+[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.0.0")]
+public sealed class Plugin : BasePlugin
+{
+    internal static new ManualLogSource Log = null!;
+
+    public override void Load()
+    {
+        Log = base.Log;
+        var harmony = new Harmony("com.homelessginger.seasonalcharacter");
+        // The end patch goes first: without it, the start patch must not run.
+        if (Patch(harmony, "character creation (end)", typeof(PickerEnd))) Patch(harmony, "character creation", typeof(PickerStart));
+        // Switching a modifier off only counts if it's also sent, so the cards stay as they were when that part can't work.
+        if (Patch(harmony, "saving your picks", typeof(CreatePatch)) && Patch(harmony, "switching off common modifiers", typeof(CommonCardPatch)))
+            Patch(harmony, "common modifiers text", typeof(CommonTextPatch));
+        Patch(harmony, "Modifiers tab", typeof(TabPatch));
+    }
+
+    private static bool Patch(Harmony harmony, string what, Type patch)
+    {
+        try { harmony.CreateClassProcessor(patch).Patch(); Log.LogInfo($"{what}: ready"); return true; }
+        catch (Exception e) { Log.LogError($"{what}: this game version changed something the mod needs. {e}"); return false; }
+    }
+}
+
+/// <summary>Makes a session look like the PvP season for the moment in which a screen decides what to show.</summary>
+internal static class SeasonView
+{
+    private static GameModeDescriptor? _mode;
+    private static EGameMode _was;
+
+    public static void Begin(IClientSession? session)
+    {
+        End();
+        var mode = session?.GameModeDescriptor;
+        if (mode is null || mode.GameMode == EGameMode.PvpSeason) return;
+        (_mode, _was) = (mode, mode.GameMode);
+        mode._GameMode_k__BackingField = EGameMode.PvpSeason;
+    }
+
+    public static void End()
+    {
+        if (_mode is not null) _mode._GameMode_k__BackingField = _was;
+        _mode = null;
+    }
+}
+
+// Character creation decides which pages it has in AccountSideSelectionScreen<,>.IsSeasonalPerksEnabled. That class is generic and
+// the game runs a compiled copy of it that Harmony doesn't reach, so these hook the plain methods just before and just after it.
+[HarmonyPatch(typeof(EftAccountSideSelectionScreen.EftAccountSideSelectionScreenController), MethodType.Constructor,
+    typeof(Profile), typeof(Profile), typeof(CreateProfileOperation.PreliminaryProfileData), typeof(IClientSession), typeof(bool), typeof(string))]
+internal static class PickerStart
+{
+    private static void Postfix(IClientSession session)
+    {
+        CommonToggles.Off.Clear();
+        SeasonView.Begin(session);
+    }
+}
+
+[HarmonyPatch(typeof(SideSelectionState), nameof(SideSelectionState.Init))]
+internal static class PickerEnd
+{
+    private static void Prefix() => SeasonView.End();
+}
+
+/// <summary>The request that creates the character leaves the picks out unless this is a season. It is built before the first await.</summary>
+[HarmonyPatch(typeof(CreateProfileOperation), nameof(CreateProfileOperation.CreateProfile))]
+internal static class CreatePatch
+{
+    private static void Prefix(CreateProfileOperation __instance, CreateProfileOperation.PreliminaryProfileData preliminaryProfile)
+    {
+        // A common modifier among the picks tells the server half to leave it out.
+        foreach (var id in CommonToggles.Off) preliminaryProfile.SelectedPerkIds.Add(new MongoID(id));
+        SeasonView.Begin(__instance._session?.Cast<IClientSession>());
+    }
+    private static void Finalizer() => SeasonView.End();
+}
+
+/// <summary>The character's Skills screen asks once, while opening, whether this is a season.</summary>
+[HarmonyPatch(typeof(SkillsAndMasteringScreen), nameof(SkillsAndMasteringScreen.Show))]
+internal static class TabPatch
+{
+    private static void Prefix(Profile profile, IEftSession session)
+    {
+        if (profile?.Perks is not null) SeasonView.Begin(session?.Cast<IClientSession>());
+    }
+
+    private static void Finalizer() => SeasonView.End();
+}
