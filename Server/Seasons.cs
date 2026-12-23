@@ -22,7 +22,7 @@ namespace SeasonalCharacter.Server;
 /// when that file is missing or has a mistake in it.
 /// </summary>
 [Injectable(InjectionType.Singleton)]
-public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, ImageRouter images, ImageRouterService imageRoutes, TemplateTable templates, JsonUtil json, ISptLogger<SeasonFiles> logger)
+public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, ImageRouter images, ImageRouterService imageRoutes, TemplateTable templates, MapSpawns spawns, Shortage shortage, JsonUtil json, ISptLogger<SeasonFiles> logger)
 {
     private const string ImageBase = "/files/seasonal-perks/";
     private static readonly JsonDocumentOptions Lenient = new() { CommentHandling = JsonCommentHandling.Skip, AllowTrailingCommas = true };
@@ -70,15 +70,45 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
 
     private sealed class Problem(string message) : Exception(message);
 
-    public void Load(string folder, IReadOnlyDictionary<string, string> english)
+    /// <summary>Effects done by this mod's own code. They don't need to be listed under "codeEffects".</summary>
+    private static readonly string[] Own = [MapSpawns.Extra, MapSpawns.Swap, Shortage.Id];
+
+    private static readonly string Folder = System.IO.Path.Combine(System.IO.Path.GetDirectoryName(typeof(SeasonFiles).Assembly.Location)!, "seasons");
+    private List<(string Name, JsonObject Root)>? _seasons;
+
+    /// <summary>The files in the order they count. The game's own season goes first, so the player's files can replace parts of it.</summary>
+    private List<(string Name, JsonObject Root)> Seasons()
     {
-        if (!Directory.Exists(folder)) return;
+        if (_seasons is not null) return _seasons;
         var seasons = new List<(string Name, JsonObject Root)>();
-        foreach (var file in Directory.GetFiles(folder, "*.json").Order(StringComparer.OrdinalIgnoreCase))
+        if (!Directory.Exists(Folder)) return _seasons = seasons;
+        foreach (var file in Directory.GetFiles(Folder, "*.json").Order(StringComparer.OrdinalIgnoreCase))
             Try(System.IO.Path.GetFileName(file), () => seasons.Add((System.IO.Path.GetFileName(file),
                 JsonNode.Parse(File.ReadAllText(file), documentOptions: Lenient) as JsonObject ?? throw new Problem("it should start with { and hold \"common\" and \"personal\" lists."))));
-        // The game's own season goes first, so the player's files can replace parts of it.
-        foreach (var (name, root) in seasons.OrderBy(s => IsBuiltIn(s.Root) ? 0 : 1)) Try(name, () => LoadSeason(System.IO.Path.GetFileNameWithoutExtension(name), root, System.IO.Path.Combine(folder, "images")));
+        return _seasons = seasons.OrderBy(s => IsBuiltIn(s.Root) ? 0 : 1).ToList();
+    }
+
+    /// <summary>One kind of effect, straight from the files, for what has to happen before Load. Mistakes are skipped here, since Load reports them.</summary>
+    public List<(string Modifier, JsonObject Effect)> Early(string effectId)
+    {
+        var found = new Dictionary<string, List<JsonObject>>();
+        foreach (var (name, root) in Seasons())
+            foreach (var node in new[] { "common", "personal" }.SelectMany(type => root[type] as JsonArray ?? []))
+                try
+                {
+                    var on = root["enabled"]?.GetValue<bool>() != false;
+                    if (node is not JsonObject modifier || !on && !IsBuiltIn(root)) continue;
+                    var id = IdOf(modifier, root["season"]?.GetValue<string>() ?? System.IO.Path.GetFileNameWithoutExtension(name));
+                    found[id] = !on || modifier["enabled"]?.GetValue<bool>() == false ? []
+                        : (modifier["effects"] as JsonArray ?? []).OfType<JsonObject>().Where(e => e["effectId"]?.GetValue<string>() == effectId).ToList();
+                }
+                catch (Exception e) when (e is InvalidOperationException or FormatException or Problem) { }
+        return found.SelectMany(m => m.Value.Select(e => (m.Key, e))).ToList();
+    }
+
+    public void Load(IReadOnlyDictionary<string, string> english)
+    {
+        foreach (var (name, root) in Seasons()) Try(name, () => LoadSeason(System.IO.Path.GetFileNameWithoutExtension(name), root, System.IO.Path.Combine(Folder, "images")));
 
         // Text that wasn't changed stays the game's own, which is translated.
         foreach (var key in _text.Keys.Where(k => english.GetValueOrDefault(k) == _text[k]).ToList()) _text.Remove(key);
@@ -105,6 +135,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
 
         var byCode = (root["codeEffects"] as JsonArray ?? []).Select(x => x!.GetValue<string>()).ToHashSet();
         if (byCode.FirstOrDefault(Effects.ContainsKey) is { } taken) throw new Problem($"\"codeEffects\" lists \"{taken}\", which the game already has. Pick another ID.");
+        byCode.UnionWith(Own);
 
         var added = new List<(SeasonalPerk Perk, List<string> Conflicts)>();
         foreach (var type in new[] { "common", "personal" })
@@ -177,6 +208,8 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
             throw new Problem("it needs \"points\": above 0 for a drawback, below 0 for a benefit.");
 
         var undo = o["canUndo"]?.GetValue<bool>(); o.Remove("canUndo");
+        var existing = o["addToExisting"]?.GetValue<bool>(); o.Remove("addToExisting");
+        if (existing is not null && type != "common") throw new Problem("\"addToExisting\" only works for common modifiers.");
         var mail = o["mail"] as JsonObject; o.Remove("mail");
         var conflicts = (o["conflictsWith"] as JsonArray ?? []).Select(x => x!.GetValue<string>()).ToList(); o.Remove("conflictsWith");
         o["mutuallyExclusiveSeasonalPerkIds"] ??= new JsonArray();
@@ -187,6 +220,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
             var effect = effects[i] as JsonObject ?? throw new Problem("an effect isn't a { } block");
             if (effect["effectId"]?.GetValue<string>() is { } effectId && byCode.Contains(effectId))
             {
+                if (Own.Contains(effectId) && (effectId == Shortage.Id ? shortage.Problem(effect) : spawns.Problem(effect)) is { } wrong) throw new Problem(wrong);
                 code.Add(effect);
                 effects[i] = new JsonObject { ["effectId"] = "stub" };
             }
@@ -197,6 +231,8 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (mail is not null) foreach (var letter in letters) data.Mail[letter] = ReadMail(mail);
         data.CanUndo.Remove(id);
         if (undo is { } can) data.CanUndo[id] = can;
+        data.AddToExisting.Remove(id);
+        if (existing is { } give) data.AddToExisting[id] = give;
         data.CodeEffects.Remove(id); // this modifier may replace one with the same ID
         if (code.Count > 0) data.CodeEffects[id] = code;
         if (name is not null) _text[$"{id} name"] = name;

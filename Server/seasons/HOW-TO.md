@@ -10,7 +10,7 @@ A mistake in one modifier only leaves out that one. The server window says which
 - `"enabled": false` hides a modifier. At the top of the file it hides all of them. Characters that have a hidden modifier keep it, but its effect stops until it's back.
 - Conflicts are written at both modifiers. To remove one, delete the name from both.
 - If you change what a modifier does, change its `description` too. Text you leave as it is stays translated in other languages.
-- If the file is missing or can't be read, the modifiers go back to how the game has them, including the four that do nothing.
+- If the file is missing or can't be read, the modifiers go back to how the game has them, including the ones that do nothing.
 
 ## Bringing over a new season
 
@@ -33,6 +33,7 @@ If the new season has an effect this version of the game doesn't know, modifiers
 | `effects` | What it does. See below. |
 | `enabled` | `false` hides it. |
 | `canUndo` | Whether a player who turned on `Allow editing` can remove it from a character again. `false` makes it permanent. If you leave it out, a modifier can be removed unless it sends one-time mail or its add-on can't undo it. |
+| `addToExisting` | Common ones only. `true` gives it, once, to characters that have modifiers but were made before this one was there. `false` takes it off those again, and they won't get it a second time. |
 | `conflictsWith` | Names or IDs of modifiers that can't be picked together with it. |
 | `image` | File name in `images`. Existing ones are 272×272 white on transparent PNGs. |
 | `mail` | For `scheduled_mail`: `text`, `items` (item ID and amount) and `"once": true` for a single delivery. |
@@ -63,9 +64,34 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `scheduled_mail` | `periodUnixSeconds` (604800 is a week), plus a `mail` block |
 | `insurance_disabled`, `flea_market_npc_only`, `fresh_wounds_until_raid_end` | nothing |
 | `hideout_fir` | `"mode": "not_require"` |
+| `extra_spawns` | `bot`, `maps` (a chance from 0 to 100 for each). Optional: `escorts` (how many others come along, such as `3`, or `"1,2,2"` to pick one of these), `zones`, `time` in seconds (leave it out to have them there from the start) |
+| `swap_spawns` | `from`, `to` (kinds of bots), `maps` (a list) |
+| `trader_shortage` | `traderId`, `offers` (a list, see below) |
 | `stub` | nothing, and does nothing |
 
 For the longer ones (`itemFilter`, `subEffects`), copy from a modifier in `Kord Breach.json`.
+
+### Bots on maps
+
+`extra_spawns` and `swap_spawns` only count in raids of characters with the modifier. This one adds Killa to Interchange and Customs:
+
+`{ "effectId": "extra_spawns", "bot": "bossKilla", "maps": { "interchange": 50, "bigmap": 25 } }`
+
+- Maps: `bigmap` (Customs), `factory4_day`, `factory4_night`, `interchange`, `laboratory`, `lighthouse`, `rezervbase` (Reserve), `sandbox` (Ground Zero), `sandbox_high` (Ground Zero, level 21 and up), `shoreline`, `tarkovstreets`, `woods`.
+- Bots: the names the game uses, with the same capitals. For example `bossKilla`, `bossTagilla`, `pmcBot` (Raiders), `exUsec` (Rogues), `pmcBotBlackDiv` (Black Division).
+- `pmcBotBlackDivSeason` is the season's Black Division. The game only has places for them on Woods, Shoreline, Streets and Ground Zero (level 21 and up). On other maps you get the usual Black Division instead.
+- Extra bots come on top of what the map already has, and the chance is rolled separately.
+
+### Offers a trader doesn't have
+
+`trader_shortage` takes offers away from one trader, for characters with the modifier. Use one effect for each trader. This one stops Prapor from selling a plate for money at loyalty level 4:
+
+`{ "effectId": "trader_shortage", "traderId": "54cb50c76803fa8b248b4571", "offers": [ { "item": "656f664200d62bcd2e024077", "pay": "cash", "level": 4 } ] }`
+
+- Only `item` is needed. Leave out the rest to take away every offer of that item from the trader.
+- `pay` is `"cash"` or `"barter"`, `level` is the loyalty level, and `plates` is `true` or `false` for armor that comes with or without plates in it.
+- Every trader's ID is in Armor Shortage in `Kord Breach.json`, except Therapist (`54cb57776803fa99248b456e`) and Jaeger (`5c0647fdd443bc2504c2d371`). It doesn't work on Fence.
+- Offers from other players on the flea market stay.
 
 ## Effects that need code
 

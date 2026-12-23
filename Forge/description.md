@@ -5,7 +5,8 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 ## What you get
 
 - **30+ personal modifiers from Season 1 (Kord Breach).** Take drawbacks to earn points and spend them on benefits. For example, Hemophilia (+2) and Incompetent (+10) pay for Kappa Protocol (-12).
-- **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character.
+- **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs, Armor Shortage, Black Division and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character.
+- **Black Division, like in the season.** Squads of four can be on Woods, Shoreline, Streets and Ground Zero (level 21+), and they replace the Raiders in The Lab. How often and where is up to you.
 - **The Modifiers tab** in Character > Skills, showing what your character has.
 - **An optional Edit button** on that tab, to change the modifiers of a character you already have. Off by default.
 - **Everything can be changed.** Hide or rebalance any built-in modifier in one JSON file.
@@ -24,7 +25,9 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 3. Start the server. It should say `[Seasonal Character] ready`.
 4. Start the game with a new profile, choose **PvE Zone** and create your character. The PvP Season card stays locked, which is normal. The modifier pages come after choosing your appearance.
 
-Characters you already have keep working and stay as they are, with an empty Modifiers tab. To give them modifiers, turn on `Allow editing` (see Settings).
+Characters you already have keep working and stay as they are. To give them modifiers, turn on `Allow editing` (see Settings).
+
+Updating from 1.0.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. The first time the server starts, characters you made with 1.0.0 get Black Division and Armor Shortage, which should have been in it from the start. If you don't want them, open `SPT_Runtime/user/mods/SeasonalCharacter/seasons/Kord Breach.json`, set `addToExisting` to `false` at both (or only one) and restart the server and the game. They're then taken off those characters again, and later updates won't bring them back. Characters without any modifiers stay as they are.
 
 ## Settings
 
@@ -39,9 +42,16 @@ Characters you already have keep working and stay as they are, with an empty Mod
 | `effects` | What it does, with all its numbers. |
 | `conflictsWith` | Modifiers that can't be combined with it. |
 | `canUndo` | Whether the Edit button can remove it again. Only Kappa Protocol starts as `false`. |
-| `mail` | What Street Tax and Kappa Protocol send. Street Tax's real amount isn't in the game files, so 100 000 roubles is a guess. |
+| `addToExisting` | Common modifiers only. `true` gives it once to characters that have modifiers, but were made before this one was there. `false` takes it off those again. |
+| `mail` | What Street Tax and Kappa Protocol send. |
 
-Lucky, Unlucky, Armor Shortage and Black Division are off in that file, because they have no effect in SPT's data.
+Lucky and Unlucky are off in that file, because they have no effect in SPT's data.
+
+**Armor Shortage.** Traders don't sell 64 of their armor offers: plates, helmets, face shields, body armor and plate carriers. They're the ones Kord Breach's traders were missing in tarkov.dev's data of the season. You can still find them in raid or buy them from other sellers on the flea market. The list is in the same file with each item's name next to it; delete a line to keep that offer, or set `enabled` to `false` to turn all of it off.
+
+**Black Division.** Its `effects` in the same file have a chance for each map. It's 38%, like in most of the season; the last weeks had 100%. You can add other maps the same way (`HOW-TO.md` lists them). The Lab is the line with `swap_spawns`: delete it to keep the Raiders. Tasks that ask for Raiders count Black Division too while that line is there.
+
+**With other spawn mods.** They have the last word. The squads are normal spawns in the map data, so a spawn mod can change or remove them. If it adds the season's Black Division to a map itself, this mod leaves that map to it. In The Lab only the kind of bot changes, not the chances, places or times. To leave Black Division to another mod completely, set its `enabled` to `false`.
 
 Updating the mod replaces `Kord Breach.json`. To keep a change, copy that modifier with its `id` into your own file in the same folder. Your version is then used instead.
 

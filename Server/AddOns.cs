@@ -35,9 +35,9 @@ public sealed record EditRequest : IRequestData
     [JsonPropertyName("modifiers")] public List<string>? Modifiers { get; set; }
 }
 
-/// <summary>What the client half asks for: once per game start what it needs to know about the modifiers, and a change when the player saves one.</summary>
+/// <summary>What the client half asks for: once per game start what it needs to know about the modifiers, at each raid whether its spawns were changed, and a change when the player saves one.</summary>
 [Injectable]
-public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup setup, IEnumerable<IModifierEffect> server) : StaticRouter(json,
+public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup setup, MapSpawns spawns, IEnumerable<IModifierEffect> server) : StaticRouter(json,
 [
     new RouteAction<EmptyRequestData>("/seasonalcharacter/info", (_, _, _, _, _) => new ValueTask<string>(new JsonObject
     {
@@ -49,5 +49,6 @@ public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup set
             ["effects"] = new JsonArray([.. m.Value.Select(e => e.DeepClone())]),
         }))),
     }.ToJsonString())),
+    new RouteAction<EmptyRequestData>("/seasonalcharacter/raid", (_, _, sessionId, _, _) => new ValueTask<string>(new JsonObject { ["changed"] = spawns.Changed(sessionId) }.ToJsonString())),
     new RouteAction<EditRequest>("/seasonalcharacter/edit", async (_, request, sessionId, _, _) => (await setup.Edit(sessionId, request.Modifiers)).ToJsonString()),
 ]);

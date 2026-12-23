@@ -162,6 +162,9 @@ internal static class Editor
             if (Enum.TryParse<ESkillId>(name, out var id)) profile.Skills.GetSkill(id)?.SetCurrent((float)points!, true);
         foreach (var (id, standing) in reply["standing"]!.AsObject())
             if (profile.TradersInfo.TryGetValue(new MongoID(id), out var trader)) trader.SetStanding((double)standing!);
+
+        // The game keeps a trader's offers for 20 seconds, and a modifier can change them.
+        if (ItemUiContext.Instance.Session?.TryCast<ClientBackendSession>()?._traders is { } traders) foreach (var t in traders) t.ResetAssortmentTimeout();
     }
 
     private static void Ask(string text, string title, Action? yes)

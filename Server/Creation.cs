@@ -24,6 +24,7 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
 {
     private const string SentKey = "seasonalCharacterMail:";
     private const string SkillKey = "seasonalCharacterSkills:";
+    private const string ExistingKey = "seasonalCharacterExisting:";
     private const long Month = 30 * 24 * 3600;
 
     public static List<string> Requested(ProfileCreateRequestData request)
@@ -51,10 +52,11 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
 
         // A wiped profile starts over, so what an earlier character received doesn't count.
         if (profile.SptData?.ExtensionData is { } notes)
-            foreach (var key in notes.Keys.Where(k => k is not null && (k.StartsWith(SentKey) || k.StartsWith(SkillKey))).ToList()) notes.Remove(key);
+            foreach (var key in notes.Keys.Where(k => k is not null && (k.StartsWith(SentKey) || k.StartsWith(SkillKey) || k.StartsWith(ExistingKey))).ToList()) notes.Remove(key);
         pmc.SeasonalPerks = [];
         pmc.SeasonalPerkEffectParameters = new SeasonalPerkEffectParameters { Allergy = [] };
         Change(profile, pmc, [], [.. common, .. picked]);
+        Decided(profile, data.Common);
         SendMail(sessionId, profile);
         await saves.SaveProfileAsync(sessionId);
         logger.Success($"[Seasonal Character] new character has {picked.Count} chosen and {common.Count} of {data.Common.Count} common modifiers");
@@ -85,6 +87,7 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
         pmc.SeasonalPerkEffectParameters.Allergy ??= [];
         var added = wanted.Where(p => !had.Contains(p.Id.ToString())).ToList();
         Change(profile, pmc, removed, added);
+        Decided(profile, [.. added, .. removed]);
         SendMail(sessionId, profile);
         await saves.SaveProfileAsync(sessionId);
         logger.Success($"[Seasonal Character] {pmc.Info.Nickname}: {added.Count} modifiers added, {removed.Count} removed");
@@ -97,6 +100,51 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
             ["allergy"] = new JsonObject(pmc.SeasonalPerkEffectParameters.Allergy.Select(a =>
                 KeyValuePair.Create(a.Key.ToString(), (JsonNode?)new JsonArray([.. (a.Value.TargetItems ?? []).Select(x => (JsonNode)x.ToString())])))),
         };
+    }
+
+    /// <summary>
+    /// "addToExisting" in a season file: true gives the modifier to characters made before it was there, false takes it back from
+    /// those that got it that way. Each character gets it once at most, so a player who removes it, or says false, is left alone
+    /// after that, also when an update of the mod brings the setting back.
+    /// </summary>
+    public async Task AddToExisting()
+    {
+        foreach (var (id, profile) in saves.GetProfiles())
+            try
+            {
+                if (profile.CharacterData?.PmcData is not { Info: not null } pmc || profile.SptData?.ExtensionData is not { } notes) continue;
+                var had = (pmc.SeasonalPerks ?? []).Select(x => x.ToString()).ToHashSet();
+                var (added, removed, news) = (new List<SeasonalPerk>(), new List<SeasonalPerk>(), false);
+                foreach (var perk in data.Common)
+                {
+                    if (!data.AddToExisting.TryGetValue(perk.Id.ToString(), out var yes)) continue;
+                    var key = ExistingKey + perk.Id;
+                    var note = notes.TryGetValue(key, out var n) ? n?.ToString() : null;
+                    if (yes ? note is not null : note == "off") continue;
+                    var has = had.Contains(perk.Id.ToString());
+                    if (yes && had.Count > 0 && !has) added.Add(perk); // without any modifiers it's an ordinary character, which stays one
+                    if (!yes && note == "added" && has) removed.Add(perk);
+                    notes[key] = !yes ? "off" : added.Contains(perk) ? "added" : "decided";
+                    news = true;
+                }
+                if (!news) continue;
+                if (added.Count + removed.Count > 0)
+                {
+                    pmc.SeasonalPerkEffectParameters ??= new SeasonalPerkEffectParameters();
+                    pmc.SeasonalPerkEffectParameters.Allergy ??= [];
+                    Change(profile, pmc, removed, added);
+                }
+                await saves.SaveProfileAsync(id);
+                if (added.Count > 0) logger.Success($"[Seasonal Character] {pmc.Info.Nickname} now has {string.Join(" and ", added.Select(data.NameOf))}, which {(added.Count > 1 ? "are" : "is")} new since the character was made. To undo it, set \"addToExisting\" to false in the season file.");
+                if (removed.Count > 0) logger.Success($"[Seasonal Character] {pmc.Info.Nickname} no longer has {string.Join(" and ", removed.Select(data.NameOf))}");
+            }
+            catch (Exception e) { logger.Error($"[Seasonal Character] couldn't give the new modifiers to {profile.CharacterData?.PmcData?.Info?.Nickname}: {e}"); }
+    }
+
+    /// <summary>The player has chosen whether to have these, so AddToExisting leaves them alone.</summary>
+    private static void Decided(SptProfile profile, IEnumerable<SeasonalPerk> perks)
+    {
+        if (profile.SptData?.ExtensionData is { } notes) foreach (var perk in perks) notes[ExistingKey + perk.Id] = "decided";
     }
 
     private static Dictionary<string, double> Skills(PmcData pmc) => (pmc.Skills?.Common ?? []).GroupBy(s => s.Id.ToString()).ToDictionary(g => g.Key, g => g.First().Progress);

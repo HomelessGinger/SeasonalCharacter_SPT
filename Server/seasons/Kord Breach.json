@@ -2,6 +2,7 @@
   // Every modifier of the season that comes with the game. Change anything you like, then restart the server and the game.
   //   "enabled": false        hides a modifier
   //   "canUndo": true         lets the Edit button take it off a character again, false makes it permanent
+  //   "addToExisting": true   gives it once to characters made before it was there, false takes it off those again
   //   "conflictsWith"         is written at both modifiers, so remove a name from both
   // Updating the mod replaces this file. To keep a change, copy that modifier with its "id" into your own file in this folder.
   // HOW-TO.md explains the rest. If you change what a modifier does, change its "description" too, since that's the text on the card.
@@ -46,22 +47,131 @@
       ]
     },
     {
-      // Only ever did something on the official servers.
+      // trader_shortage: offers a trader doesn't have. These are the ones Kord Breach's traders were missing, taken from tarkov.dev's data of the season.
+      // Delete a line to keep that offer. "level" is the trader's loyalty level, and "plates" means only the version that comes with plates.
       "id": "69ce5d9296f3b267fa08f137",
       "name": "Armor Shortage",
       "description": "• Traders across Tarkov are experiencing an armor shortage",
-      "enabled": false,
+      "enabled": true,
+      "addToExisting": true,
       "canUndo": true,
-      "effects": []
+      "effects": [
+        {
+          // Prapor
+          "effectId": "trader_shortage", "traderId": "54cb50c76803fa8b248b4571",
+          "offers": [
+            { "item": "656f611f94b480b8a500c0db", "pay": "cash", "level": 4 }, // Granit 4 ballistic plate (Front)
+            { "item": "657b2797c3dbcb01d60c35ea", "pay": "cash", "level": 3 }, // Korund-VM ballistic plate (Back)
+            { "item": "654a4f8bc721968a4404ef18", "pay": "cash", "level": 4 }, // Korund-VM ballistic plate (Side)
+            { "item": "656f664200d62bcd2e024077", "pay": "cash", "level": 4 }, // Korund-VM ballistic plates (Front)
+            { "item": "5f5f41476bdad616ad46d631", "pay": "cash", "level": 4 }, // NPP KlASS Korund-VM body armor (Black)
+            { "item": "68948a95d8f2b85fb705e2a6", "pay": "barter", "level": 4 }, // 6B45 body armor (EMR)
+            { "item": "656f664200d62bcd2e024077", "pay": "barter", "level": 3 }, // Korund-VM ballistic plates (Front)
+            { "item": "5c0919b50db834001b7ce3b9", "pay": "barter", "level": 4 } // Maska-1SCh face shield (Olive Drab)
+          ]
+        },
+        {
+          // Skier
+          "effectId": "trader_shortage", "traderId": "58330581ace78e27b8b10cee",
+          "offers": [
+            { "item": "656fa0fb498d1b7e3e071d9c", "pay": "cash", "level": 3 }, // Global Armor’s Steel ballistic plate
+            { "item": "656f9fa0498d1b7e3e071d98", "pay": "cash", "level": 3 }, // SPRTN Omega ballistic plate
+            { "item": "656fa8d700d62bcd2e024084", "pay": "barter", "level": 4 }, // Cult Locust ballistic plate
+            { "item": "656fa25e94b480b8a500c0e0", "pay": "barter", "level": 3 } // Kiba Arms Titan ballistic plate
+          ]
+        },
+        {
+          // Peacekeeper
+          "effectId": "trader_shortage", "traderId": "5935c25fb3acc3127c3d8cd9",
+          "offers": [
+            { "item": "656fb21fa0dce000a2020f7c", "pay": "cash", "level": 3 }, // NewSphereTech level III ballistic plate
+            { "item": "5ac8d6885acfc400180ae7b0", "pay": "cash", "level": 4 }, // Ops-Core FAST MT Super High Cut helmet (Urban Tan)
+            { "item": "656fb0bd7c2d57afe200c0dc", "pay": "cash", "level": 3 }, // SPRTN Elaphros ballistic plate
+            { "item": "6557458f83942d705f0c4962", "pay": "cash", "level": 3 }, // SSAPI level III+ ballistic plate (Side)
+            { "item": "5e01ef6886f77445f643baa4", "pay": "cash", "level": 4 }, // Team Wendy EXFIL Ballistic Helmet (Coyote Brown)
+            { "item": "5c0e66e2d174af02a96252f4", "pay": "cash", "level": 4 }, // Velocity Systems SLAAP Plate (Tan)
+            { "item": "60a3c68c37ea821725773ef5", "pay": "barter", "level": 4 }, // CQC Osprey MK4A plate carrier (Protection, MTP)
+            { "item": "656fad8c498d1b7e3e071da0", "pay": "barter", "level": 3 }, // Monoclete level III PE ballistic plate
+            { "item": "655746010177119f4a097ff7", "pay": "barter", "level": 4 } // SAPI level III+ ballistic plate
+          ]
+        },
+        {
+          // Mechanic
+          "effectId": "trader_shortage", "traderId": "5a7c2eca46aef81a7ca2145d",
+          "offers": [
+            { "item": "6a8433fa2309518e9e03a2ae", "pay": "cash", "level": 4 }, // DevTac Ronin Mandible
+            { "item": "6a8433f15917e01c560716fc", "pay": "cash", "level": 4 } // DevTac Ronin Reinforced Crown Plate
+          ]
+        },
+        {
+          // Ragman
+          "effectId": "trader_shortage", "traderId": "5ac3b934156ae10c4430e83c",
+          "offers": [
+            { "item": "5c0e51be86f774598e797894", "pay": "cash", "level": 2 }, // 6B13 assault armor (Flora)
+            { "item": "60a3c70cde5f453f634816a3", "pay": "cash", "level": 3 }, // CQC Osprey MK4A plate carrier (Assault, MTP)
+            { "item": "544a5caa4bdc2d1a388b4568", "pay": "cash", "level": 4 }, // Crye Precision AVS plate carrier (Ranger Green)
+            { "item": "5b4329f05acfc47a86086aa1", "pay": "cash", "level": 4 }, // DevTac Ronin Respirator
+            { "item": "6a83392e992762b7bf08ffb8", "pay": "cash", "level": 4 }, // Diamond Age NovaSteel helmet (Olive Drab)
+            { "item": "628dc750b910320f4c27a732", "pay": "cash", "level": 3 }, // ECLiPSE RBAV-AF plate carrier (Ranger Green)
+            { "item": "5b40e3f35acfc40016388218", "pay": "cash", "level": 3 }, // HighCom Striker ACHHC IIIA helmet (Black)
+            { "item": "5b40e2bc5acfc40016388216", "pay": "cash", "level": 4 }, // HighCom Striker ULACH IIIA helmet (Desert Tan)
+            { "item": "5b44cf1486f77431723e3d05", "pay": "cash", "level": 4 }, // IOTV Gen4 body armor (Assault Kit, MultiCam)
+            { "item": "5d6d3be5a4b9361bc73bc763", "pay": "cash", "level": 4 }, // LShZ-2DTM aventail
+            { "item": "5d6d3829a4b9361bc8618943", "pay": "cash", "level": 4 }, // LShZ-2DTM face shield
+            { "item": "6759655674aa5e0825040d62", "pay": "cash", "level": 4 }, // MTEK FLUX Ballistic helmet (Olive Drab)
+            { "item": "67597ceea35600b4c10cea86", "pay": "cash", "level": 4 }, // MTEK STRIKE Ballistic helmet (Coyote)
+            { "item": "628d0618d1ba6e4fa07ce5a4", "pay": "cash", "level": 4 }, // NPP KlASS Bagariy plate carrier (EMR)
+            { "item": "5aa7e4a4e5b5b000137b76f2", "pay": "cash", "level": 3 }, // ZSh-1-2M helmet (Black cover)
+            { "item": "5ab8dced86f774646209ec87", "pay": "barter", "level": 4 }, // ANA Tactical M2 plate carrier (OD Green)
+            { "item": "5aa7e276e5b5b000171d0647", "pay": "barter", "level": 4 }, // Altyn assault helmet (Olive Drab)
+            { "item": "5aa7e373e5b5b000137b76f0", "pay": "barter", "level": 4 }, // Altyn helmet face shield
+            { "item": "693fd0e9deee848f70054999", "pay": "barter", "level": 4 }, // Crye Precision JPC Plate Carrier (MultiCam)
+            { "item": "5e9dacf986f774054d6b89f4", "pay": "barter", "level": 4 }, // FORT Defender-2 body armor
+            { "item": "5ca2151486f774244a3b8d30", "pay": "barter", "level": 4, "plates": true }, // FORT Redut-M body armor
+            { "item": "5ca21c6986f77479963115a7", "pay": "barter", "level": 4, "plates": true }, // FORT Redut-T5 body armor (Smog)
+            { "item": "65573fa5655447403702a816", "pay": "barter", "level": 4 }, // Granit Br4 ballistic plate
+            { "item": "63737f448b28897f2802b874", "pay": "barter", "level": 4 }, // Hexatac HPC Plate Carrier (MultiCam Black)
+            { "item": "5b44cd8b86f774503d30cba2", "pay": "barter", "level": 4 }, // IOTV Gen4 body armor (Full Protection Kit, MultiCam)
+            { "item": "609e8540d5c319764c2bc2e9", "pay": "barter", "level": 3 }, // NFM THOR Concealable Reinforced Vest body armor
+            { "item": "5f60c74e3b85f6263c145586", "pay": "barter", "level": 1 }, // Rys-T assault helmet (Black)
+            { "item": "5f60c85b58eff926626a60f7", "pay": "barter", "level": 4 }, // Rys-T face shield
+            { "item": "66b6295a8ca68c6461709efa", "pay": "barter", "level": 4 }, // Tasmanian Tiger Plate Carrier MKIII (Coyote Brown)
+            { "item": "5ca20ee186f774799474abc2", "pay": "barter", "level": 4 } // Vulkan-5 LShZ-5 bulletproof helmet (Black)
+          ]
+        },
+        {
+          // Ref
+          "effectId": "trader_shortage", "traderId": "6617beeaa9cfa777ca915b7c",
+          "offers": [
+            { "item": "545cdb794bdc2d3a198b456a", "pay": "barter", "level": 4 }, // 6B43 Zabralo-Sh body armor (EMR)
+            { "item": "5aa7e276e5b5b000171d0647", "pay": "barter", "level": 4 }, // Altyn assault helmet (Olive Drab)
+            { "item": "5e4ac41886f77406a511c9a8", "pay": "barter", "level": 4 }, // Ars Arma CPC MOD.1 plate carrier (A-TACS FG)
+            { "item": "60a3c70cde5f453f634816a3", "pay": "barter", "level": 3 }, // CQC Osprey MK4A plate carrier (Assault, MTP)
+            { "item": "656f611f94b480b8a500c0db", "pay": "barter", "level": 4 }, // Granit 4 ballistic plate (Front)
+            { "item": "5b40e1525acfc4771e1c6611", "pay": "barter", "level": 3 }, // HighCom Striker ULACH IIIA helmet (Black)
+            { "item": "5c0e655586f774045612eeb2", "pay": "barter", "level": 3 }, // HighCom Trooper TFO body armor (MultiCam)
+            { "item": "5b44d0de86f774503d30cba8", "pay": "barter", "level": 4 }, // IOTV Gen4 body armor (High Mobility Kit, MultiCam)
+            { "item": "5e4bfc1586f774264f7582d3", "pay": "barter", "level": 2 }, // MSA Gallet TC 800 High Cut combat helmet (Black)
+            { "item": "655746010177119f4a097ff7", "pay": "barter", "level": 4 } // SAPI level III+ ballistic plate
+          ]
+        }
+      ]
     },
     {
-      // Only ever did something on the official servers.
+      // extra_spawns: a squad (one leader and "escorts" others) that's there from the start, with a chance in percent for each map.
+      // Kord Breach used 38, and 100 in its last weeks. sandbox_high is Ground Zero for level 21 and up. Other maps work too; HOW-TO.md lists them.
+      // swap_spawns: Black Division takes the place of the Raiders in The Lab. Delete that line to keep the Raiders.
+      // If you'd rather let another mod decide where they spawn, set "enabled" to false.
       "id": "69ce5e104e0a1c7ca20781c9",
       "name": "Black Division",
       "description": "• Black Division operatives can be encountered on specific locations",
-      "enabled": false,
+      "enabled": true,
+      "addToExisting": true,
       "canUndo": true,
-      "effects": []
+      "effects": [
+        { "effectId": "extra_spawns", "bot": "pmcBotBlackDivSeason", "escorts": 3, "maps": { "woods": 38, "shoreline": 38, "tarkovstreets": 38, "sandbox_high": 38 } },
+        { "effectId": "swap_spawns", "from": "pmcBot", "to": "pmcBotBlackDiv", "maps": ["laboratory"] }
+      ]
     },
     {
       "id": "69ce5eb3e4b79de94a0d78c8",
@@ -291,7 +401,7 @@
       ]
     },
     {
-      // 100000 roubles a week. The real amount was never in the game files, so this is a guess.
+      // 150000 roubles, 1000 dollars and 1000 euros a week, like in the season.
       "id": "69c40cb782362c4aff041510",
       "name": "Street Tax",
       "description": "• Once per week, some Scavs pay you protection money",
@@ -302,7 +412,7 @@
       "effects": [
         { "effectId": "scheduled_mail", "periodUnixSeconds": 604800, "mailTemplateId": "69ce6b95603956f0c0030557" }
       ],
-      "mail": {"text": "Some local Scavs left this for you. They say it's for keeping the peace.", "items": {"5449016a4bdc2d6f028b456f": 100000}, "once": false}
+      "mail": {"text": "Some local Scavs left this for you. They say it's for keeping the peace.", "items": {"5449016a4bdc2d6f028b456f": 150000, "5696686a4bdc2da3298b456a": 1000, "569668774bdc2da2298b4568": 1000}, "once": false}
     },
     {
       "id": "69c40e131f8903ce7a06984c",

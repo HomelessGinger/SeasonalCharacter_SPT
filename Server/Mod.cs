@@ -20,7 +20,7 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "SeasonalCharacter";
     public string Author { get; init; } = "homelessginger";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("1.0.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.1.0");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
@@ -41,7 +41,7 @@ public sealed class SeasonData(SeasonTable season)
     public Dictionary<string, Mail> Mail { get; } = new()
     {
         ["69ce6921603956f0c003054c"] = new("Kappa Protocol: your secure container is attached. Don't lose it.", new() { ["5c093ca986f7740a1867ab12"] = 1 }, Once: true),
-        ["69ce6b95603956f0c0030557"] = new("Some local Scavs left this for you. They say it's for keeping the peace.", new() { ["5449016a4bdc2d6f028b456f"] = 100_000 }, Once: false),
+        ["69ce6b95603956f0c0030557"] = new("Some local Scavs left this for you. They say it's for keeping the peace.", new() { ["5449016a4bdc2d6f028b456f"] = 150_000, ["5696686a4bdc2da3298b456a"] = 1_000, ["569668774bdc2da2298b4568"] = 1_000 }, Once: false),
     };
     public Dictionary<string, string> Names { get; } = [];
     /// <summary>Effects done by an add-on's code, by modifier ID, exactly as written in the season file. The game only sees a placeholder for them.</summary>
@@ -52,6 +52,9 @@ public sealed class SeasonData(SeasonTable season)
 
     /// <summary>What a season file says under "canUndo", by modifier ID. Only the ones that say anything.</summary>
     public Dictionary<string, bool> CanUndo { get; } = [];
+
+    /// <summary>What a season file says under "addToExisting", by modifier ID. Only the ones that say anything.</summary>
+    public Dictionary<string, bool> AddToExisting { get; } = [];
 
     public string NameOf(SeasonalPerk p) => Names.GetValueOrDefault(p.Id.ToString(), p.Id.ToString());
     public List<SeasonalPerk> Common => season.Perks.Common ?? [];
@@ -73,18 +76,20 @@ public sealed class SeasonData(SeasonTable season)
 }
 
 [Injectable(TypePriority = OnLoadOrder.PostLoad + 1)]
-public sealed class SeasonalCharacterMod(SeasonData data, SeasonFiles files, LocaleService locale, IEnumerable<IRuntimePatch> patches, ISptLogger<SeasonalCharacterMod> logger) : IOnLoad
+public sealed class SeasonalCharacterMod(SeasonData data, SeasonFiles files, MapSpawns spawns, CharacterSetup setup, LocaleService locale, IEnumerable<IRuntimePatch> patches, ISptLogger<SeasonalCharacterMod> logger) : IOnLoad
 {
-    public Task OnLoadAsync(CancellationToken cancellationToken)
+    public async Task OnLoadAsync(CancellationToken cancellationToken)
     {
         var english = locale.GetLocaleDb("en");
         foreach (var p in data.Common.Concat(data.Personal)) if (english.TryGetValue($"{p.Id} name", out var name)) data.Names[p.Id.ToString()] = name;
-        files.Load(System.IO.Path.Combine(System.IO.Path.GetDirectoryName(typeof(SeasonalCharacterMod).Assembly.Location)!, "seasons"), english);
+        files.Load(english);
+        data.Handled.UnionWith([MapSpawns.Extra, MapSpawns.Swap, Shortage.Id]);
+        spawns.FixTasks();
 
         foreach (var p in patches.Where(p => p.GetType().Assembly == typeof(SeasonalCharacterMod).Assembly && !p.IsActive))
             try { p.Enable(); }
             catch (Exception e) { logger.Error($"[Seasonal Character] {p.GetType().Name} doesn't work with this version of SPT, so its part of the mod is off: {e.Message}"); }
+        await setup.AddToExisting();
         logger.Success($"[Seasonal Character] ready: {data.Personal.Count} to choose from, {data.Common.Count} for everyone");
-        return Task.CompletedTask;
     }
 }

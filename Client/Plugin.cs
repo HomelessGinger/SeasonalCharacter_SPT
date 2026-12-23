@@ -12,7 +12,7 @@ namespace SeasonalCharacter;
 /// The game applies season modifiers to any character that has them, and has finished screens for choosing and viewing them.
 /// It only hides those screens outside the PvP season, so this opens them for PvE.
 /// </summary>
-[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.0.0")]
+[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.1.0")]
 [BepInDependency("com.sptushonka.core")]
 public sealed class Plugin : BasePlugin
 {
@@ -36,6 +36,7 @@ public sealed class Plugin : BasePlugin
         if (Patch(harmony, "Modifiers tab", typeof(TabPatch)) && Patch(harmony, "editing (clicks)", typeof(EditorClickPatch))) Patch(harmony, "editing", typeof(EditorPatch));
         Patch(harmony, "permanent modifiers text", typeof(PermanentPatch));
         Patch(harmony, "add-on effects", typeof(RaidStartPatch));
+        if (Patch(harmony, "spawns (server reply)", typeof(RaidReplyPatch))) Patch(harmony, "spawns", typeof(RaidSpawnsPatch));
     }
 
     private static bool Patch(Harmony harmony, string what, Type patch)
