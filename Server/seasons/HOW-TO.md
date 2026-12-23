@@ -13,7 +13,7 @@ The files use the game's own format, so most of a season can be copied:
    `"text": { "69c3cd003ffdba4e68086bd7 name": "Hemophilia", "69c3cd003ffdba4e68086bd7 description": "• Bleeding chance is increased by 25%" }`
 4. To play with only the new season, set `builtInSeason` to `false` in `config.json`. Characters made with the old season's modifiers lose them while it's off.
 
-If the new season has an effect this version of the game doesn't know, modifiers using it are left out. Those need new code.
+If the new season has an effect this version of the game doesn't know, modifiers using it are left out until an add-on does that effect. See "Effects that need code" below.
 
 ## Parts of a modifier
 
@@ -55,3 +55,14 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `stub` | nothing, and does nothing |
 
 For the longer ones (`itemFilter`, `subEffects`), copy from a built-in modifier in `SPT_Data/database/season/perks.json`.
+
+## Effects that need code
+
+A `.json` file can only use the effects in the list above. Anything else needs a small add-on mod that does the effect:
+
+1. In your season file, list the new effect's ID under `"codeEffects"`, next to `"season"`. Then use it like any other effect. It can hold any settings you like:
+   `"codeEffects": ["my_new_effect"]` and `"effects": [ { "effectId": "my_new_effect", "percent": 40 } ]`
+2. Write the code. An effect that works in raids goes in a client plugin, and one that changes the character when it's created goes in a server mod.
+3. Give players your season file and your add-on together. Without the add-on the modifier still shows up but that effect does nothing, and `BepInEx/LogOutput.log` says which add-on is missing.
+
+A complete example with both kinds is at https://github.com/HomelessGinger/SeasonalCharacter_SPT/tree/main/Examples/CodeEffects

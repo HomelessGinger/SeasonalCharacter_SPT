@@ -1,0 +1,27 @@
+{
+  // Two modifiers whose effects are done by code. Client/Adrenaline.cs does the first, Server/BadReputation.cs the second.
+  "season": "Code Example",
+
+  // Every effectId below that isn't one of the game's own. HOW-TO.md lists those.
+  "codeEffects": ["example_stamina_on_kill", "example_trader_standing"],
+
+  "personal": [
+    {
+      "name": "Adrenaline",
+      "description": "• Each kill restores 40% of your arm and leg stamina",
+      "points": -3,
+      // Besides effectId, an effect can hold any settings you like. Your code gets them as written here.
+      "effects": [ { "effectId": "example_stamina_on_kill", "percent": 40 } ]
+    },
+    {
+      "name": "Bad Reputation",
+      "description": "• You start with 0.1 less standing with every trader\n• Hydration is consumed 10% faster",
+      "points": 4,
+      // Effects done by code can be mixed with the game's own.
+      "effects": [
+        { "effectId": "example_trader_standing", "change": -0.1 },
+        { "effectId": "hydration_drain_multiplicator", "multiplicator": 1.1 }
+      ]
+    }
+  ]
+}

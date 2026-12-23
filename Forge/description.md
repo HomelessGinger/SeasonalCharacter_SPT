@@ -8,6 +8,7 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 - **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character.
 - **The Modifiers tab** in Character > Skills, showing what your character has.
 - **Your own modifiers.** Add more with a JSON file, including your own names, pictures, points and conflicts. This is also how a future season can be brought over.
+- **New kinds of effects, for modders.** An add-on mod can bring its own code for effects the game doesn't have.
 
 ## Requirements
 
@@ -38,14 +39,15 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 
 Copy `seasons/Example.json`, set `"enabled": true` and restart the server. `seasons/HOW-TO.md` lists every effect and explains how to bring over a new season. If something in your file is wrong, only that modifier is left out and the server window tells you why.
 
-Custom modifiers can combine and adjust the effects the game already has. A completely new kind of effect needs new code.
+With a JSON file alone, custom modifiers can combine and adjust the effects the game already has. A completely new kind of effect needs a small add-on mod with code. There's a [guide](https://github.com/HomelessGinger/SeasonalCharacter_SPT#making-your-own-modifiers) and a [working example](https://github.com/HomelessGinger/SeasonalCharacter_SPT/tree/main/Examples/CodeEffects) on GitHub.
 
 ## Good to know
 
 - Choices can't be changed after the character is created.
 - Mods that change insurance have nothing to work with on a character that has No Insurance. Switch it off during creation if you use one.
 - Fika hasn't been tested.
-- The mod makes no internet connections.
+- Almost every modifier has been checked in the game. If one doesn't do what its card says, please report it.
+- The mod makes no internet connections. It only talks to your own SPT server.
 
 ## Uninstall
 
@@ -56,8 +58,12 @@ Close the game and server, then delete:
 
 Your characters still load afterwards. Custom modifiers stop working. Season 1 modifiers saved on a character can stay partly active, because the game itself supports them.
 
+## Help and bug reports
+
+Post in the comments here or open an [issue on GitHub](https://github.com/HomelessGinger/SeasonalCharacter_SPT/issues). Include your SPT version, your other mods, `BepInEx/LogOutput.log` and the text from the server window.
+
 ## Credits
 
-The Season 1 modifier names, artwork and design belong to Battlestate Games. The mod uses what is already in your game and doesn't include any of their files. The code was written with AI assistance (Claude) and tested in game.
+The Season 1 modifier names, artwork and design belong to Battlestate Games. The mod uses what is already in your game and doesn't include any of their files. The code was written with AI assistance (Claude).
 
 **Licence:** MIT

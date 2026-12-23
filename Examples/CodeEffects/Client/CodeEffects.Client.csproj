@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>CodeEffects</AssemblyName>
+    <Version>1.0.0</Version>
+    <DebugType>none</DebugType>
+    <SptRoot Condition="'$(SptRoot)' == ''">$(MSBuildThisFileDirectory)..\..\..\..\..\..</SptRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(SptRoot)\BepInEx\core\BepInEx.Core.dll;$(SptRoot)\BepInEx\core\BepInEx.Unity.IL2CPP.dll;$(SptRoot)\BepInEx\core\0Harmony.dll;$(SptRoot)\BepInEx\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(SptRoot)\BepInEx\plugins\sptushonka\SPTushonka.Common.dll" Private="false" />
+    <Reference Include="$(SptRoot)\BepInEx\interop\Assembly-CSharp*.dll;$(SptRoot)\BepInEx\interop\Il2Cppmscorlib.dll;$(SptRoot)\BepInEx\interop\UnityEngine*.dll;$(SptRoot)\BepInEx\interop\Comfort*.dll;$(SptRoot)\BepInEx\interop\Sirenix*.dll;$(SptRoot)\BepInEx\interop\Il2CppSystem*.dll;$(SptRoot)\BepInEx\interop\BitPacking.dll;$(SptRoot)\BepInEx\interop\Unity.TextMeshPro.dll" Private="false" />
+    <!-- In your own mod, point this at the DLL in your SPT folder instead. -->
+    <ProjectReference Include="..\..\..\Client\SeasonalCharacter.Client.csproj" Private="false" />
+  </ItemGroup>
+</Project>

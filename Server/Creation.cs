@@ -19,7 +19,7 @@ namespace SeasonalCharacter.Server;
 
 /// <summary>Puts the chosen modifiers on a new character, along with everything the official server would have set up for them.</summary>
 [Injectable(InjectionType.Singleton)]
-public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTable templates, MailSendService mail, TimeUtil time, ISptLogger<CharacterSetup> logger)
+public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTable templates, MailSendService mail, TimeUtil time, IEnumerable<ICreationEffect> addOns, ISptLogger<CharacterSetup> logger)
 {
     private const string SentKey = "seasonalCharacterMail:";
     private const long Month = 30 * 24 * 3600;
@@ -54,6 +54,10 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
         foreach (var perk in all)
             foreach (var effect in perk.Effects ?? [])
                 Apply(sessionId, pmc, perk, effect);
+        foreach (var addOn in addOns)
+            foreach (var settings in data.CodeEffectsOf(pmc, addOn.EffectId).ToList())
+                try { addOn.OnCreate(pmc, settings); }
+                catch (Exception e) { logger.Error($"[Seasonal Character] the add-on for \"{addOn.EffectId}\" failed, so that effect is missing: {e}"); }
         SendMail(sessionId, saves.GetProfile(sessionId));
         await saves.SaveProfileAsync(sessionId);
         logger.Success($"[Seasonal Character] new character has {picked.Count} chosen and {common.Count} of {data.Common.Count} common modifiers");

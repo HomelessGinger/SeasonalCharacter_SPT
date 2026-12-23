@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Text.Json.Nodes;
 using SPTarkov.Common.Models.Logging;
 using SPTarkov.DI.Annotations;
 using SPTarkov.Reflection.Patching;
@@ -20,7 +21,7 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "SeasonalCharacter";
     public string Author { get; init; } = "homelessginger";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("1.0.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.1.0");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
@@ -55,6 +56,12 @@ public sealed class SeasonData(SeasonTable season)
         ["69c41a19cd28c936320a7523"] = "No Insurance", ["69c41a86383fc5c9ad03f3d5"] = "Handyman", ["69c41adf883efd5e3b09ccae"] = "Seasoned PMCs",
         ["69ce5d9296f3b267fa08f137"] = "Armor Shortage", ["69ce5e104e0a1c7ca20781c9"] = "Black Division", ["69ce5eb3e4b79de94a0d78c8"] = "No FiR for Hideout",
     };
+    /// <summary>Effects done by an add-on's code, by modifier ID, exactly as written in the season file. The game only sees a placeholder for them.</summary>
+    public Dictionary<string, List<JsonObject>> CodeEffects { get; } = [];
+
+    /// <summary>For add-ons: IDs of effects your server code does, so players aren't told that the add-on is missing. ICreationEffect ones are known already.</summary>
+    public HashSet<string> Handled { get; } = [];
+
     public string NameOf(SeasonalPerk p) => Names.GetValueOrDefault(p.Id.ToString(), p.Id.ToString());
     public List<SeasonalPerk> Common => season.Perks.Common ?? [];
     public List<SeasonalPerk> Personal => season.Perks.Personal ?? [];
@@ -65,6 +72,10 @@ public sealed class SeasonData(SeasonTable season)
         var ids = mine.Select(x => x.ToString()).ToHashSet();
         return Common.Concat(Personal).Where(p => ids.Contains(p.Id.ToString())).SelectMany(p => p.Effects ?? []).Where(e => e.EffectId == effectId);
     }
+
+    /// <summary>For add-ons: the settings of every effect with this ID that the character has.</summary>
+    public IEnumerable<JsonObject> CodeEffectsOf(PmcData? pmc, string effectId) =>
+        (pmc?.SeasonalPerks ?? []).SelectMany(id => CodeEffects.GetValueOrDefault(id.ToString()) ?? []).Where(e => e["effectId"]?.GetValue<string>() == effectId);
 
     public double Multiplier(PmcData? pmc, string effectId, string? skill = null) =>
         Effects(pmc, effectId).Where(e => skill is null || e.SkillIds?.Contains(skill) == true).Aggregate(1.0, (a, e) => a * (double)(e.Multiplicator ?? 1));

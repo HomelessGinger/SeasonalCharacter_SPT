@@ -90,12 +90,15 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (root["common"] is null && root["personal"] is null) throw new Problem("it has no \"common\" or \"personal\" list.");
         if (root["text"] is JsonObject text) foreach (var (k, v) in text) _text[k] = v!.GetValue<string>();
 
+        var byCode = (root["codeEffects"] as JsonArray ?? []).Select(x => x!.GetValue<string>()).ToHashSet();
+        if (byCode.FirstOrDefault(Effects.ContainsKey) is { } taken) throw new Problem($"\"codeEffects\" lists \"{taken}\", which the game already has. Pick another ID.");
+
         var added = new List<(SeasonalPerk Perk, List<string> Conflicts)>();
         foreach (var type in new[] { "common", "personal" })
             foreach (var node in root[type] as JsonArray ?? [])
             {
                 var label = (node as JsonObject)?["name"]?.ToString() ?? (node as JsonObject)?["id"]?.ToString() ?? "a modifier";
-                try { added.Add(Read(node as JsonObject ?? throw new Problem("it isn't a { } block"), type, season, pictures)); }
+                try { added.Add(Read(node as JsonObject ?? throw new Problem("it isn't a { } block"), type, season, pictures, byCode)); }
                 catch (Exception e) when (e is JsonException or InvalidOperationException or FormatException or Problem) { logger.Warning($"[Seasonal Character] {season}: \"{label}\" was left out: {e.Message}"); }
             }
 
@@ -123,7 +126,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (!perk.MutuallyExclusiveSeasonalPerkIds.Contains(other.Id)) perk.MutuallyExclusiveSeasonalPerkIds.Add(other.Id);
     }
 
-    private (SeasonalPerk, List<string>) Read(JsonObject source, string type, string season, string pictures)
+    private (SeasonalPerk, List<string>) Read(JsonObject source, string type, string season, string pictures, HashSet<string> byCode)
     {
         var o = source.DeepClone().AsObject();
         string? Take(string key) { var v = o[key]?.GetValue<string>(); o.Remove(key); return v; }
@@ -141,10 +144,22 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         var conflicts = (o["conflictsWith"] as JsonArray ?? []).Select(x => x!.GetValue<string>()).ToList(); o.Remove("conflictsWith");
         o["mutuallyExclusiveSeasonalPerkIds"] ??= new JsonArray();
         if (o["effects"] is not JsonArray effects) throw new Problem("it has no \"effects\" list.");
-        foreach (var e in effects) Check(e as JsonObject ?? throw new Problem("an effect isn't a { } block"), id, mail is not null);
+        var code = new List<JsonObject>();
+        for (var i = 0; i < effects.Count; i++)
+        {
+            var effect = effects[i] as JsonObject ?? throw new Problem("an effect isn't a { } block");
+            if (effect["effectId"]?.GetValue<string>() is { } effectId && byCode.Contains(effectId))
+            {
+                code.Add(effect);
+                effects[i] = new JsonObject { ["effectId"] = "stub" };
+            }
+            else Check(effect, id, mail is not null);
+        }
         o["imageUrl"] = Picture(picture, o["imageUrl"]?.GetValue<string>(), id, pictures);
 
         if (mail is not null) data.Mail[id] = ReadMail(mail);
+        data.CodeEffects.Remove(id); // this modifier may replace one with the same ID
+        if (code.Count > 0) data.CodeEffects[id] = code;
         if (name is not null) _text[$"{id} name"] = name;
         if (description is not null) _text[$"{id} description"] = description;
         if (_text.TryGetValue($"{id} name", out var known)) data.Names[id] = known;
@@ -154,7 +169,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
     private void Check(JsonObject effect, string perkId, bool hasMail)
     {
         var id = effect["effectId"]?.GetValue<string>() ?? throw new Problem("an effect has no \"effectId\".");
-        if (!Effects.TryGetValue(id, out var needs)) throw new Problem($"this version of the game has no effect called \"{id}\".");
+        if (!Effects.TryGetValue(id, out var needs)) throw new Problem($"this version of the game has no effect called \"{id}\". If an add-on's code does it, list it under \"codeEffects\".");
         foreach (var key in needs) if (effect[key] is null) throw new Problem($"effect \"{id}\" needs \"{key}\".");
         foreach (var key in new[] { "multiplicator", "multiplicatorPrimary", "multiplicatorSecondary" })
             if (effect[key] is JsonNode n && n.GetValue<double>() is < 0 or > 100) throw new Problem($"effect \"{id}\" has a \"{key}\" outside 0 to 100.");

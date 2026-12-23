@@ -11,7 +11,8 @@ namespace SeasonalCharacter;
 /// The game applies season modifiers to any character that has them, and has finished screens for choosing and viewing them.
 /// It only hides those screens outside the PvP season, so this opens them for PvE.
 /// </summary>
-[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.0.0")]
+[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.1.0")]
+[BepInDependency("com.sptushonka.core")]
 public sealed class Plugin : BasePlugin
 {
     internal static new ManualLogSource Log = null!;
@@ -26,6 +27,7 @@ public sealed class Plugin : BasePlugin
         if (Patch(harmony, "saving your picks", typeof(CreatePatch)) && Patch(harmony, "switching off common modifiers", typeof(CommonCardPatch)))
             Patch(harmony, "common modifiers text", typeof(CommonTextPatch));
         Patch(harmony, "Modifiers tab", typeof(TabPatch));
+        Patch(harmony, "add-on effects", typeof(RaidStartPatch));
     }
 
     private static bool Patch(Harmony harmony, string what, Type patch)
@@ -66,6 +68,7 @@ internal static class PickerStart
     private static void Postfix(IClientSession session)
     {
         CommonToggles.Off.Clear();
+        CustomEffects.WarnAboutMissing();
         SeasonView.Begin(session);
     }
 }
