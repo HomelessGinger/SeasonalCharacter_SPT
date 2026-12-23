@@ -20,7 +20,7 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "SeasonalCharacter";
     public string Author { get; init; } = "homelessginger";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("1.1.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.2.0");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
@@ -83,7 +83,7 @@ public sealed class SeasonalCharacterMod(SeasonData data, SeasonFiles files, Map
         var english = locale.GetLocaleDb("en");
         foreach (var p in data.Common.Concat(data.Personal)) if (english.TryGetValue($"{p.Id} name", out var name)) data.Names[p.Id.ToString()] = name;
         files.Load(english);
-        data.Handled.UnionWith([MapSpawns.Extra, MapSpawns.Swap, Shortage.Id]);
+        data.Handled.UnionWith(SeasonFiles.Own);
         spawns.FixTasks();
 
         foreach (var p in patches.Where(p => p.GetType().Assembly == typeof(SeasonalCharacterMod).Assembly && !p.IsActive))

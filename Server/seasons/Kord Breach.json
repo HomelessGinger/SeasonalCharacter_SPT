@@ -170,7 +170,289 @@
       "canUndo": true,
       "effects": [
         { "effectId": "extra_spawns", "bot": "pmcBotBlackDivSeason", "escorts": 3, "maps": { "woods": 38, "shoreline": 38, "tarkovstreets": 38, "sandbox_high": 38 } },
-        { "effectId": "swap_spawns", "from": "pmcBot", "to": "pmcBotBlackDiv", "maps": ["laboratory"] }
+        { "effectId": "swap_spawns", "from": "pmcBot", "to": "pmcBotBlackDiv", "maps": ["laboratory"] },
+        // bot_loot: what Black Division may carry on top of their usual gear, with a chance in percent for each one. The season's squads always have a dogtag and encryption keys.
+        // The wiki says they dropped the drives and laptops too, but not how often, so those chances are a guess. Change them as you like.
+        { "effectId": "bot_loot", "bots": ["pmcBotBlackDivSeason"], "items": {
+            "6a5f9c49b8281c31a1062aea": 20, // 14-4 KORD SSD
+            "6a5f9c25e8c84d8b0602f22a": 8 // Black Division rugged laptop
+        } },
+        { "effectId": "bot_loot", "bots": ["pmcBotBlackDiv"], "maps": ["laboratory"], "items": {
+            "6a5f9cfcc409750b6e065592": 20, // Black Division encryption keys
+            "6a5f9c49b8281c31a1062aea": 5, // 14-4 KORD SSD
+            "6a5f9c25e8c84d8b0602f22a": 2 // Black Division rugged laptop
+        } },
+        // trader_offers: what the season's traders gave for all that, taken from tarkov.dev's data of the season. "level" is the trader's loyalty level. Delete the ones you don't want.
+        {
+          // Prapor
+          "effectId": "trader_offers", "traderId": "54cb50c76803fa8b248b4571",
+          "offers": [
+            { "item": "5737292724597765e5728562", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // 5.45x39mm BP gs ammo pack (120 pcs) for 1 BD encryption keys
+            { "item": "65702572c5d7d4cb4d078576", "level": 3, "cost": { "6a461aed7391ab085a093760": 1 } }, // 7.62x54mm R BT gzh ammo pack (20 pcs) for 1 BD dogtag •| Ferrum
+            { // Kalashnikov AK-308 7.62x51 assault rifle for 1 14-4 KORD SSD
+              "item": "689166b6c2d6fa42e7044756", "level": 4, "cost": { "6a5f9c49b8281c31a1062aea": 1 }, "parts": [
+                  { "item": "689167d79f03ec70cb0ea066", "slot": "mod_muzzle" }, // AK-308 7.62x51 flash hider
+                  { "item": "68916701bd91cc17c109c758", "slot": "mod_magazine" }, // AK-308 7.62x51 20-round magazine
+                  { "item": "689166debd91cc17c109c753", "slot": "mod_handguard", "parts": [ // AK-308 handguard
+                    { "item": "59fc48e086f77463b1118392", "slot": "mod_foregrip" }, // Magpul RVG foregrip (Black)
+                    { "item": "5beecbb80db834001d2c465e", "slot": "mod_mount_001" }, // AK-12 handguard type rail
+                    { "item": "5c7d55f52e221644f31bff6a", "slot": "mod_tactical", "parts": [ // Aimpoint CompM4/PRO LRP mount
+                      { "item": "5c7d560b2e22160bc12c6139", "slot": "mod_scope", "parts": [ // Aimpoint Standard Spacer
+                        { "item": "5c7d55de2e221644f31bff68", "slot": "mod_scope" } // Aimpoint CompM4 reflex sight
+                      ] }
+                    ] }
+                  ] },
+                  { "item": "689167248f19dbc8190728ed", "slot": "mod_reciever", "parts": [ // AK-308 railed dust cover
+                    { "item": "68916765fa628c6b9f0ed6f6", "slot": "mod_sight_rear", "parts": [ // AK-308 rear sight base
+                      { "item": "649ec2cec93611967b03495e", "slot": "mod_sight_rear" } // AK-12 rear sight
+                    ] }
+                  ] },
+                  { "item": "6761779c48fa5c377e06fc3f", "slot": "mod_stock_001" }, // AK AK-EVO stock
+                  { "item": "5beec8ea0db834001a6f9dbf", "slot": "mod_pistol_grip" }, // AK-12 pistol grip
+                  { "item": "649ec107961514b22506b10c", "slot": "mod_gas_block" }, // AK-12 gas tube
+                  { "item": "5648ac824bdc2ded0b8b457d", "slot": "mod_charge" } // AK Zenit RP-1 charging handle
+              ]
+            },
+            { // Custom Guns NL545 (GP) 5.45x39 assault rifle for 1 14-4 KORD SSD + 1 BD dogtag •| Ferrum
+              "item": "68c2940aecc41cc5490bd40e", "level": 4, "cost": { "6a5f9c49b8281c31a1062aea": 1, "6a461aed7391ab085a093760": 1 }, "parts": [
+                  { "item": "68c1701cba442c811207608b", "slot": "mod_stock_001", "parts": [ // AR-15 Custom Guns buffer tube (FDE)
+                    { "item": "5fce16961f152d4312622bc9", "slot": "mod_stock_000" } // AR-15 KRISS Defiance DS150 stock (FDE)
+                  ] },
+                  { "item": "68c16f15efac701f800dfd36", "slot": "mod_charge" }, // NL545 charging handle
+                  { "item": "5aaa4194e5b5b055d06310a5", "slot": "mod_magazine" }, // AK-74 5.45x39 Magpul PMAG 30 GEN M3 30-round magazine
+                  { "item": "68c294360f5ebd68290d6c16", "slot": "mod_reciever", "parts": [ // NL545 (GP) 5.45x39 upper receiver (FDE)
+                    { "item": "618bab21526131765025ab3f", "slot": "mod_scope", "parts": [ // Geissele Super Precision 30mm ring scope mount (DDC)
+                      { "item": "5b3b99475acfc432ff4dcbee", "slot": "mod_scope" }, // EOTech Vudu 1-6x24 30mm riflescope
+                      { "item": "618ba92152ecee1505530bd3", "slot": "mod_mount", "parts": [ // Reptilia ROF-90 RMR mount for Geissele scope mounts (DDC)
+                        { "item": "688b4bd81cef2a61d0052738", "slot": "mod_scope" } // Trijicon SRO reflex sight (FDE)
+                      ] }
+                    ] },
+                    { "item": "68c294800f5ebd68290d6c20", "slot": "mod_barrel", "parts": [ // NL545 (GP) 5.45x39 11.5 inch barrel
+                      { "item": "68c2a99647eb77c6310b170f", "slot": "mod_gas_block" }, // NL545 gas block
+                      { "item": "609269c3b0e443224b421cc1", "slot": "mod_muzzle", "parts": [ // AR-15 SilencerCo ASR 5.56x45 flash hider
+                        { "item": "60926df0132d4d12c81fd9df", "slot": "mod_muzzle" } // SilencerCo Saker ASR 556 5.56x45 sound suppressor
+                      ] }
+                    ] },
+                    { "item": "5fb6564947ce63734e3fa1da", "slot": "mod_sight_rear" }, // KRISS Defiance low profile flip-up rear sight
+                    { "item": "68c2989dc9061bb2f50478f6", "slot": "mod_handguard", "parts": [ // NL545 10.5 inch M-LOK handguard (FDE)
+                      { "item": "5fb6567747ce63734e3fa1dc", "slot": "mod_sight_front" }, // KRISS Defiance low profile flip-up front sight
+                      { "item": "5b7be4895acfc400170e2dd5", "slot": "mod_foregrip", "parts": [ // Magpul M-LOK 4.1 inch rail
+                        { "item": "5c7fc87d2e221644f31c0298", "slot": "mod_foregrip" } // BCM GUNFIGHTER MOD 3 vertical foregrip
+                      ] }
+                    ] }
+                  ] },
+                  { "item": "5d15cf3bd7ad1a67e71518b2", "slot": "mod_pistol_grip" } // AR-15 Magpul MOE pistol grip (FDE)
+              ]
+            },
+            { // SVDS 7.62x54R sniper rifle for 1 BD dogtag •|| Green + 1 BD encryption keys
+              "item": "5c46fbd72e2216398b5a8c9c", "level": 4, "cost": { "6a461bf82b2264dbe10d0ee6": 1, "6a5f9cfcc409750b6e065592": 1 }, "parts": [
+                  { "item": "6197b229af1f5202c57a9bea", "slot": "mod_stock", "parts": [ // SVDS Lynx Arms Hinge buffer tube adapter
+                    { "item": "5c793fb92e221644f31bfb64", "slot": "mod_stock", "parts": [ // AR-15 Strike Industries Advanced Receiver Extension
+                      { "item": "602e620f9b513876d4338d9a", "slot": "mod_stock_000" } // AR-15 FAB Defense GL-CORE buttstock
+                    ] }
+                  ] },
+                  { "item": "5c88f24b2e22160bc12c69a6", "slot": "mod_magazine" }, // SVD 7.62x54R 20-round magazine
+                  { "item": "5c471cb32e221602b177afaa", "slot": "mod_barrel", "parts": [ // SVD 7.62x54R 565mm barrel
+                    { "item": "5e569a132642e66b0b68015c", "slot": "mod_mount" }, // SVD CAA DRG L-1 barrel mount rail
+                    { "item": "5c471bfc2e221602b21d4e17", "slot": "mod_muzzle", "parts": [ // SVDS 7.62x54R muzzle brake
+                      { "item": "5c471ba12e221602b3137d76", "slot": "mod_sight_front" }, // SVDS front sight
+                      { "item": "5e01e9e273d8eb11426f5bc3", "slot": "mod_muzzle", "parts": [ // SVDS Rotor 43 thread adapter
+                        { "item": "5e01ea19e9dc277128008c0b", "slot": "mod_muzzle" } // Rotor 43 7.62x54R sound suppressor
+                      ] }
+                    ] },
+                    { "item": "5c471c842e221615214259b5", "slot": "mod_gas_block" } // SVDS gas tube
+                  ] },
+                  { "item": "5dfce88fe9dc277128008b2e", "slot": "mod_reciever" }, // SVDS custom cut dust cover
+                  { "item": "6516b129609aaf354b34b3a8", "slot": "mod_pistol_grip", "parts": [ // SVDS Lynx Arms AK-series pistol grip adapter
+                    { "item": "6087e663132d4d12c81fd96b", "slot": "mod_pistolgrip" } // AK Custom Arms AGS-74 PRO + Sniper Kit pistol grip
+                  ] },
+                  { "item": "5dfcd0e547101c39625f66f9", "slot": "mod_mount_001", "parts": [ // SVD SAG MK1 chassis
+                    { "item": "5d0a29fed7ad1a002769ad08", "slot": "mod_scope", "parts": [ // KMZ 1P69 Weaver mount
+                      { "item": "5d0a3e8cd7ad1a6f6a3d35bd", "slot": "mod_scope", "parts": [ // KMZ 1P69 3-10x riflescope
+                        { "item": "5d0b5cd3d7ad1a3fe32ad263", "slot": "mod_tactical" } // KMZ 1P59 scope eyecup
+                      ] }
+                    ] },
+                    { "item": "5a9d6d13a2750c00164f6b03", "slot": "mod_foregrip", "parts": [ // Strike Industries KeyMod 6 inch rail
+                      { "item": "59fc48e086f77463b1118392", "slot": "mod_foregrip" } // Magpul RVG foregrip (Black)
+                    ] }
+                  ] }
+              ]
+            },
+            { "preset": "64cf7b7d8b48ea38c5030f65", "level": 4, "cost": { "6a5f9c49b8281c31a1062aea": 1, "6a5f9cfcc409750b6e065592": 2 } } // Kalashnikov PKP 7.62x54R infantry machine gun for 1 14-4 KORD SSD + 2 BD encryption keys
+          ]
+        },
+        {
+          // Therapist
+          "effectId": "trader_offers", "traderId": "54cb57776803fa99248b456e",
+          "offers": [
+            { "item": "5c94bbff86f7747ee735c08f", "level": 2, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // TerraGroup Labs access keycard for 1 BD encryption keys
+            { "item": "5c0530ee86f774697952d952", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 3, "6a5f9c49b8281c31a1062aea": 2 } }, // LEDX Skin Transilluminator for 3 BD encryption keys + 2 14-4 KORD SSD
+            { "item": "5c0e534186f7747fa1419867", "level": 3, "cost": { "6a461aed7391ab085a093760": 1 } }, // eTG-change regenerative stimulant injector for 1 BD dogtag •| Ferrum
+            { "item": "5c0e531d86f7747fa23f4d42", "level": 3, "cost": { "6a461bf82b2264dbe10d0ee6": 1 } }, // SJ6 TGLabs combat stimulant injector for 1 BD dogtag •|| Green
+            { "item": "637b620db7afa97bfc3d7009", "level": 3, "cost": { "6a461aed7391ab085a093760": 1 } }, // Trimadol stimulant injector for 1 BD dogtag •| Ferrum
+            { "item": "5ed51652f6c34d2cc26336a1", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // M.U.L.E. stimulant injector for 1 BD encryption keys
+            { "item": "59fb042886f7746c5005a7b2", "level": 3, "cost": { "6a5f9c25e8c84d8b0602f22a": 2, "6a461bf82b2264dbe10d0ee6": 3, "6a5f9c49b8281c31a1062aea": 2 } }, // Item case for 2 BD rugged laptop + 3 BD dogtag •|| Green + 2 14-4 KORD SSD
+            { "item": "5c0a840b86f7742ffa4f2482", "level": 4, "cost": { "6a5f9c25e8c84d8b0602f22a": 5, "6a461c41ec88c6b9a509fb17": 6, "6a5f9c49b8281c31a1062aea": 6 } } // T H I C C item case for 5 BD rugged laptop + 6 BD dogtag •||| Red + 6 14-4 KORD SSD
+          ]
+        },
+        {
+          // Peacekeeper
+          "effectId": "trader_offers", "traderId": "5935c25fb3acc3127c3d8cd9",
+          "offers": [
+            { "item": "65702652cfc010a0f5006a53", "level": 3, "cost": { "6a461aed7391ab085a093760": 2 } }, // 5.56x45mm M855A1 ammo pack (100 pcs) for 2 BD dogtag •| Ferrum
+            { "item": "67600a516f01341c9106ab4c", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // 6.8x51mm SIG Hybrid ammo pack (20 pcs) for 1 BD encryption keys
+            { "item": "6769b8e3c1a1466c850658a8", "level": 4, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // 7.62x51mm M80A1 ammo pack (20 pcs) for 1 BD encryption keys
+            { "preset": "66b0e484c84cc7141324fd6c", "level": 4, "cost": { "6a5f9c49b8281c31a1062aea": 1, "6a461aed7391ab085a093760": 1 } }, // Colt M4A1 5.56x45 assault rifle for 1 14-4 KORD SSD + 1 BD dogtag •| Ferrum
+            { // SIG MCX-SPEAR 6.8x51 assault rifle for 1 BD dogtag •|| Green + 1 14-4 KORD SSD
+              "item": "65290f395ae2ae97b80fdf2d", "level": 4, "cost": { "6a461bf82b2264dbe10d0ee6": 1, "6a5f9c49b8281c31a1062aea": 1 }, "parts": [
+                  { "item": "6529119424cbe3c74a05e5bb", "slot": "mod_reciever", "parts": [ // MCX-SPEAR 6.8x51 upper receiver
+                    { "item": "652910565ae2ae97b80fdf35", "slot": "mod_barrel", "parts": [ // MCX-SPEAR 6.8x51 13 inch barrel
+                      { "item": "652910bc24cbe3c74a05e5b9", "slot": "mod_gas_block" }, // MCX-SPEAR Adjustable Gas Piston
+                      { "item": "6529113b5ae2ae97b80fdf39", "slot": "mod_muzzle", "parts": [ // MCX-SPEAR Clutch-Lok QD 6.8x51 Shouldered Flash Hider
+                        { "item": "652911e650dc782999054b9d", "slot": "mod_muzzle" } // MCX-SPEAR SLX68-MG-QD 6.8x51 sound suppressor
+                      ] }
+                    ] },
+                    { "item": "652910ef50dc782999054b97", "slot": "mod_handguard", "parts": [ // MCX-SPEAR 11 inch M-LOK handguard
+                      { "item": "57cffb66245977632f391a99", "slot": "mod_foregrip" } // Magpul M-LOK AFG tactical foregrip (Black)
+                    ] },
+                    { "item": "558022b54bdc2dac148b458d", "slot": "mod_scope" } // EOTech EXPS3-0 holographic sight (Tan)
+                  ] },
+                  { "item": "65293c38fc460e50a509cb25", "slot": "mod_magazine" }, // AR-10 7.62x51 Lancer L7AWM 20-round magazine
+                  { "item": "5fbcc429900b1d5091531dd7", "slot": "mod_stock_000" }, // SIG Sauer Telescoping/Folding Stock
+                  { "item": "6529109524cbe3c74a05e5b7", "slot": "mod_charge" }, // MCX-SPEAR charging handle
+                  { "item": "5d15cf3bd7ad1a67e71518b2", "slot": "mod_pistol_grip" } // AR-15 Magpul MOE pistol grip (FDE)
+              ]
+            },
+            { "preset": "66b09209c84cc7141324eeeb", "level": 4, "cost": { "6a461aed7391ab085a093760": 1, "6a5f9cfcc409750b6e065592": 1 } }, // U.S. Ordnance M60E6 7.62x51 light machine gun (FDE) for 1 BD dogtag •| Ferrum + 1 BD encryption keys
+            { "item": "69f07893e761ac1c200ae15b", "level": 4, "cost": { "6a5f9cfcc409750b6e065592": 1 } } // Model 8230 CS gas grenade for 1 BD encryption keys
+          ]
+        },
+        {
+          // Mechanic
+          "effectId": "trader_offers", "traderId": "5a7c2eca46aef81a7ca2145d",
+          "offers": [
+            { "item": "57347ca924597744596b4e71", "level": 2, "cost": { "6a5f9c49b8281c31a1062aea": 1 } }, // Graphics card for 1 14-4 KORD SSD
+            { "item": "59fb023c86f7746d0d4b423c", "level": 3, "cost": { "6a5f9c25e8c84d8b0602f22a": 2, "6a461bf82b2264dbe10d0ee6": 2, "6a461aed7391ab085a093760": 3 } }, // Weapon case for 2 BD rugged laptop + 2 BD dogtag •|| Green + 3 BD dogtag •| Ferrum
+            { "item": "618ba27d9008e4636a67f61d", "level": 3, "cost": { "6a461aed7391ab085a093760": 1, "6a5f9c49b8281c31a1062aea": 1 } }, // Vortex Razor HD Gen.2 1-6x24 30mm riflescope for 1 BD dogtag •| Ferrum + 1 14-4 KORD SSD
+            { "item": "5b3b99475acfc432ff4dcbee", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // EOTech Vudu 1-6x24 30mm riflescope for 1 BD encryption keys
+            { "item": "657025dabfc87b3a34093256", "level": 4, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // 9x39mm SP-6 gs ammo pack (20 pcs) for 1 BD encryption keys
+            { "item": "5b6d9ce188a4501afc1b2b25", "level": 4, "cost": { "6a5f9c25e8c84d8b0602f22a": 4, "6a461c41ec88c6b9a509fb17": 2, "6a461bf82b2264dbe10d0ee6": 5 } }, // T H I C C Weapon case for 4 BD rugged laptop + 2 BD dogtag •||| Red + 5 BD dogtag •|| Green
+            { "preset": "68d69b3463cb18251102640c", "level": 4, "cost": { "6a461bf82b2264dbe10d0ee6": 1 } }, // AS VAL MOD.4 9x39 special assault rifle for 1 BD dogtag •|| Green
+            { "preset": "68ec0c1e4a10ddacb2069398", "level": 4, "cost": { "6a461aed7391ab085a093760": 1, "6a5f9c49b8281c31a1062aea": 1 } } // TKPD 9.3x64 carbine for 1 BD dogtag •| Ferrum + 1 14-4 KORD SSD
+          ]
+        },
+        {
+          // Ragman
+          "effectId": "trader_offers", "traderId": "5ac3b934156ae10c4430e83c",
+          "offers": [
+            { "item": "5a154d5cfcdbcb001a3b00da", "level": 3, "cost": { "6a461bf82b2264dbe10d0ee6": 1, "6a5f9c49b8281c31a1062aea": 1 } }, // Ops-Core FAST MT Super High Cut helmet (Black) for 1 BD dogtag •|| Green + 1 14-4 KORD SSD
+            { "item": "628e1ffc83ec92260c0f437f", "level": 3, "cost": { "6a461aed7391ab085a093760": 1 } }, // Gruppa 99 T30 backpack (Black) for 1 BD dogtag •| Ferrum
+            { "item": "656fae5f7c2d57afe200c0d7", "level": 3, "cost": { "6a5f9c49b8281c31a1062aea": 1, "6a461bf82b2264dbe10d0ee6": 1 } }, // GAC 3s15m ballistic plate for 1 14-4 KORD SSD + 1 BD dogtag •|| Green
+            { "item": "656efaf54772930db4031ff5", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // Granit 4 ballistic plates (Back) for 1 BD encryption keys
+            { "item": "656f611f94b480b8a500c0db", "level": 3, "cost": { "6a461aed7391ab085a093760": 1, "6a5f9cfcc409750b6e065592": 1 } }, // Granit 4 ballistic plate (Front) for 1 BD dogtag •| Ferrum + 1 BD encryption keys
+            { "item": "656fa53d94b480b8a500c0e4", "level": 3, "cost": { "6a461aed7391ab085a093760": 1, "6a5f9c49b8281c31a1062aea": 1 } }, // TallCom Guardian ballistic plate for 1 BD dogtag •| Ferrum + 1 14-4 KORD SSD
+            { "item": "5b4329f05acfc47a86086aa1", "level": 4, "cost": { "6a461c41ec88c6b9a509fb17": 1, "6a5f9c49b8281c31a1062aea": 1 } }, // DevTac Ronin Respirator for 1 BD dogtag •||| Red + 1 14-4 KORD SSD
+            { // Altyn assault helmet (Olive Drab) for 1 BD rugged laptop + 1 BD dogtag •| Ferrum
+              "item": "5aa7e276e5b5b000171d0647", "level": 4, "cost": { "6a5f9c25e8c84d8b0602f22a": 1, "6a461aed7391ab085a093760": 1 }, "parts": [
+                  { "item": "5aa7e373e5b5b000137b76f0", "slot": "mod_equipment" } // Altyn helmet face shield
+              ]
+            },
+            { "item": "639346cc1c8f182ad90c8972", "level": 4, "cost": { "6a5f9cfcc409750b6e065592": 1 } }, // Tasmanian Tiger Trooper 35 backpack (Khaki) for 1 BD encryption keys
+            { "item": "5c0e66e2d174af02a96252f4", "level": 4, "cost": { "6a461bf82b2264dbe10d0ee6": 1, "6a5f9cfcc409750b6e065592": 2 } } // Velocity Systems SLAAP Plate (Tan) for 1 BD dogtag •|| Green + 2 BD encryption keys
+          ]
+        },
+        {
+          // Jaeger
+          "effectId": "trader_offers", "traderId": "5c0647fdd443bc2504c2d371",
+          "offers": [
+            { // Accuracy International AXMC .338 LM bolt-action sniper rifle for 1 BD encryption keys + 1 14-4 KORD SSD
+              "item": "627e14b21713922ded6f2c15", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 1, "6a5f9c49b8281c31a1062aea": 1 }, "parts": [
+                  { "item": "62811cd7308cb521f87a8f99", "slot": "mod_charge" }, // AI AXMC .338 LM bolt assembly
+                  { "item": "62811e335631d45211793c95", "slot": "mod_pistol_grip", "parts": [ // AI AXMC GTAC AR-type pistol grip adapter
+                    { "item": "6113cc78d3a39d50044c065a", "slot": "mod_pistol_grip" }, // AR-15 F1 Firearms Skeletonized Style 2 PC pistol grip
+                    { "item": "6281204f308cb521f87a8f9b", "slot": "mod_reciever", "parts": [ // AI AXMC .338 LM chassis
+                      { "item": "62811fbf09427b40ab14e767", "slot": "mod_reciever", "parts": [ // AI AXMC upper receiver
+                        { "item": "628121434fa03b6b6c35dc6a", "slot": "mod_barrel", "parts": [ // AI AXMC .338 LM 28 inch barrel
+                          { "item": "612e0d81290d254f5e6b291a", "slot": "mod_muzzle", "parts": [ // AWC PSR .338 LM muzzle brake
+                            { "item": "63877c99e785640d436458ea", "slot": "mod_muzzle" } // AWC Thor PSR XL multi-caliber sound suppressor
+                          ] }
+                        ] },
+                        { "item": "62811f461d5df4475f46a332", "slot": "mod_scope", "parts": [ // AI AX-50 34mm scope mount
+                          { "item": "62850c28da09541f43158cca", "slot": "mod_scope" } // Schmidt & Bender PM II 5-25x56 34mm riflescope
+                        ] }
+                      ] },
+                      { "item": "6281209662cba23f6c4d7a19", "slot": "mod_handguard", "parts": [ // AI AXMC AX KeySlot 16 inch handguard
+                        { "item": "628120c21d5df4475f46a337", "slot": "mod_mount_000", "parts": [ // AI AXMC AT X Top Rail 
+                          { "item": "61605d88ffa6e502ac5e7eeb", "slot": "mod_tactical" } // Wilcox RAPTAR ES Tactical Rangefinder
+                        ] },
+                        { "item": "628120d309427b40ab14e76d", "slot": "mod_mount_001" }, // AI AXMC Adapter Kit short length rail
+                        { "item": "628120dd308cb521f87a8fa1", "slot": "mod_mount_002" } // AI AXMC Adapter Kit medium length rail
+                      ] },
+                      { "item": "6281212a09427b40ab14e770", "slot": "mod_foregrip" } // AI AXMC padded handguard grip
+                    ] },
+                    { "item": "62811f828193841aca4a45c3", "slot": "mod_stock_000" } // AI AXMC AX buttstock
+                  ] },
+                  { "item": "628120fd5631d45211793c9f", "slot": "mod_magazine" } // AI AXMC .338 LM 10-round magazine
+              ]
+            },
+            { "item": "6489848173c462723909a14b", "level": 4, "cost": { "6a461bf82b2264dbe10d0ee6": 1, "6a5f9cfcc409750b6e065592": 1 } }, // .338 Lapua Magnum AP ammo pack (20 pcs) for 1 BD dogtag •|| Green + 1 BD encryption keys
+            { "item": "5d235bb686f77443f4331278", "level": 4, "cost": { "6a5f9c25e8c84d8b0602f22a": 1, "6a461c41ec88c6b9a509fb17": 2, "6a461bf82b2264dbe10d0ee6": 2 } }, // S I C C organizational pouch for 1 BD rugged laptop + 2 BD dogtag •||| Red + 2 BD dogtag •|| Green
+            { // SWORD International Mk-18 .338 LM marksman rifle for 1 BD dogtag •||| Red + 2 BD dogtag •|| Green
+              "item": "5fc22d7c187fea44d52eda44", "level": 4, "cost": { "6a461c41ec88c6b9a509fb17": 1, "6a461bf82b2264dbe10d0ee6": 2 }, "parts": [
+                  { "item": "5fc23426900b1d5091531e15", "slot": "mod_magazine" }, // Mk-18 .338 LM 10-round magazine
+                  { "item": "5c793fb92e221644f31bfb64", "slot": "mod_stock_001", "parts": [ // AR-15 Strike Industries Advanced Receiver Extension
+                    { "item": "58d2946386f774496974c37e", "slot": "mod_stock_000", "parts": [ // AR-15 Magpul MOE Carbine stock (FDE)
+                      { "item": "58d2912286f7744e27117493", "slot": "mod_stock" } // Magpul MOE Carbine rubber buttpad
+                    ] }
+                  ] },
+                  { "item": "5fc278107283c4046c581489", "slot": "mod_reciever", "parts": [ // Mk-18 .338 LM upper receiver
+                    { "item": "5c18b9192e2216398b5a8104", "slot": "mod_sight_rear" }, // Magpul MBUS Gen2 flip-up rear sight (FDE)
+                    { "item": "5fc23678ab884124df0cd590", "slot": "mod_barrel", "parts": [ // Mk-18 .338 LM 24 inch barrel
+                      { "item": "5fc2360f900b1d5091531e19", "slot": "mod_gas_block" }, // Mk-18 gas block
+                      { "item": "612e0d81290d254f5e6b291a", "slot": "mod_muzzle", "parts": [ // AWC PSR .338 LM muzzle brake
+                        { "item": "63877c99e785640d436458ea", "slot": "mod_muzzle" } // AWC Thor PSR XL multi-caliber sound suppressor
+                      ] }
+                    ] },
+                    { "item": "5fc235db2770a0045c59c683", "slot": "mod_handguard", "parts": [ // Mk-18 18 inch handguard
+                      { "item": "5c18b90d2e2216152142466b", "slot": "mod_sight_front" }, // Magpul MBUS Gen2 flip-up front sight (FDE)
+                      { "item": "57cffcd624597763133760c5", "slot": "mod_foregrip" }, // Magpul M-LOK AFG tactical foregrip (FDE)
+                      { "item": "61605d88ffa6e502ac5e7eeb", "slot": "mod_tactical_000" }, // Wilcox RAPTAR ES Tactical Rangefinder
+                      { "item": "5b7be47f5acfc400170e2dd2", "slot": "mod_mount_000" } // Magpul M-LOK 2.5 inch rail
+                    ] },
+                    { "item": "62811f461d5df4475f46a332", "slot": "mod_scope", "parts": [ // AI AX-50 34mm scope mount
+                      { "item": "62850c28da09541f43158cca", "slot": "mod_scope" } // Schmidt & Bender PM II 5-25x56 34mm riflescope
+                    ] }
+                  ] },
+                  { "item": "5d025cc1d7ad1a53845279ef", "slot": "mod_pistol_grip" } // AR-15 HK Ergo PSG-1 style pistol grip
+              ]
+            },
+            { // Sako TRG M10 .338 LM bolt-action sniper rifle for 1 BD encryption keys + 1 14-4 KORD SSD
+              "item": "673cab3e03c6a20581028bc1", "level": 4, "cost": { "6a5f9cfcc409750b6e065592": 1, "6a5f9c49b8281c31a1062aea": 1 }, "parts": [
+                  { "item": "673cb4054ff4aa8f86076f4a", "slot": "mod_charge" }, // Sako TRG M10 .338 LM bolt assembly
+                  { "item": "673cb491280680de5e02ff36", "slot": "mod_reciever", "parts": [ // Sako TRG M10 .338 LM receiver
+                    { "item": "67405fd0812f476fb2020066", "slot": "mod_handguard", "parts": [ // Sako TRG M10 M-LOK 15 inch handguard assembly
+                      { "item": "671126b049e181972e0681fa", "slot": "mod_mount_002", "parts": [ // Magpul M-LOK Bipod Mount
+                        { "item": "5888961624597754281f93f3", "slot": "mod_bipod" } // Harris S-BRM 6-9" Bipod
+                      ] },
+                      { "item": "673cb81f5b1511adb10cd326", "slot": "mod_foregrip" } // Sako TRG M10 grip pad
+                    ] },
+                    { "item": "673cb51e093e0ea7fd0b8746", "slot": "mod_mount", "parts": [ // Sako TRG M10 scope mount
+                      { "item": "6761759e7ee06333f108bf86", "slot": "mod_scope", "parts": [ // Leupold Mark IMS 35mm ring scope mount
+                        { "item": "676175789dcee773150c6925", "slot": "mod_scope" } // Leupold Mark 5HD 5-25x56mm 35mm riflescope (FDE)
+                      ] }
+                    ] },
+                    { "item": "67405e3b83ac5c69ae025406", "slot": "mod_barrel", "parts": [ // Sako TRG M10 .338 LM 27 inch barrel
+                      { "item": "673f0a9370a3ddcf0d0ee0b8", "slot": "mod_muzzle" } // Sako TRG PGM Precision .338 LM sound suppressor
+                    ] }
+                  ] },
+                  { "item": "673cb212e695740be0047a46", "slot": "mod_stock", "parts": [ // Sako TRG M10 chassis
+                    { "item": "673ddbb567c759b3c90e5f76", "slot": "mod_mount_000" } // Sako TRG M10 rear hook
+                  ] },
+                  { "item": "673cbdfad0453ba50c0f76d6", "slot": "mod_magazine" } // Sako TRG M10 .338 LM 8-round magazine
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -183,6 +465,19 @@
         { "effectId": "hideout_fir", "mode": "not_require" }
       ]
     }
+  ],
+
+  // The season's achievements that depend on the character. The game shows them to everyone, and these are the rules for earning them.
+  //   "level"             the level to reach
+  //   "positiveAtMost"    how many chosen benefits the character may have
+  //   "negativeAtLeast"   how many chosen drawbacks it needs, without the ones under "notCounting"
+  //   "modifiers"         modifiers it needs to have
+  // Characters without any modifiers don't earn them.
+  "achievements": [
+    { "id": "6a59f64965aa8755e000b95c", "name": "Believer", "level": 30 },
+    { "id": "6a59f63cacaee8fa5d013981", "name": "Don't Need Any Help", "level": 30, "positiveAtMost": 0 },
+    { "id": "6a5df324129316dcbe0da3da", "name": "I Had a Plan", "level": 30, "negativeAtLeast": 10, "notCounting": ["Underdog"] },
+    { "id": "6a5df752accb14ca770ccb07", "name": "Genetic Lottery", "level": 30, "modifiers": ["Hemophilia", "Osteoporosis", "Polydipsia", "Allergic", "Third Leg"] }
   ],
 
   // Rules to choose from. Drawbacks give points (above 0), benefits cost points (below 0).

@@ -7,6 +7,8 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 - **30+ personal modifiers from Season 1 (Kord Breach).** Take drawbacks to earn points and spend them on benefits. For example, Hemophilia (+2) and Incompetent (+10) pay for Kappa Protocol (-12).
 - **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs, Armor Shortage, Black Division and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character.
 - **Black Division, like in the season.** Squads of four can be on Woods, Shoreline, Streets and Ground Zero (level 21+), and they replace the Raiders in The Lab. How often and where is up to you.
+- **The season's trades.** 44 offers for what Black Division carries: dogtags, encryption keys, SSDs and laptops buy weapons, armor, ammo packs, cases and more.
+- **Four season achievements** for your character's modifiers: Believer, Don't Need Any Help, I Had a Plan and Genetic Lottery.
 - **The Modifiers tab** in Character > Skills, showing what your character has.
 - **An optional Edit button** on that tab, to change the modifiers of a character you already have. Off by default.
 - **Everything can be changed.** Hide or rebalance any built-in modifier in one JSON file.
@@ -25,6 +27,8 @@ Needs SPT 5.0.x and no other mods.
 4. Start the game with a new profile, choose **PvE Zone** and create your character. The PvP Season card stays locked, which is normal. The modifier pages come after choosing your appearance.
 
 Characters you already have keep working and stay as they are. To give them modifiers, turn on `Allow editing` (see Settings).
+
+Updating from 1.1.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. Characters with Black Division get the trades by themselves, and characters who already meet an achievement's rules earn it the next time you reach the main menu.
 
 Updating from 1.0.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. The first time the server starts, characters you made with 1.0.0 get Black Division and Armor Shortage, which should have been in it from the start. If you don't want them, open `SPT_Runtime/user/mods/SeasonalCharacter/seasons/Kord Breach.json`, set `addToExisting` to `false` at both (or only one) and restart the server and the game. They're then taken off those characters again, and later updates won't bring them back. Characters without any modifiers stay as they are.
 
@@ -51,6 +55,19 @@ Lucky and Unlucky are off in that file, because they have no effect in SPT's dat
 **Armor Shortage.** Traders don't sell 64 of their armor offers: plates, helmets, face shields, body armor and plate carriers. They're the ones Kord Breach's traders were missing in tarkov.dev's data of the season. You can still find them in raid or buy them from other sellers on the flea market. The list is in the same file with each item's name next to it; delete a line to keep that offer, or set `enabled` to `false` to turn all of it off.
 
 **Black Division.** Its `effects` in the same file have a chance for each map. It's 38%, like in most of the season; the last weeks had 100%. You can add other maps the same way (`HOW-TO.md` lists them). The Lab is the line with `swap_spawns`: delete it to keep the Raiders. Tasks that ask for Raiders count Black Division too while that line is there.
+
+**Trades.** They belong to Black Division, so a character without that modifier doesn't have them. You need the trader's usual loyalty level, and they aren't listed on the flea market. Each one is a line or block in the same file: delete the ones you don't want, or change the price.
+
+| You need | Who has it |
+|---|---|
+| BD dogtag (Ferrum), encryption keys | Every member of the season's squads. In The Lab, about 1 in 3 has the dogtag and 1 in 5 the keys. |
+| KORD SSD, rugged laptop | The season's squads: 20% and 8% for each member. In The Lab 5% and 2%. |
+| BD dogtag (Green) | Black Division squad leaders on Icebreaker and Terminal |
+| BD dogtag (Red) | Wedge on Icebreaker |
+
+Black Division dropped SSDs and laptops in the season too, but I couldn't find how often, so those chances are a guess. So is the one for keys in The Lab. They're under `bot_loot`.
+
+**Achievements.** All four need level 30 and at least one modifier. Believer needs nothing else, Don't Need Any Help means no benefits, I Had a Plan means 10 drawbacks without counting Underdog, and Genetic Lottery means Hemophilia, Osteoporosis, Polydipsia, Allergic and Third Leg together. The rules are at `achievements` in the same file. The season's two achievements for tasks aren't in, because those tasks aren't in SPT.
 
 **With other spawn mods.** They have the last word. The squads are normal spawns in the map data, so a spawn mod can change or remove them. If it adds the season's Black Division to a map itself, this mod leaves that map to it. In The Lab only the kind of bot changes, not the chances, places or times. To leave Black Division to another mod completely, set its `enabled` to `false`.
 
@@ -184,7 +201,7 @@ dotnet build Server -c Release -p:SptRoot="C:\SPT"
 python package.py
 ```
 
-`package.py` writes `SeasonalCharacter-1.1.0.zip`.
+`package.py` writes `SeasonalCharacter-1.2.0.zip`.
 
 Each release is built from the tag with its version. To compare your own build with it, add `-p:IncludeSourceRevisionInInformationalVersion=false` to both build commands. The client DLL then comes out identical. The server DLL differs only in a name that .NET generates from the folder it was built in.
 

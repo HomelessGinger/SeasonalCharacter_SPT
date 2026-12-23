@@ -12,7 +12,7 @@ namespace SeasonalCharacter;
 /// The game applies season modifiers to any character that has them, and has finished screens for choosing and viewing them.
 /// It only hides those screens outside the PvP season, so this opens them for PvE.
 /// </summary>
-[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.1.0")]
+[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.2.0")]
 [BepInDependency("com.sptushonka.core")]
 public sealed class Plugin : BasePlugin
 {

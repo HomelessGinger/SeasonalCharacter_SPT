@@ -67,18 +67,20 @@ public sealed class Shortage(SeasonData data, TradersTable traders, TemplateTabl
 
 /// <summary>The one place a player's offers come from: the trader's screen, the flea market and buying.</summary>
 [Injectable(InjectionType.Singleton)]
-public sealed class ShortagePatch : AbstractPatch
+public sealed class OffersPatch : AbstractPatch
 {
     private static Shortage _shortage = null!;
-    private static ISptLogger<ShortagePatch> _logger = null!;
-    public ShortagePatch(Shortage shortage, ISptLogger<ShortagePatch> logger) => (_shortage, _logger) = (shortage, logger);
+    private static Trades _trades = null!;
+    private static ISptLogger<OffersPatch> _logger = null!;
+    public OffersPatch(Shortage shortage, Trades trades, ISptLogger<OffersPatch> logger) => (_shortage, _trades, _logger) = (shortage, trades, logger);
 
     protected override MethodBase GetTargetMethod() => typeof(TraderAssortHelper).GetMethod(nameof(TraderAssortHelper.GetAssort))!;
 
     [PatchPostfix]
-    public static void Postfix(MongoId sessionId, MongoId traderId, TraderAssort __result)
+    public static void Postfix(MongoId sessionId, MongoId traderId, bool showLockedAssorts, TraderAssort __result)
     {
-        try { _shortage.Apply(sessionId, traderId, __result); }
+        // In this order, because a season's own trades may be for the armor that's missing otherwise.
+        try { _shortage.Apply(sessionId, traderId, __result); _trades.Apply(sessionId, traderId, __result, showLockedAssorts); }
         catch (Exception e) { _logger.Error($"[Seasonal Character] couldn't fit a trader's offers to the character: {e}"); }
     }
 }

@@ -317,12 +317,13 @@ public sealed class CreateProfilePatch : AbstractPatch
 }
 
 [Injectable]
-public sealed class MailTimer(CharacterSetup setup) : SPTarkov.Server.Core.DI.IOnUpdate
+public sealed class MailTimer(CharacterSetup setup, Achievements achievements) : SPTarkov.Server.Core.DI.IOnUpdate
 {
-    public Task<bool> OnUpdateAsync(long secondsSinceLastRun, CancellationToken cancellationToken)
+    public async Task<bool> OnUpdateAsync(long secondsSinceLastRun, CancellationToken cancellationToken)
     {
-        if (secondsSinceLastRun < 60) return Task.FromResult(false);
+        if (secondsSinceLastRun < 60) return false;
         setup.SendMail();
-        return Task.FromResult(true);
+        await achievements.CheckAll();
+        return true;
     }
 }

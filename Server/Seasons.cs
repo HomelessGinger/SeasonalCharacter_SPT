@@ -22,7 +22,7 @@ namespace SeasonalCharacter.Server;
 /// when that file is missing or has a mistake in it.
 /// </summary>
 [Injectable(InjectionType.Singleton)]
-public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, ImageRouter images, ImageRouterService imageRoutes, TemplateTable templates, MapSpawns spawns, Shortage shortage, JsonUtil json, ISptLogger<SeasonFiles> logger)
+public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, ImageRouter images, ImageRouterService imageRoutes, TemplateTable templates, MapSpawns spawns, Shortage shortage, Trades trades, BotLoot loot, Achievements achievements, JsonUtil json, ISptLogger<SeasonFiles> logger)
 {
     private const string ImageBase = "/files/seasonal-perks/";
     private static readonly JsonDocumentOptions Lenient = new() { CommentHandling = JsonCommentHandling.Skip, AllowTrailingCommas = true };
@@ -71,7 +71,15 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
     private sealed class Problem(string message) : Exception(message);
 
     /// <summary>Effects done by this mod's own code. They don't need to be listed under "codeEffects".</summary>
-    private static readonly string[] Own = [MapSpawns.Extra, MapSpawns.Swap, Shortage.Id];
+    public static readonly string[] Own = [MapSpawns.Extra, MapSpawns.Swap, Shortage.Id, Trades.Id, BotLoot.Id];
+
+    private string? ProblemOf(string effectId, JsonObject effect) => effectId switch
+    {
+        Shortage.Id => shortage.Problem(effect),
+        Trades.Id => trades.Problem(effect),
+        BotLoot.Id => loot.Problem(effect),
+        _ => spawns.Problem(effect),
+    };
 
     private static readonly string Folder = System.IO.Path.Combine(System.IO.Path.GetDirectoryName(typeof(SeasonFiles).Assembly.Location)!, "seasons");
     private List<(string Name, JsonObject Root)>? _seasons;
@@ -112,9 +120,15 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
 
         // Text that wasn't changed stays the game's own, which is translated.
         foreach (var key in _text.Keys.Where(k => english.GetValueOrDefault(k) == _text[k]).ToList()) _text.Remove(key);
-        if (_text.Count == 0) return;
         foreach (var language in locales.Global.Values)
-            language.AddTransformer(words => { if (words is not null) foreach (var (k, v) in _text) words[k] = v; return words; });
+            language.AddTransformer(words =>
+            {
+                if (words is null) return words;
+                foreach (var (k, v) in _text) words[k] = v;
+                // The game has no text for the first line of its message about a new achievement, and would show this name.
+                if (words.TryGetValue("Achievements/Tab/SeasonalRarity", out var seasonal)) words.TryAdd("AchievementUnlocked", seasonal);
+                return words;
+            });
     }
 
     private void Try(string file, Action load)
@@ -176,6 +190,8 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
                 Exclude(perk, match);
                 Exclude(match, perk);
             }
+        if (on) foreach (var node in root["achievements"] as JsonArray ?? [])
+            if ((node is JsonObject source ? achievements.Add(source) : "an achievement isn't a { } block") is { } wrong) logger.Warning($"[Seasonal Character] {season}: {wrong}, so it was left out");
         logger.Info($"[Seasonal Character] {season}: {added.Count(a => a.Perk.Type == "personal")} to choose from and {added.Count(a => a.Perk.Type == "common")} for everyone");
     }
 
@@ -220,8 +236,11 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
             var effect = effects[i] as JsonObject ?? throw new Problem("an effect isn't a { } block");
             if (effect["effectId"]?.GetValue<string>() is { } effectId && byCode.Contains(effectId))
             {
-                if (Own.Contains(effectId) && (effectId == Shortage.Id ? shortage.Problem(effect) : spawns.Problem(effect)) is { } wrong) throw new Problem(wrong);
-                code.Add(effect);
+                var wrong = Own.Contains(effectId) ? ProblemOf(effectId, effect) : null;
+                // These come in long lists, so a slip in one shouldn't take the whole modifier with it.
+                if (wrong is not null && (effectId is Trades.Id or BotLoot.Id)) logger.Warning($"[Seasonal Character] {season}: one \"{effectId}\" of \"{name ?? id}\" was left out: {wrong}");
+                else if (wrong is not null) throw new Problem(wrong);
+                else code.Add(effect);
                 effects[i] = new JsonObject { ["effectId"] = "stub" };
             }
             else Check(effect, id, mail is not null, letters);

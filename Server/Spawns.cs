@@ -89,10 +89,14 @@ public sealed class MapSpawns(SeasonData data, LocationTable locations, BotTable
     private readonly ConcurrentDictionary<MongoId, bool> _changed = [];
     public bool Changed(MongoId sessionId) => _changed.GetValueOrDefault(sessionId);
 
+    /// <summary>The map of that raid. Bots are made one by one later, and SPT doesn't say which map they're for.</summary>
+    private readonly ConcurrentDictionary<MongoId, string> _map = [];
+    public bool IsOn(MongoId sessionId, string map) => _map.TryGetValue(sessionId, out var id) && Map(map)?.Id == id;
+
     /// <summary>Fits a raid's own copy of the map to the character.</summary>
     public void Prepare(MongoId sessionId, LocationBase raid)
     {
-        _changed[sessionId] = false;
+        (_changed[sessionId], _map[sessionId]) = (false, raid.Id);
         if (raid.BossLocationSpawn is null || !saves.ProfileExists(sessionId)) return;
         var pmc = saves.GetProfile(sessionId).CharacterData?.PmcData;
         var mine = (pmc?.SeasonalPerks ?? []).Select(p => p.ToString()).Where(data.CodeEffects.ContainsKey).ToHashSet();

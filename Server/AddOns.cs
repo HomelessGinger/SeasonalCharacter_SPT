@@ -37,7 +37,7 @@ public sealed record EditRequest : IRequestData
 
 /// <summary>What the client half asks for: once per game start what it needs to know about the modifiers, at each raid whether its spawns were changed, and a change when the player saves one.</summary>
 [Injectable]
-public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup setup, MapSpawns spawns, IEnumerable<IModifierEffect> server) : StaticRouter(json,
+public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup setup, MapSpawns spawns, Achievements achievements, IEnumerable<IModifierEffect> server) : StaticRouter(json,
 [
     new RouteAction<EmptyRequestData>("/seasonalcharacter/info", (_, _, _, _, _) => new ValueTask<string>(new JsonObject
     {
@@ -50,5 +50,10 @@ public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup set
         }))),
     }.ToJsonString())),
     new RouteAction<EmptyRequestData>("/seasonalcharacter/raid", (_, _, sessionId, _, _) => new ValueTask<string>(new JsonObject { ["changed"] = spawns.Changed(sessionId) }.ToJsonString())),
-    new RouteAction<EditRequest>("/seasonalcharacter/edit", async (_, request, sessionId, _, _) => (await setup.Edit(sessionId, request.Modifiers)).ToJsonString()),
+    new RouteAction<EditRequest>("/seasonalcharacter/edit", async (_, request, sessionId, _, _) =>
+    {
+        var reply = await setup.Edit(sessionId, request.Modifiers);
+        await achievements.Check(sessionId);
+        return reply.ToJsonString();
+    }),
 ]);

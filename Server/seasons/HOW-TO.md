@@ -67,6 +67,8 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `extra_spawns` | `bot`, `maps` (a chance from 0 to 100 for each). Optional: `escorts` (how many others come along, such as `3`, or `"1,2,2"` to pick one of these), `zones`, `time` in seconds (leave it out to have them there from the start) |
 | `swap_spawns` | `from`, `to` (kinds of bots), `maps` (a list) |
 | `trader_shortage` | `traderId`, `offers` (a list, see below) |
+| `trader_offers` | `traderId`, `offers` (a list, see below) |
+| `bot_loot` | `bots` (a list), `items` (a chance from 0 to 100 for each item ID). Optional: `maps` (a list, leave it out for every map) |
 | `stub` | nothing, and does nothing |
 
 For the longer ones (`itemFilter`, `subEffects`), copy from a modifier in `Kord Breach.json`.
@@ -92,6 +94,43 @@ For the longer ones (`itemFilter`, `subEffects`), copy from a modifier in `Kord 
 - `pay` is `"cash"` or `"barter"`, `level` is the loyalty level, and `plates` is `true` or `false` for armor that comes with or without plates in it.
 - Every trader's ID is in Armor Shortage in `Kord Breach.json`, except Therapist (`54cb57776803fa99248b456e`) and Jaeger (`5c0647fdd443bc2504c2d371`). It doesn't work on Fence.
 - Offers from other players on the flea market stay.
+
+### Offers only this character gets
+
+`trader_offers` gives one trader more offers, for characters with the modifier. This one has Prapor swap an encryption key for a pack of ammo at loyalty level 3:
+
+`{ "effectId": "trader_offers", "traderId": "54cb50c76803fa8b248b4571", "offers": [ { "item": "5737292724597765e5728562", "level": 3, "cost": { "6a5f9cfcc409750b6e065592": 1 } } ] }`
+
+- `cost` is a list of item IDs with how many of each. For money, use roubles (`5449016a4bdc2d6f028b456f`), dollars (`5696686a4bdc2da3298b456a`) or euros (`569668774bdc2da2298b4568`).
+- `level` is the loyalty level, 1 if you leave it out.
+- Weapons, helmets and armor come the way SPT has them by default. For another build, use `"preset"` with a preset's ID instead of `"item"`, or list the `parts` yourself, each with its own `parts` if it has any. Black Division in `Kord Breach.json` has examples.
+- The stock doesn't run out, and the offers aren't on the flea market. It doesn't work on Fence.
+
+### Extra loot on bots
+
+`bot_loot` puts items in a bot's backpack, pockets or rig, on top of what it already has. If there's no room, the item is left out. This one gives a quarter of the Raiders on Reserve a graphics card:
+
+`{ "effectId": "bot_loot", "bots": ["pmcBot"], "maps": ["rezervbase"], "items": { "57347ca924597744596b4e71": 25 } }`
+
+A mistake in a `trader_offers` or `bot_loot` only leaves out that one effect, not the whole modifier.
+
+## Achievements
+
+A season file can also give achievements the game has but never awards in SPT. They go in a list called `"achievements"` next to `"common"` and `"personal"`:
+
+`"achievements": [ { "id": "6a59f63cacaee8fa5d013981", "name": "Don't Need Any Help", "level": 30, "positiveAtMost": 0 } ]`
+
+| Part | Meaning |
+|---|---|
+| `id` | The achievement's ID. It has to be one the game knows. |
+| `name` | Only for the server window. |
+| `level` | The level to reach. |
+| `positiveAtMost`, `negativeAtLeast` | How many chosen benefits it may have, and how many drawbacks it needs. |
+| `notCounting` | Modifiers that don't count for those two. |
+| `modifiers` | Modifiers the character needs to have, all of them. |
+| `enabled` | `false` turns it off. |
+
+Only characters with at least one modifier can earn them. They're given at the main menu: when the game starts, after a raid, or within a minute.
 
 ## Effects that need code
 
