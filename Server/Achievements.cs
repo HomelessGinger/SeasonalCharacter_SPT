@@ -24,20 +24,22 @@ namespace SeasonalCharacter.Server;
 [Injectable(InjectionType.Singleton)]
 public sealed class Achievements(SeasonData data, TemplateTable templates, SaveServer saves, RewardHelper rewards, LobbySocketChannel channel, ISptLogger<Achievements> logger)
 {
-    private sealed record Rule(MongoId Id, string Name, int Level, int? MostPositive, int? LeastNegative, List<string> Uncounted, List<string> Needed);
+    private sealed record Rule(MongoId Id, string? Season, string Name, int Level, int? MostPositive, int? LeastNegative, List<string> Uncounted, List<string> Needed);
 
     private readonly Dictionary<string, Rule> _rules = [];
     private readonly SemaphoreSlim _one = new(1);
 
     /// <summary>What's wrong with an entry of the season file, or null if it was added.</summary>
-    public string? Add(JsonObject source)
+    /// <param name="season">Only characters of this season can earn it. Null if the file isn't a season, which may be changing one that is.</param>
+    public string? Add(JsonObject source, string? season)
     {
         var id = source["id"]?.GetValue<string>();
         if (id is null || !MongoId.IsValidMongoId(id) || templates.Achievements.All(a => a.Id.ToString() != id)) return $"there's no achievement with the ID \"{id}\"";
+        season ??= _rules.GetValueOrDefault(id)?.Season;
         _rules.Remove(id);
         if (source["enabled"]?.GetValue<bool>() == false) return null;
         List<string> Names(string key) => [.. (source[key] as JsonArray ?? []).Select(x => x!.GetValue<string>())];
-        _rules[id] = new Rule(new MongoId(id), source["name"]?.GetValue<string>() ?? id, source["level"]?.GetValue<int>() ?? 1,
+        _rules[id] = new Rule(new MongoId(id), season, source["name"]?.GetValue<string>() ?? id, source["level"]?.GetValue<int>() ?? 1,
             source["positiveAtMost"]?.GetValue<int>(), source["negativeAtLeast"]?.GetValue<int>(), Names("notCounting"), Names("modifiers"));
         return null;
     }
@@ -70,8 +72,9 @@ public sealed class Achievements(SeasonData data, TemplateTable templates, SaveS
             var profile = saves.GetProfile(sessionId);
             if (profile.CharacterData?.PmcData is not { Info.Level: { } level, Achievements: { } earned, SeasonalPerks: { Count: > 0 } perks } pmc) return;
             var mine = perks.Select(p => p.ToString()).ToHashSet();
+            var seasons = data.Seasons.Of(profile);
             var chosen = data.Personal.Where(p => mine.Contains(p.Id.ToString())).ToList();
-            foreach (var rule in _rules.Values.Where(r => !earned.ContainsKey(r.Id) && level >= r.Level && Fits(r, chosen, mine)).ToList())
+            foreach (var rule in _rules.Values.Where(r => !earned.ContainsKey(r.Id) && level >= r.Level && data.Seasons.IsIn(r.Season, seasons) && Fits(r, chosen, mine)).ToList())
             {
                 rewards.AddAchievementToProfile(profile, rule.Id);
                 await saves.SaveProfileAsync(sessionId);

@@ -44,6 +44,7 @@ internal static class Editor
         foreach (var p in perks._activePersonalPerks) Had.Add(p.Id.ToString());
         Picked.Clear();
         Picked.UnionWith(Had);
+        foreach (var id in Had) Choice.Now.Pick(id);
         Refresh();
     }
 
@@ -66,6 +67,17 @@ internal static class Editor
         Refresh();
     }
 
+    private static void Switch(string from, string to)
+    {
+        if (from == to) return;
+        Choice.Now.Pick(to);
+        if (Picked.Remove(from)) Picked.Add(to);
+        Refresh();
+    }
+
+    /// <summary>The character's seasons, and anything else it has.</summary>
+    private static bool Shows(string id) => Choice.Now.Shows(id) || Had.Contains(id) && !Choice.Now.Has(id);
+
     private static bool Stuck(string id) => Had.Contains(id) && ServerInfo.Permanent.Contains(id);
 
     private static void Refresh()
@@ -84,8 +96,16 @@ internal static class Editor
                 {
                     card.transform.SetAsLastSibling();
                     CommonToggles.Attach(card, id, _list._personalPerkTemplate, Picked.Contains, Stuck(id) ? null : Toggle);
+                    CardExtras.Versions(card.transform, id, card._name, _ => null, Stuck(id) ? null : to => Switch(id, to));
+                    card.gameObject.SetActive(Shows(id));
                 }
         }
+
+        var (order, common) = (new List<string>(), new Dictionary<string, Transform>());
+        foreach (var p in perks._allCommonPerks) order.Add(p.Id.ToString());
+        foreach (var card in _list._commonPerksContainer.GetComponentsInChildren<SeasonalCommonPerkView>(false))
+            if (CommonToggles.IdOf(card) is { } id) common[id] = card.transform;
+        Choice.Sort(order, common);
 
         foreach (var p in perks._allPersonalPerks) _list.ShowPersonalPerk(p);
         var cards = new Dictionary<string, SeasonalPersonalPerkView>();
@@ -93,6 +113,8 @@ internal static class Editor
             foreach (var card in box.GetComponentsInChildren<SeasonalPersonalPerkView>(false))
                 if (card._perk is not null) cards[card._perk.Id.ToString()] = card;
         var points = 0;
+        var worth = new Dictionary<string, int>();
+        foreach (var p in perks._allPersonalPerks) worth[p.Id.ToString()] = p.Points;
         foreach (var p in perks._allPersonalPerks)
         {
             var id = p.Id.ToString();
@@ -100,7 +122,10 @@ internal static class Editor
             if (!cards.TryGetValue(id, out var card)) continue;
             card.transform.SetAsLastSibling(); // the order of the page in character creation
             card.Show(p, chosen, _list._imageLoader, Stuck(id));
+            CardExtras.Versions(card.transform, id, card._name, x => worth.TryGetValue(x, out var w) ? $"{w:+0;-0}" : null, Stuck(id) ? null : to => Switch(id, to));
+            card.gameObject.SetActive(Shows(id));
         }
+        Choice.Sort([.. worth.Keys], cards.ToDictionary(c => c.Key, c => c.Value.transform));
 
         SeasonalPerksList.SetSectionActive(_list._commonPerksGO, _list._commonPerksContainer, perks._allCommonPerks.Count > 0);
         SeasonalPerksList.SetSectionActive(_list._positivePerksGO, _list._positivePerksContainer, true);
@@ -248,6 +273,8 @@ internal static class EditorPatch
 {
     private static void Postfix(SeasonalPerksList __instance, Profile profile)
     {
+        try { TabLogo.Show(__instance); }
+        catch (Exception e) { Plugin.Log.LogError($"The season's name couldn't be shown: {e}"); }
         try { Editor.Opened(__instance, profile); }
         catch (Exception e) { Plugin.Log.LogError($"The Edit button couldn't be added: {e}"); }
     }
@@ -262,7 +289,12 @@ internal static class EditorClickPatch
 [HarmonyPatch(typeof(SeasonalPersonalPerkView), nameof(SeasonalPersonalPerkView.Show))]
 internal static class PermanentPatch
 {
-    private static void Postfix(SeasonalPersonalPerkView __instance, PersonalPerk perk) => Mark(__instance._description, perk.Id.ToString());
+    private static void Postfix(SeasonalPersonalPerkView __instance, PersonalPerk perk)
+    {
+        Mark(__instance._description, perk.Id.ToString());
+        CardExtras.Tag(__instance._points, perk.Id.ToString());
+        CardExtras.Versions(__instance.transform, perk.Id.ToString(), __instance._name, _ => null, null);
+    }
 
     /// <summary>Says so on the card if a modifier can't be removed later. When nothing can, there's no need to.</summary>
     public static void Mark(TextMeshProUGUI description, string id)

@@ -12,7 +12,7 @@ namespace SeasonalCharacter;
 /// The game applies season modifiers to any character that has them, and has finished screens for choosing and viewing them.
 /// It only hides those screens outside the PvP season, so this opens them for PvE.
 /// </summary>
-[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.2.0")]
+[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.3.0")]
 [BepInDependency("com.sptushonka.core")]
 public sealed class Plugin : BasePlugin
 {
@@ -34,6 +34,9 @@ public sealed class Plugin : BasePlugin
             Patch(harmony, "common modifiers text", typeof(CommonTextPatch));
         // Without the clicks there's nothing to save, so then the tab stays a list.
         if (Patch(harmony, "Modifiers tab", typeof(TabPatch)) && Patch(harmony, "editing (clicks)", typeof(EditorClickPatch))) Patch(harmony, "editing", typeof(EditorPatch));
+        // Without all of these, everything is shown and the server half takes the first season.
+        SeasonPage.Ready = Patch(harmony, "season page", typeof(SeasonPagePatch)) && Patch(harmony, "personal modifiers of a season", typeof(PersonalPagePatch))
+            && Patch(harmony, "personal modifiers after going back", typeof(PersonalPageOpens));
         Patch(harmony, "permanent modifiers text", typeof(PermanentPatch));
         Patch(harmony, "add-on effects", typeof(RaidStartPatch));
         if (Patch(harmony, "spawns (server reply)", typeof(RaidReplyPatch))) Patch(harmony, "spawns", typeof(RaidSpawnsPatch));
@@ -77,6 +80,8 @@ internal static class PickerStart
     private static void Postfix(IClientSession session)
     {
         CommonToggles.Off.Clear();
+        SeasonPage.Reset();
+        Choice.Creating = true;
         CustomEffects.WarnAboutMissing();
         SeasonView.Begin(session);
     }
@@ -85,7 +90,13 @@ internal static class PickerStart
 [HarmonyPatch(typeof(SideSelectionState), nameof(SideSelectionState.Init))]
 internal static class PickerEnd
 {
-    private static void Prefix() => SeasonView.End();
+    private static void Prefix(SideSelectionState __instance)
+    {
+        SeasonView.End();
+        if (!SeasonPage.Ready) return;
+        try { SeasonPage.Add(__instance); }
+        catch (Exception e) { Plugin.Log.LogError($"The season page couldn't be added: {e}"); }
+    }
 }
 
 /// <summary>The request that creates the character leaves the picks out unless this is a season. It is built before the first await.</summary>
@@ -94,8 +105,17 @@ internal static class CreatePatch
 {
     private static void Prefix(CreateProfileOperation __instance, CreateProfileOperation.PreliminaryProfileData preliminaryProfile)
     {
-        // A common modifier among the picks tells the server half to leave it out.
-        foreach (var id in CommonToggles.Off) preliminaryProfile.SelectedPerkIds.Add(new MongoID(id));
+        if (Choice.Creating)
+        {
+            var picks = preliminaryProfile.SelectedPerkIds;
+            // An earlier try, for example with a name that was taken, may have left some.
+            foreach (var id in SeasonList.Common.Concat(SeasonList.All.Select(s => s.Id)).Append(SeasonList.None).OfType<string>()) picks.Remove(new MongoID(id));
+            // A common modifier among the picks tells the server half to leave it out.
+            foreach (var id in CommonToggles.LeftOut()) picks.Add(new MongoID(id));
+            // The seasons go along the same way.
+            foreach (var season in Choice.Now.Seasons) picks.Add(new MongoID(season));
+            if (Choice.Now.Seasons.Count == 0 && SeasonList.None is { } none) picks.Add(new MongoID(none));
+        }
         SeasonView.Begin(__instance._session?.Cast<IClientSession>());
     }
     private static void Finalizer() => SeasonView.End();
@@ -107,6 +127,8 @@ internal static class TabPatch
 {
     private static void Prefix(Profile profile, IEftSession session)
     {
+        Choice.Now = new(ServerInfo.CharacterSeasons());
+        Choice.Creating = false;
         if (profile?.Perks is not null) SeasonView.Begin(session?.Cast<IClientSession>());
     }
 

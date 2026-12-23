@@ -106,7 +106,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
                 {
                     var on = root["enabled"]?.GetValue<bool>() != false;
                     if (node is not JsonObject modifier || !on && !IsBuiltIn(root)) continue;
-                    var id = IdOf(modifier, root["season"]?.GetValue<string>() ?? System.IO.Path.GetFileNameWithoutExtension(name));
+                    var id = IdOf(modifier, NameOf(name, root), root);
                     found[id] = !on || modifier["enabled"]?.GetValue<bool>() == false ? []
                         : (modifier["effects"] as JsonArray ?? []).OfType<JsonObject>().Where(e => e["effectId"]?.GetValue<string>() == effectId).ToList();
                 }
@@ -116,7 +116,11 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
 
     public void Load(IReadOnlyDictionary<string, string> english)
     {
-        foreach (var (name, root) in Seasons()) Try(name, () => LoadSeason(System.IO.Path.GetFileNameWithoutExtension(name), root, System.IO.Path.Combine(Folder, "images")));
+        // SPT's own data is the first season, which its file goes over once more.
+        foreach (var p in data.Common.Concat(data.Personal)) data.Seasons.SeasonOf[p.Id.ToString()] = FirstSeason;
+        data.Seasons.First = FirstSeason;
+        foreach (var (name, root) in Seasons()) Try(name, () => LoadSeason(name, root, System.IO.Path.Combine(Folder, "images")));
+        Connect(english);
 
         // Text that wasn't changed stays the game's own, which is translated.
         foreach (var key in _text.Keys.Where(k => english.GetValueOrDefault(k) == _text[k]).ToList()) _text.Remove(key);
@@ -124,6 +128,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
             language.AddTransformer(words =>
             {
                 if (words is null) return words;
+                foreach (var (k, from) in _sameText) if (words.TryGetValue(from, out var known)) words[k] = known;
                 foreach (var (k, v) in _text) words[k] = v;
                 // The game has no text for the first line of its message about a new achievement, and would show this name.
                 if (words.TryGetValue("Achievements/Tab/SeasonalRarity", out var seasonal)) words.TryAdd("AchievementUnlocked", seasonal);
@@ -143,7 +148,8 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
     {
         var on = root["enabled"]?.GetValue<bool>() != false;
         if (!on && !IsBuiltIn(root)) return;
-        var season = root["season"]?.GetValue<string>() ?? fileName;
+        var season = NameOf(fileName, root);
+        var seasonId = IsSeason(root) ? SeasonChoice.IdOf(season) : null;
         if (root["common"] is null && root["personal"] is null) throw new Problem("it has no \"common\" or \"personal\" list.");
         if (root["text"] is JsonObject text) foreach (var (k, v) in text) _text[k] = v!.GetValue<string>();
 
@@ -151,7 +157,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (byCode.FirstOrDefault(Effects.ContainsKey) is { } taken) throw new Problem($"\"codeEffects\" lists \"{taken}\", which the game already has. Pick another ID.");
         byCode.UnionWith(Own);
 
-        var added = new List<(SeasonalPerk Perk, List<string> Conflicts)>();
+        var added = new List<SeasonalPerk>();
         foreach (var type in new[] { "common", "personal" })
             foreach (var node in root[type] as JsonArray ?? [])
             {
@@ -159,8 +165,8 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
                 try
                 {
                     var source = node as JsonObject ?? throw new Problem("it isn't a { } block");
-                    if (on && source["enabled"]?.GetValue<bool>() != false) { added.Add(Read(source, type, season, pictures, byCode)); continue; }
-                    var hidden = IdOf(source, season);
+                    if (on && source["enabled"]?.GetValue<bool>() != false) { added.Add(Read(source, type, season, pictures, byCode, root)); continue; }
+                    var hidden = IdOf(source, season, root);
                     data.Common.RemoveAll(p => p.Id.ToString() == hidden);
                     data.Personal.RemoveAll(p => p.Id.ToString() == hidden);
                     data.Names[hidden] = label; // so that a conflict with it isn't reported as a mistake
@@ -168,8 +174,9 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
                 catch (Exception e) when (e is JsonException or InvalidOperationException or FormatException or Problem) { logger.Warning($"[Seasonal Character] {season}: \"{label}\" {(Existing((node as JsonObject)?["id"]?.ToString()) is null ? "was left out" : "wasn't changed")}: {e.Message}"); }
             }
 
-        foreach (var (perk, _) in added)
+        foreach (var perk in added)
         {
+            if (seasonId is not null) data.Seasons.SeasonOf[perk.Id.ToString()] = seasonId;
             // The same ID as an existing modifier means "use this version instead", in the same place.
             var list = perk.Type == "common" ? data.Common : data.Personal;
             var at = list.FindIndex(p => p.Id == perk.Id);
@@ -178,29 +185,136 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
             data.Personal.RemoveAll(p => p.Id == perk.Id);
             list.Add(perk);
         }
-        foreach (var (perk, conflicts) in added)
-            foreach (var other in conflicts)
-            {
-                var match = data.Personal.FirstOrDefault(p => p.Id.ToString() == other || data.NameOf(p).Equals(other, StringComparison.OrdinalIgnoreCase));
-                if (match is null)
-                {
-                    if (!data.Names.Any(n => n.Key == other || n.Value.Equals(other, StringComparison.OrdinalIgnoreCase))) logger.Warning($"[Seasonal Character] {season}: \"{data.NameOf(perk)}\" conflicts with \"{other}\", which doesn't exist");
-                    continue;
-                }
-                Exclude(perk, match);
-                Exclude(match, perk);
-            }
         if (on) foreach (var node in root["achievements"] as JsonArray ?? [])
-            if ((node is JsonObject source ? achievements.Add(source) : "an achievement isn't a { } block") is { } wrong) logger.Warning($"[Seasonal Character] {season}: {wrong}, so it was left out");
-        logger.Info($"[Seasonal Character] {season}: {added.Count(a => a.Perk.Type == "personal")} to choose from and {added.Count(a => a.Perk.Type == "common")} for everyone");
+            if ((node is JsonObject source ? achievements.Add(source, seasonId) : "an achievement isn't a { } block") is { } wrong) logger.Warning($"[Seasonal Character] {season}: {wrong}, so it was left out");
+        logger.Info($"[Seasonal Character] {season}: {added.Count(p => p.Type == "personal")} to choose from and {added.Count(p => p.Type == "common")} for everyone");
+        if (seasonId is not null)
+        {
+            // A season can be split over several files.
+            if (on && data.Seasons.All.All(s => s.Id != seasonId)) data.Seasons.All.Add(SeasonOf(seasonId, season, root, pictures));
+        }
+        else if (added.Count(p => !data.Seasons.SeasonOf.ContainsKey(p.Id.ToString())) is > 0 and var own) data.Seasons.AddOns.Add((season, own));
     }
 
     private SeasonalPerk? Existing(string? id) => data.Common.Concat(data.Personal).FirstOrDefault(p => p.Id.ToString() == id);
 
-    private static string IdOf(JsonObject source, string season)
+    private string IdOf(JsonObject source, string season, JsonObject root)
     {
         var given = source["id"]?.GetValue<string>();
-        return given is not null && GameId().IsMatch(given) ? given : MakeId($"{season}/{given ?? source["name"]?.GetValue<string>() ?? throw new Problem("it needs an \"id\" or a \"name\"")}");
+        // Two seasons can have the same modifier. It keeps its ID in the older one, where characters may have it already.
+        return given is not null && GameId().IsMatch(given) && (!IsSeason(root) || Owner(given, season) == SeasonChoice.IdOf(season)) ? given : SeasonChoice.MakeId($"{season}/{given ?? source["name"]?.GetValue<string>() ?? throw new Problem("it needs an \"id\" or a \"name\"")}");
+    }
+
+    /// <summary>What a modifier says about others, for when all files are read.</summary>
+    /// <param name="Given">The game's ID for it, which the modifier itself doesn't have if an older season does.</param>
+    private sealed record Link(string Given, string? SameAs, List<string> Conflicts, string Season);
+    private readonly Dictionary<string, Link> _links = [];
+    private readonly Dictionary<string, string> _sameText = [];
+
+    private static string NameOf(string file, JsonObject root) => root["season"]?.GetValue<string>() ?? System.IO.Path.GetFileNameWithoutExtension(file);
+    private static bool IsSeason(JsonObject root) => root["isSeason"] is JsonValue v && v.TryGetValue<bool>(out var yes) ? yes : IsBuiltIn(root);
+    private static int? NumberOf(JsonObject root) => root["number"]?.GetValue<int>() ?? (IsBuiltIn(root) ? 1 : null);
+    private Season SeasonOf(string id, string name, JsonObject root, string pictures)
+    {
+        var logo = root["logo"]?.GetValue<string>();
+        if (logo is not null)
+        {
+            var url = Picture(logo, null, id, pictures);
+            logo = url == data.FallbackImage ? null : url;
+        }
+        return new(id, NumberOf(root), name, root["tag"]?.GetValue<string>() ?? (NumberOf(root) is { } n ? $"S{n}" : Short(name)), logo is null && IsBuiltIn(root) && NumberOf(root) == 1, logo, root["description"]?.GetValue<string>());
+    }
+
+    /// <summary>For the cards, which have little room.</summary>
+    private static string Short(string name) => name.Length <= 12 ? name : string.Concat(name.Split(' ', StringSplitOptions.RemoveEmptyEntries).Take(4).Select(w => char.ToUpperInvariant(w[0])));
+
+    /// <summary>The season SPT's own data belongs to.</summary>
+    private string FirstSeason => _first ??= SeasonChoice.IdOf(Seasons().Where(s => IsBuiltIn(s.Root) && NumberOf(s.Root) == 1).Select(s => NameOf(s.Name, s.Root)).FirstOrDefault() ?? "Kord Breach");
+    private string? _first;
+
+    private Dictionary<string, string>? _owners;
+    private string Owner(string id, string season)
+    {
+        if (_owners is null)
+        {
+            _owners = [];
+            foreach (var p in data.Common.Concat(data.Personal)) _owners[p.Id.ToString()] = FirstSeason;
+            foreach (var (name, root) in Seasons().Where(s => IsSeason(s.Root)))
+                foreach (var node in new[] { "common", "personal" }.SelectMany(type => root[type] as JsonArray ?? []))
+                    if ((node as JsonObject)?["id"] is JsonValue v && v.TryGetValue<string>(out var given)) _owners.TryAdd(given, SeasonChoice.IdOf(NameOf(name, root)));
+        }
+        return _owners.GetValueOrDefault(id) ?? SeasonChoice.IdOf(season);
+    }
+
+    /// <summary>Finds the modifiers that are in several seasons, and the ones that can't be combined. That takes all files, so it's done last.</summary>
+    private void Connect(IReadOnlyDictionary<string, string> english)
+    {
+        var seasons = data.Seasons;
+        if (!seasons.All.Any(s => s.Id == FirstSeason) && seasons.SeasonOf.ContainsValue(FirstSeason) && data.Common.Concat(data.Personal).Any(p => seasons.SeasonOf.GetValueOrDefault(p.Id.ToString()) == FirstSeason))
+            seasons.All.Add(new(FirstSeason, 1, "Kord Breach", "S1", true, null, null));
+        var sorted = seasons.All.OrderBy(s => s.Number ?? int.MaxValue).ThenBy(s => s.Name, StringComparer.OrdinalIgnoreCase).ToList();
+        seasons.All.Clear();
+        seasons.All.AddRange(sorted);
+
+        string Id(SeasonalPerk p) => p.Id.ToString();
+        string Given(SeasonalPerk p) => _links.GetValueOrDefault(Id(p))?.Given ?? Id(p);
+        string? In(SeasonalPerk p) => seasons.SeasonOf.GetValueOrDefault(Id(p));
+        bool Is(SeasonalPerk p, string name) => Id(p) == name || Given(p) == name || data.NameOf(p).Equals(name, StringComparison.OrdinalIgnoreCase);
+
+        foreach (var list in new[] { data.Common, data.Personal })
+        {
+            var groups = new List<List<SeasonalPerk>>();
+            foreach (var perk in list.Where(p => In(p) is not null).OrderBy(p => sorted.FindIndex(s => s.Id == In(p))))
+            {
+                string? Same(SeasonalPerk p) => _links.GetValueOrDefault(Id(p))?.SameAs;
+                var group = groups.FirstOrDefault(g => g.All(o => In(o) != In(perk)) && g.Any(o => Given(o) == Given(perk) || Is(o, Same(perk) ?? data.NameOf(perk)) || Same(o) is { } theirs && Is(perk, theirs)));
+                if (group is null) groups.Add([perk]);
+                else group.Add(perk);
+            }
+            foreach (var group in groups.Where(g => g.Count > 1))
+            {
+                var versions = group.Select(Id).ToList();
+                foreach (var perk in group)
+                {
+                    seasons.Versions[Id(perk)] = versions;
+                    if (perk.ImageUrl == data.FallbackImage) perk.ImageUrl = group.FirstOrDefault(p => p.ImageUrl != data.FallbackImage)?.ImageUrl ?? perk.ImageUrl;
+                    // The game has translations for its own IDs, which are right for a version that's called the same.
+                    foreach (var part in new[] { "name", "description" })
+                    {
+                        var (mine, first) = ($"{Id(perk)} {part}", $"{versions[0]} {part}");
+                        if (mine == first) continue;
+                        if (english.TryGetValue(first, out var text) && _text.GetValueOrDefault(first, text) == text)
+                        {
+                            if (_text.GetValueOrDefault(mine, text) != text) continue;
+                            _text.Remove(mine);
+                            _sameText[mine] = first;
+                        }
+                        else if (_text.TryGetValue(first, out var changed)) _text.TryAdd(mine, changed);
+                    }
+                }
+            }
+        }
+
+        List<SeasonalPerk> VersionsOf(SeasonalPerk p) => seasons.Versions.TryGetValue(Id(p), out var all) ? data.Personal.Where(o => all.Contains(Id(o))).ToList() : [p];
+        foreach (var perk in data.Personal.ToList())
+        {
+            foreach (var version in VersionsOf(perk)) if (version != perk) Exclude(perk, version);
+            if (!_links.TryGetValue(Id(perk), out var link)) continue;
+            foreach (var name in link.Conflicts)
+            {
+                var others = data.Personal.Where(p => p != perk && Is(p, name)).ToList();
+                if (others.Count == 0 && !data.Names.Any(n => n.Key == name || n.Value.Equals(name, StringComparison.OrdinalIgnoreCase)))
+                    logger.Warning($"[Seasonal Character] {link.Season}: \"{data.NameOf(perk)}\" conflicts with \"{name}\", which doesn't exist");
+                // Within a season its own rules count. Between seasons, a conflict in one of them is enough.
+                foreach (var version in VersionsOf(perk))
+                    foreach (var other in others.SelectMany(VersionsOf).Distinct().Where(o => version == perk || In(o) is null || In(o) != In(version)))
+                    {
+                        if (version == other) continue;
+                        Exclude(version, other);
+                        Exclude(other, version);
+                    }
+            }
+        }
     }
 
     private static void Exclude(SeasonalPerk perk, SeasonalPerk other)
@@ -209,9 +323,10 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (!perk.MutuallyExclusiveSeasonalPerkIds.Contains(other.Id)) perk.MutuallyExclusiveSeasonalPerkIds.Add(other.Id);
     }
 
-    private (SeasonalPerk, List<string>) Read(JsonObject source, string type, string season, string pictures, HashSet<string> byCode)
+    private SeasonalPerk Read(JsonObject source, string type, string season, string pictures, HashSet<string> byCode, JsonObject root)
     {
-        var id = IdOf(source, season);
+        var id = IdOf(source, season, root);
+        var given = source["id"]?.GetValue<string>() is { } own && GameId().IsMatch(own) ? own : id;
         var o = source.DeepClone().AsObject();
         string? Take(string key) { var v = o[key]?.GetValue<string>(); o.Remove(key); return v; }
         var (name, description, picture) = (Take("name"), Take("description"), Take("image"));
@@ -228,7 +343,10 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (existing is not null && type != "common") throw new Problem("\"addToExisting\" only works for common modifiers.");
         var mail = o["mail"] as JsonObject; o.Remove("mail");
         var conflicts = (o["conflictsWith"] as JsonArray ?? []).Select(x => x!.GetValue<string>()).ToList(); o.Remove("conflictsWith");
-        o["mutuallyExclusiveSeasonalPerkIds"] ??= new JsonArray();
+        var sameAs = Take("sameAs");
+        conflicts.AddRange((o["mutuallyExclusiveSeasonalPerkIds"] as JsonArray ?? []).Select(x => x!.GetValue<string>()));
+        o["mutuallyExclusiveSeasonalPerkIds"] = new JsonArray();
+        var value = new JsonArray(o["points"]?.DeepClone(), o["effects"]?.DeepClone(), mail?.DeepClone()).ToJsonString();
         if (o["effects"] is not JsonArray effects) throw new Problem("it has no \"effects\" list.");
         var (code, letters) = (new List<JsonObject>(), new List<string>());
         for (var i = 0; i < effects.Count; i++)
@@ -245,7 +363,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
             }
             else Check(effect, id, mail is not null, letters);
         }
-        o["imageUrl"] = Picture(picture, o["imageUrl"]?.GetValue<string>() ?? (picture is null ? Existing(id)?.ImageUrl : null), id, pictures);
+        o["imageUrl"] = Picture(picture, o["imageUrl"]?.GetValue<string>() ?? (picture is null ? (Existing(id) ?? Existing(given))?.ImageUrl : null), id, pictures);
 
         if (mail is not null) foreach (var letter in letters) data.Mail[letter] = ReadMail(mail);
         data.CanUndo.Remove(id);
@@ -257,7 +375,11 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (name is not null) _text[$"{id} name"] = name;
         if (description is not null) _text[$"{id} description"] = description;
         if (_text.TryGetValue($"{id} name", out var known)) data.Names[id] = known;
-        return (json.Deserialize<SeasonalPerk>(o.ToJsonString()) ?? throw new Problem("the game's format wasn't recognised"), conflicts);
+        else if (given != id && data.Names.TryGetValue(given, out known)) data.Names[id] = known;
+        var perk = json.Deserialize<SeasonalPerk>(o.ToJsonString()) ?? throw new Problem("the game's format wasn't recognised");
+        data.Seasons.Values[id] = value;
+        _links[id] = new(given, sameAs, conflicts, season);
+        return perk;
     }
 
     private void Check(JsonObject effect, string perkId, bool hasMail, List<string> letters)
@@ -300,6 +422,4 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (file is not null) logger.Warning($"[Seasonal Character] picture not found: seasons/images/{System.IO.Path.GetFileName(file)}");
         return data.FallbackImage;
     }
-
-    private static string MakeId(string from) => Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(from.ToLowerInvariant())))[..24];
 }

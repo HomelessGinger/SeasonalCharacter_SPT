@@ -1,9 +1,10 @@
 # Seasonal Character
 
-Play your SPT character with Tarkov's seasonal modifiers. When you create a character you get the game's own Common Modifiers and Personal Modifiers pages, with the original artwork, points and rules, and your choices then apply to that character.
+Play your SPT character with Tarkov's seasonal modifiers. When you create a character you choose a season, or mix several, and then get the game's own Common Modifiers and Personal Modifiers pages, with the original artwork, points and rules. Your choices then apply to that character.
 
 ## What you get
 
+- **A Choose a Season page.** Play one season as it was, mix several, or play without one. If a modifier has different values in two seasons, you choose which one you want.
 - **30+ personal modifiers from Season 1 (Kord Breach).** Take drawbacks to earn points and spend them on benefits. For example, Hemophilia (+2) and Incompetent (+10) pay for Kappa Protocol (-12).
 - **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs, Armor Shortage, Black Division and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character.
 - **Black Division, like in the season.** Squads of four can be on Woods, Shoreline, Streets and Ground Zero (level 21+), and they replace the Raiders in The Lab. How often and where is up to you.
@@ -12,7 +13,8 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 - **The Modifiers tab** in Character > Skills, showing what your character has.
 - **An optional Edit button** on that tab, to change the modifiers of a character you already have. Off by default.
 - **Everything can be changed.** Hide or rebalance any built-in modifier in one JSON file.
-- **Your own modifiers.** Add more with a JSON file, including your own names, pictures, points and conflicts. This is also how a future season can be brought over.
+- **Your own modifiers.** Add more with a JSON file, including your own names, pictures, points and conflicts. They can be used with every season.
+- **Your own seasons.** A JSON file can also be a complete season with its own card, logo and rules.
 - **New kinds of effects, for modders.** An add-on mod can bring its own code for effects the game doesn't have.
 
 > **Modders:** a modifier can also do something the game has no effect for, using your own code. [Examples/CodeEffects](Examples/CodeEffects) is a complete, working example with two modifiers, and [the guide](#effects-that-need-code) below explains how it works.
@@ -24,9 +26,11 @@ Needs SPT 5.0.x and no other mods.
 1. Close the game and the SPT server.
 2. Download the zip from [Releases](https://github.com/HomelessGinger/SeasonalCharacter_SPT/releases) and drag its `BepInEx` and `SPT_Runtime` folders into your SPT folder (the one with `EscapeFromTarkov.exe`).
 3. Start the server. It should say `[Seasonal Character] ready`.
-4. Start the game with a new profile, choose **PvE Zone** and create your character. The PvP Season card stays locked, which is normal. The modifier pages come after choosing your appearance.
+4. Start the game with a new profile, choose **PvE Zone** and create your character. The PvP Season card stays locked, which is normal. The season and modifier pages come after choosing your appearance.
 
 Characters you already have keep working and stay as they are. To give them modifiers, turn on `Allow editing` (see Settings).
+
+Updating from 1.2.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. Characters you already have count as Kord Breach characters and keep what they have. Files with your own modifiers keep working and can be used with every season.
 
 Updating from 1.1.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. Characters with Black Division get the trades by themselves, and characters who already meet an achievement's rules earn it the next time you reach the main menu.
 
@@ -82,7 +86,7 @@ Updating the mod replaces `Kord Breach.json`. To keep a change, copy that modifi
 - Almost every modifier has been checked in the game. If one doesn't do what its card says, please report it.
 - The mod makes no internet connections. It only talks to your own SPT server.
 
-## Making your own modifiers
+## Making your own modifiers and seasons
 
 There are two ways. Start with the first, and only write code if the game has no effect for what you want.
 
@@ -123,6 +127,8 @@ There are two ways. Start with the first, and only write code if the game has no
 5. Restart the server and the game, then create a new character. To add it to one you already have, turn on [`Allow editing`](#settings).
 
 If something is wrong, only that modifier is left out, and the server window says which one and why.
+
+**A whole season** works the same way. Copy `Example Season.json` instead: with `"isSeason": true` the file gets its own card on the Choose a Season page, optionally with your own logo, and its modifiers are only for characters of that season.
 
 [HOW-TO.md](Server/seasons/HOW-TO.md) lists every effect and setting, and explains how to bring over a whole new season. It's also in the `seasons` folder of your install.
 
@@ -201,7 +207,7 @@ dotnet build Server -c Release -p:SptRoot="C:\SPT"
 python package.py
 ```
 
-`package.py` writes `SeasonalCharacter-1.2.0.zip`.
+`package.py` writes `SeasonalCharacter-1.3.0.zip`.
 
 Each release is built from the tag with its version. To compare your own build with it, add `-p:IncludeSourceRevisionInInformationalVersion=false` to both build commands. The client DLL then comes out identical. The server DLL differs only in a name that .NET generates from the folder it was built in.
 

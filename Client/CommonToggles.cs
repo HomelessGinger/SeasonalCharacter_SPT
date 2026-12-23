@@ -28,9 +28,30 @@ internal static class CommonToggles
         Cards[card.GetInstanceID()] = new(id, null, null);
         card.transform.Find(BoxName)?.gameObject.SetActive(false);
         Fade(card, false);
-        if (card.GetComponentInParent<SeasonalCommonPerksState>(true) is null) return; // on the Modifiers tab, where only editing changes anything
+        CardExtras.Tag(card._name, id);
+        CardExtras.Versions(card.transform, id, card._name, _ => null, null);
+        if (card.GetComponentInParent<SeasonalCommonPerksState>(true) is not { } page) return; // on the Modifiers tab, where only editing changes anything
+        card.gameObject.SetActive(Choice.Now.Shows(id));
         Attach(card, id, card.GetComponentInParent<EftAccountSideSelectionScreen>(true)?._seasonalPersonalPerksState?._perkTemplate,
             x => !Off.Contains(x), x => { if (!Off.Remove(x)) Off.Add(x); });
+        CardExtras.Versions(card.transform, id, card._name, _ => null, to =>
+        {
+            if (to == id) return;
+            Choice.Now.Pick(to);
+            if (Off.Remove(id)) Off.Add(to);
+            page.RefreshTextsAndViews();
+        });
+    }
+
+    /// <summary>What the server half leaves out: the ones switched off, and the versions of the others that weren't picked.</summary>
+    public static IEnumerable<string> LeftOut() => SeasonList.All.Count == 0 ? Off : SeasonList.Common.Where(id => Choice.Now.Has(id) && (Off.Contains(id) || !Choice.Now.Shows(id)));
+
+    public static void Sort(SeasonalCommonPerksState page)
+    {
+        var (order, cards) = (new List<string>(), new Dictionary<string, Transform>());
+        foreach (var card in page._perkViews)
+            if (IdOf(card) is { } id) { order.Add(id); cards[id] = card.transform; }
+        Choice.Sort(order, cards);
     }
 
     /// <param name="template">Where the checkbox is copied from.</param>
@@ -44,8 +65,19 @@ internal static class CommonToggles
 
     private static void Build(SeasonalCommonPerkView card, SeasonalPersonalPerkView? template)
     {
+        var key = card.GetInstanceID();
+        Box(card.transform, template).onClick.AddListener((Action)(() =>
+        {
+            Cards[key].Toggle?.Invoke(Cards[key].Id);
+            Refresh(card);
+        }));
+    }
+
+    /// <summary>Adds a checkbox to a card and makes the whole card clickable.</summary>
+    public static Button Box(Transform card, SeasonalPersonalPerkView? template)
+    {
         var box = new GameObject(BoxName).AddComponent<RectTransform>();
-        box.SetParent(card.transform, false);
+        box.SetParent(card, false);
         (box.anchorMin, box.anchorMax, box.offsetMin, box.offsetMax) = (Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
         box.gameObject.AddComponent<LayoutElement>().ignoreLayout = true;
         // Clear and on top of the card, so the whole card takes the click.
@@ -58,12 +90,13 @@ internal static class CommonToggles
         }
         var button = box.gameObject.AddComponent<Button>();
         button.transition = Selectable.Transition.None;
-        var key = card.GetInstanceID();
-        button.onClick.AddListener((Action)(() =>
-        {
-            Cards[key].Toggle?.Invoke(Cards[key].Id);
-            Refresh(card);
-        }));
+        return button;
+    }
+
+    public static void Check(Transform card, bool on)
+    {
+        card.Find($"{BoxName}/On")?.gameObject.SetActive(on);
+        card.Find($"{BoxName}/Off")?.gameObject.SetActive(!on);
     }
 
     private static void Copy(GameObject source, RectTransform parent, string name)
@@ -110,6 +143,12 @@ internal static class CommonCardPatch
 internal static class CommonTextPatch
 {
     // The original says these can't be changed.
-    private static void Postfix(SeasonalCommonPerksState __instance) => __instance._description.text =
-        "The season's rules. Click one to switch it off for this character. " + (ServerInfo.CanEdit ? "You can change this later in Character > Skills > Modifiers." : "This can't be changed later.");
+    private static void Postfix(SeasonalCommonPerksState __instance)
+    {
+        if (SeasonPage.Is(__instance)) return;
+        __instance._description.text = (Choice.Now.Seasons.Count switch { 0 => "Rules from add-ons. ", 1 => "The season's rules. ", _ => "The seasons' rules. " }) + "Click one to switch it off for this character. "
+            + (ServerInfo.CanEdit ? "You can change this later in Character > Skills > Modifiers." : "This can't be changed later.");
+        CommonPageTitle.Show(__instance);
+        CommonToggles.Sort(__instance);
+    }
 }

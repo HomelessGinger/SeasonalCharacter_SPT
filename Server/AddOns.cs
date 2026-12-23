@@ -39,16 +39,22 @@ public sealed record EditRequest : IRequestData
 [Injectable]
 public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup setup, MapSpawns spawns, Achievements achievements, IEnumerable<IModifierEffect> server) : StaticRouter(json,
 [
-    new RouteAction<EmptyRequestData>("/seasonalcharacter/info", (_, _, _, _, _) => new ValueTask<string>(new JsonObject
+    new RouteAction<EmptyRequestData>("/seasonalcharacter/info", (_, _, _, _, _) =>
     {
-        ["permanent"] = new JsonArray([.. data.Common.Concat(data.Personal).Where(p => !setup.CanUndo(p)).Select(p => (JsonNode)p.Id.ToString())]),
-        ["server"] = new JsonArray([.. server.Select(e => e.EffectId).Union(data.Handled).Select(e => (JsonNode)e)]),
-        ["modifiers"] = new JsonObject(data.CodeEffects.Select(m => KeyValuePair.Create(m.Key, (JsonNode?)new JsonObject
+        var info = new JsonObject
         {
-            ["name"] = data.Names.GetValueOrDefault(m.Key, m.Key),
-            ["effects"] = new JsonArray([.. m.Value.Select(e => e.DeepClone())]),
-        }))),
-    }.ToJsonString())),
+            ["permanent"] = new JsonArray([.. data.Common.Concat(data.Personal).Where(p => !setup.CanUndo(p)).Select(p => (JsonNode)p.Id.ToString())]),
+            ["server"] = new JsonArray([.. server.Select(e => e.EffectId).Union(data.Handled).Select(e => (JsonNode)e)]),
+            ["modifiers"] = new JsonObject(data.CodeEffects.Select(m => KeyValuePair.Create(m.Key, (JsonNode?)new JsonObject
+            {
+                ["name"] = data.Names.GetValueOrDefault(m.Key, m.Key),
+                ["effects"] = new JsonArray([.. m.Value.Select(e => e.DeepClone())]),
+            }))),
+        };
+        data.Seasons.Describe(info, data);
+        return new ValueTask<string>(info.ToJsonString());
+    }),
+    new RouteAction<EmptyRequestData>("/seasonalcharacter/character", (_, _, sessionId, _, _) => new ValueTask<string>(new JsonObject { ["seasons"] = new JsonArray([.. setup.SeasonsOf(sessionId).Select(s => (JsonNode)s)]) }.ToJsonString())),
     new RouteAction<EmptyRequestData>("/seasonalcharacter/raid", (_, _, sessionId, _, _) => new ValueTask<string>(new JsonObject { ["changed"] = spawns.Changed(sessionId) }.ToJsonString())),
     new RouteAction<EditRequest>("/seasonalcharacter/edit", async (_, request, sessionId, _, _) =>
     {

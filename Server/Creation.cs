@@ -41,8 +41,9 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
         if (profile.CharacterData?.PmcData is not { } pmc) return result;
 
         // The picker sends the ones to add. A season-wide modifier in that list is one the player switched off.
-        var common = data.Common.Where(p => !requested.Remove(p.Id.ToString())).ToList();
-        var picked = data.Personal.Where(p => requested.Contains(p.Id.ToString())).ToList();
+        var seasons = data.Seasons.TakeFrom(requested);
+        var common = data.Seasons.OneOfEach(data.Common.Where(p => !requested.Remove(p.Id.ToString()) && data.Seasons.IsIn(p, seasons)).ToList());
+        var picked = data.Personal.Where(p => requested.Contains(p.Id.ToString()) && data.Seasons.IsIn(p, seasons)).ToList();
         if (picked.Count != requested.Count) logger.Warning($"[Seasonal Character] {requested.Count - picked.Count} chosen modifiers aren't available and were skipped");
         if (BreaksRules(picked) is { } why)
         {
@@ -57,9 +58,10 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
         pmc.SeasonalPerkEffectParameters = new SeasonalPerkEffectParameters { Allergy = [] };
         Change(profile, pmc, [], [.. common, .. picked]);
         Decided(profile, data.Common);
+        SeasonChoice.Save(profile, seasons);
         SendMail(sessionId, profile);
         await saves.SaveProfileAsync(sessionId);
-        logger.Success($"[Seasonal Character] new character has {picked.Count} chosen and {common.Count} of {data.Common.Count} common modifiers");
+        logger.Success($"[Seasonal Character] new character ({(seasons.Count == 0 ? "no season" : string.Join(" + ", data.Seasons.All.Where(s => seasons.Contains(s.Id)).Select(s => s.Name)))}) has {picked.Count} chosen and {common.Count} common modifiers");
         return result;
     }
 
@@ -81,6 +83,7 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
         var removed = known.Where(p => had.Contains(p.Id.ToString()) && !wanted.Contains(p)).ToList();
         if (removed.FirstOrDefault(p => !CanUndo(p)) is { } stuck) return No($"{data.NameOf(stuck)} can't be removed.");
         if (BreaksRules(wanted.Where(data.Personal.Contains)) is { } why) return No(why);
+        if (data.Seasons.Twice(wanted) is var (one, _)) return No($"You can only have one version of {data.Names.GetValueOrDefault(one, one)}.");
 
         var (skills, standing) = (Skills(pmc), Standing(pmc));
         pmc.SeasonalPerkEffectParameters ??= new SeasonalPerkEffectParameters();
@@ -117,7 +120,7 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
                 var (added, removed, news) = (new List<SeasonalPerk>(), new List<SeasonalPerk>(), false);
                 foreach (var perk in data.Common)
                 {
-                    if (!data.AddToExisting.TryGetValue(perk.Id.ToString(), out var yes)) continue;
+                    if (!data.AddToExisting.TryGetValue(perk.Id.ToString(), out var yes) || !data.Seasons.IsIn(perk, data.Seasons.Of(profile))) continue;
                     var key = ExistingKey + perk.Id;
                     var note = notes.TryGetValue(key, out var n) ? n?.ToString() : null;
                     if (yes ? note is not null : note == "off") continue;
@@ -140,6 +143,8 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
             }
             catch (Exception e) { logger.Error($"[Seasonal Character] couldn't give the new modifiers to {profile.CharacterData?.PmcData?.Info?.Nickname}: {e}"); }
     }
+
+    public List<string> SeasonsOf(MongoId sessionId) => data.Seasons.Of(saves.ProfileExists(sessionId) ? saves.GetProfile(sessionId) : null);
 
     /// <summary>The player has chosen whether to have these, so AddToExisting leaves them alone.</summary>
     private static void Decided(SptProfile profile, IEnumerable<SeasonalPerk> perks)

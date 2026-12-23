@@ -3,6 +3,11 @@
 Put a `.json` file in this folder, then restart the server and the game. `Example.json` is a small working one: copy it and set `"enabled": true`.
 A mistake in one modifier only leaves out that one. The server window says which and why.
 
+There are two kinds of files:
+
+- **Add-ons**, like `Example.json`. Their modifiers can be used with every season, and without one.
+- **Seasons**, like `Example Season.json`. They have `"isSeason": true` and get their own card on the Choose a Season page. Their modifiers are only there for characters of that season.
+
 ## Changing the built-in ones
 
 `Kord Breach.json` holds every modifier that comes with the game. Edit it directly, or, so that updating the mod doesn't undo your change, copy a modifier with its `id` into your own file and change it there. A few things to know:
@@ -12,6 +17,32 @@ A mistake in one modifier only leaves out that one. The server window says which
 - If you change what a modifier does, change its `description` too. Text you leave as it is stays translated in other languages.
 - If the file is missing or can't be read, the modifiers go back to how the game has them, including the ones that do nothing.
 
+## Your own season
+
+Copy `Example Season.json`, rename the copy, set `"enabled": true` and give it a name. These go at the top of the file:
+
+| Part | Meaning |
+|---|---|
+| `season` | The name. It has to be different from every other season's. Changing it later makes it a new season, and characters of the old one lose its modifiers. |
+| `isSeason` | `true` makes it a season. Without it the file is an add-on. |
+| `logo` | File name of a PNG in `images`, on a transparent background. It keeps its shape and is shown up to 560×100 on the season's card, so a wide one works best. Without it you see the name. |
+| `description` | One short line on the season's card. |
+| `tag` | The short name on modifiers when seasons are mixed. Keep it to a few letters. |
+| `number` | For the game's own seasons. The highest one is ticked when somebody creates a character. |
+
+`common`, `personal`, `achievements` and `codeEffects` work like in any other file. In a season, `addToExisting` only reaches characters of that season.
+
+### When a modifier is in more than one season
+
+Players can mix seasons. A modifier with the same name (or `id`) in two of them is then one card:
+
+- If everything about it is the same, it's a normal card.
+- If the points or effects differ, the card has a button for each season, and a character can have only one of them.
+- If it has another name in your season, add `"sameAs": "Hercules"` to it, with the name it has in the other one.
+- Without a `description` or `image`, it gets those of the other season.
+
+`conflictsWith` counts for every season's version of a modifier. Somebody who plays only your season always gets your values.
+
 ## Bringing over a new season
 
 The files use the game's own format, so most of a season can be copied:
@@ -20,7 +51,7 @@ The files use the game's own format, so most of a season can be copied:
 2. Copy its pictures into `images`. They keep their original names.
 3. Names and descriptions live in the game's text file (`locales/global/en.json`). Copy those lines into a `"text"` block at the top of your file:
    `"text": { "69c3cd003ffdba4e68086bd7 name": "Hemophilia", "69c3cd003ffdba4e68086bd7 description": "• Bleeding chance is increased by 25%" }`
-4. To play with only the new season, set `"enabled": false` at the top of `Kord Breach.json`.
+4. Add `"season": "Its name"`, `"isSeason": true` and `"number": 2` at the top of your file.
 
 If the new season has an effect this version of the game doesn't know, modifiers using it are left out until an add-on does that effect. See "Effects that need code" below.
 
@@ -37,7 +68,8 @@ If the new season has an effect this version of the game doesn't know, modifiers
 | `conflictsWith` | Names or IDs of modifiers that can't be picked together with it. |
 | `image` | File name in `images`. Existing ones are 272×272 white on transparent PNGs. |
 | `mail` | For `scheduled_mail`: `text`, `items` (item ID and amount) and `"once": true` for a single delivery. |
-| `id` | Optional. Using an existing modifier's ID replaces that modifier. |
+| `id` | Optional. Using an existing modifier's ID replaces that modifier, except in a season, where it becomes that season's version. |
+| `sameAs` | In a season: the name this modifier has in another season. See "Your own season" above. |
 
 Without an `id`, one is made from the season and modifier name. Renaming either later removes the modifier from existing characters, so set an `id` if you plan to rename it.
 

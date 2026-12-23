@@ -1,0 +1,53 @@
+{
+  // A complete season of your own, to copy. It does nothing until "enabled" is true.
+  // It gets its own card on the Choose a Season page. "Your own season" in HOW-TO.md explains every part.
+  "season": "My Season",
+  "isSeason": true,
+  "enabled": false,
+
+  // All three are optional. Without a logo the card shows the season's name.
+  "description": "One short line about your season.",
+  "tag": "MY",
+  // "logo": "my-logo.png",
+
+  // The season's rules. Each one can be switched off while creating the character.
+  "common": [
+    {
+      "name": "Greedy Prapor",
+      "description": "• Prapor's prices are 30% higher",
+      "effects": [
+        { "effectId": "trader_prices_by_trader_multiplicator", "traderIds": ["54cb50c76803fa8b248b4571"], "tradeAction": "buy", "multiplicator": 1.3 }
+      ]
+    },
+    {
+      // Exactly the same as in Kord Breach, so whoever mixes the two gets it once.
+      "name": "No Insurance",
+      "description": "• Cannot insure items before raid",
+      "effects": [ { "effectId": "insurance_disabled" } ]
+    }
+  ],
+
+  // What players can choose from. Drawbacks give points (above 0), benefits cost points (below 0).
+  "personal": [
+    {
+      "name": "Always Hungry",
+      "description": "• Energy is consumed 30% faster",
+      "points": 4,
+      "effects": [ { "effectId": "energy_drain_multiplicator", "multiplicator": 1.3 } ]
+    },
+    {
+      "name": "Big Breakfast",
+      "description": "• Energy is consumed 30% slower",
+      "points": -4,
+      "conflictsWith": ["Always Hungry"],
+      "effects": [ { "effectId": "energy_drain_multiplicator", "multiplicator": 0.7 } ]
+    },
+    {
+      // Kord Breach has a Hercules too, with other values. Whoever mixes the two chooses which one they want.
+      "name": "Hercules",
+      "description": "• Strength and Endurance skills start at level 30",
+      "points": -9,
+      "effects": [ { "effectId": "skill_level_preset", "skillIds": ["Strength", "Endurance"], "intValue": 30 } ]
+    }
+  ]
+}

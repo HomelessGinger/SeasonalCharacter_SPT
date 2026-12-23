@@ -14,6 +14,18 @@ internal static class ServerInfo
     public static HashSet<string> Permanent => _permanent ??= [.. (Get()["permanent"]?.AsArray() ?? []).Select(x => (string)x!)];
     private static HashSet<string>? _permanent;
 
+    /// <summary>The seasons of the character that's playing. They're asked for each time, since a new character can have others.</summary>
+    public static List<string> CharacterSeasons()
+    {
+        if (SeasonList.All.Count == 0) return [];
+        try { return [.. JsonNode.Parse(RequestHandler.GetJson("/seasonalcharacter/character"))!["seasons"]!.AsArray().Select(x => (string)x!)]; }
+        catch (Exception e)
+        {
+            Plugin.Log.LogError($"The server half didn't say which seasons this character has: {e.Message}");
+            return [.. SeasonList.All.Select(s => s.Id)];
+        }
+    }
+
     public static JsonObject Get()
     {
         if (_reply is not null) return _reply;

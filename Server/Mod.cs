@@ -20,7 +20,7 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "SeasonalCharacter";
     public string Author { get; init; } = "homelessginger";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("1.2.0");
+    public SemanticVersioning.Version Version { get; init; } = new("1.3.0");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
@@ -55,6 +55,8 @@ public sealed class SeasonData(SeasonTable season)
 
     /// <summary>What a season file says under "addToExisting", by modifier ID. Only the ones that say anything.</summary>
     public Dictionary<string, bool> AddToExisting { get; } = [];
+
+    public SeasonChoice Seasons { get; } = new();
 
     public string NameOf(SeasonalPerk p) => Names.GetValueOrDefault(p.Id.ToString(), p.Id.ToString());
     public List<SeasonalPerk> Common => season.Perks.Common ?? [];

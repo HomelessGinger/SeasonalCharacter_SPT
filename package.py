@@ -1,12 +1,13 @@
 """Builds the release zip. Run after building both projects in Release."""
 import os, sys, zipfile
 here = os.path.dirname(os.path.abspath(__file__))
-out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "SeasonalCharacter-1.2.0.zip")
+out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "SeasonalCharacter-1.3.0.zip")
 files = {
     "BepInEx/plugins/SeasonalCharacter/SeasonalCharacter.dll": "Client/bin/Release/net10.0/SeasonalCharacter.dll",
     "SPT_Runtime/user/mods/SeasonalCharacter/SeasonalCharacter.Server.dll": "Server/bin/Release/net10.0/SeasonalCharacter.Server.dll",
     "SPT_Runtime/user/mods/SeasonalCharacter/seasons/Kord Breach.json": "Server/seasons/Kord Breach.json",
     "SPT_Runtime/user/mods/SeasonalCharacter/seasons/Example.json": "Server/seasons/Example.json",
+    "SPT_Runtime/user/mods/SeasonalCharacter/seasons/Example Season.json": "Server/seasons/Example Season.json",
     "SPT_Runtime/user/mods/SeasonalCharacter/seasons/HOW-TO.md": "Server/seasons/HOW-TO.md",
     "SPT_Runtime/user/mods/SeasonalCharacter/LICENSE.txt": "LICENSE.txt",
 }
