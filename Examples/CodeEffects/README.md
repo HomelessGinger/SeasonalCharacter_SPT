@@ -1,6 +1,6 @@
 # Example: modifiers with their own code
 
-Two modifiers whose effects the game doesn't have. Copy this folder to start your own.
+Two modifiers whose effects the game doesn't have. To start your own, download this whole repository and copy this folder to a new one inside `Examples`. The projects build against the mod's source, so they need to stay there.
 
 | Modifier | Points | Effect | Done by |
 |---|---|---|---|
