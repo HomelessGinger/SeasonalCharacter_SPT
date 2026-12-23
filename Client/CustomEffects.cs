@@ -1,7 +1,6 @@
 using System.Text.Json.Nodes;
 using EFT;
 using HarmonyLib;
-using SPTushonka.Common.Http;
 
 namespace SeasonalCharacter;
 
@@ -37,18 +36,13 @@ public static class CustomEffects
     {
         if (_byModifier is not null) return _byModifier;
         _byModifier = [];
-        try
+        var server = (ServerInfo.Get()["server"]?.AsArray() ?? []).Select(x => (string)x!).ToHashSet();
+        foreach (var (id, modifier) in ServerInfo.Get()["modifiers"]?.AsObject() ?? [])
         {
-            var reply = JsonNode.Parse(RequestHandler.GetJson("/seasonalcharacter/effects"))!;
-            var server = reply["server"]!.AsArray().Select(x => (string)x!).ToHashSet();
-            foreach (var (id, modifier) in reply["modifiers"]!.AsObject())
-            {
-                _byModifier[id] = modifier!["effects"]!.AsArray().Select(e => e!.AsObject()).ToList();
-                foreach (var effect in _byModifier[id].Select(e => (string)e["effectId"]!).Where(e => !Registered.ContainsKey(e) && !server.Contains(e)))
-                    Missing.Add(((string)modifier["name"]!, effect));
-            }
+            _byModifier[id] = modifier!["effects"]!.AsArray().Select(e => e!.AsObject()).ToList();
+            foreach (var effect in _byModifier[id].Select(e => (string)e["effectId"]!).Where(e => !Registered.ContainsKey(e) && !server.Contains(e)))
+                Missing.Add(((string)modifier["name"]!, effect));
         }
-        catch (Exception e) { Plugin.Log.LogError($"The list of add-on effects couldn't be read, so they're off. Are both halves of the mod the same version? {e.Message}"); }
         return _byModifier;
     }
 

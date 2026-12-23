@@ -15,13 +15,11 @@
     },
     {
       "name": "Bad Reputation",
-      "description": "• You start with 0.1 less standing with every trader\n• Hydration is consumed 10% faster",
+      "description": "• You start with 0.3 less standing with every trader",
       "points": 4,
-      // Effects done by code can be mixed with the game's own.
-      "effects": [
-        { "effectId": "example_trader_standing", "change": -0.1 },
-        { "effectId": "hydration_drain_multiplicator", "multiplicator": 1.1 }
-      ]
+      // A bad start can't be taken back, so neither can this modifier. Without this line it depends on the code: see CanUndo there.
+      "canUndo": false,
+      "effects": [ { "effectId": "example_trader_standing", "change": -0.3 } ]
     }
   ]
 }

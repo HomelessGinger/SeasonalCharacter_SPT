@@ -1,7 +1,16 @@
 # Adding modifiers
 
-Put a `.json` file in this folder and restart the server. `Example.json` is a small working one: copy it and set `"enabled": true`.
+Put a `.json` file in this folder, then restart the server and the game. `Example.json` is a small working one: copy it and set `"enabled": true`.
 A mistake in one modifier only leaves out that one. The server window says which and why.
+
+## Changing the built-in ones
+
+`Kord Breach.json` holds every modifier that comes with the game. Edit it directly, or, so that updating the mod doesn't undo your change, copy a modifier with its `id` into your own file and change it there. A few things to know:
+
+- `"enabled": false` hides a modifier. At the top of the file it hides all of them. Characters that have a hidden modifier keep it, but its effect stops until it's back.
+- Conflicts are written at both modifiers. To remove one, delete the name from both.
+- If you change what a modifier does, change its `description` too. Text you leave as it is stays translated in other languages.
+- If the file is missing or can't be read, the modifiers go back to how the game has them, including the four that do nothing.
 
 ## Bringing over a new season
 
@@ -11,7 +20,7 @@ The files use the game's own format, so most of a season can be copied:
 2. Copy its pictures into `images`. They keep their original names.
 3. Names and descriptions live in the game's text file (`locales/global/en.json`). Copy those lines into a `"text"` block at the top of your file:
    `"text": { "69c3cd003ffdba4e68086bd7 name": "Hemophilia", "69c3cd003ffdba4e68086bd7 description": "• Bleeding chance is increased by 25%" }`
-4. To play with only the new season, set `builtInSeason` to `false` in `config.json`. Characters made with the old season's modifiers lose them while it's off.
+4. To play with only the new season, set `"enabled": false` at the top of `Kord Breach.json`.
 
 If the new season has an effect this version of the game doesn't know, modifiers using it are left out until an add-on does that effect. See "Effects that need code" below.
 
@@ -22,6 +31,8 @@ If the new season has an effect this version of the game doesn't know, modifiers
 | `name`, `description` | What the game shows. Start each line of the description with `•`, and separate lines with `\n`. |
 | `points` | Personal ones only. Above 0 is a drawback, below 0 a benefit. |
 | `effects` | What it does. See below. |
+| `enabled` | `false` hides it. |
+| `canUndo` | Whether a player who turned on `Allow editing` can remove it from a character again. `false` makes it permanent. If you leave it out, a modifier can be removed unless it sends one-time mail or its add-on can't undo it. |
 | `conflictsWith` | Names or IDs of modifiers that can't be picked together with it. |
 | `image` | File name in `images`. Existing ones are 272×272 white on transparent PNGs. |
 | `mail` | For `scheduled_mail`: `text`, `items` (item ID and amount) and `"once": true` for a single delivery. |
@@ -54,7 +65,7 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `hideout_fir` | `"mode": "not_require"` |
 | `stub` | nothing, and does nothing |
 
-For the longer ones (`itemFilter`, `subEffects`), copy from a built-in modifier in `SPT_Data/database/season/perks.json`.
+For the longer ones (`itemFilter`, `subEffects`), copy from a modifier in `Kord Breach.json`.
 
 ## Effects that need code
 
@@ -62,7 +73,7 @@ A `.json` file can only use the effects in the list above. Anything else needs a
 
 1. In your season file, list the new effect's ID under `"codeEffects"`, next to `"season"`. Then use it like any other effect. It can hold any settings you like:
    `"codeEffects": ["my_new_effect"]` and `"effects": [ { "effectId": "my_new_effect", "percent": 40 } ]`
-2. Write the code. An effect that works in raids goes in a client plugin, and one that changes the character when it's created goes in a server mod.
+2. Write the code. An effect that works in raids goes in a client plugin, and one that changes the character when it gets the modifier goes in a server mod.
 3. Give players your season file and your add-on together. Without the add-on the modifier still shows up but that effect does nothing, and `BepInEx/LogOutput.log` says which add-on is missing.
 
 A complete example with both kinds is at https://github.com/HomelessGinger/SeasonalCharacter_SPT/tree/main/Examples/CodeEffects

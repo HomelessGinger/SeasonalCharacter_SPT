@@ -1,4 +1,5 @@
 using BepInEx;
+using BepInEx.Configuration;
 using BepInEx.Logging;
 using BepInEx.Unity.IL2CPP;
 using EFT;
@@ -11,22 +12,29 @@ namespace SeasonalCharacter;
 /// The game applies season modifiers to any character that has them, and has finished screens for choosing and viewing them.
 /// It only hides those screens outside the PvP season, so this opens them for PvE.
 /// </summary>
-[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.1.0")]
+[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.0.0")]
 [BepInDependency("com.sptushonka.core")]
 public sealed class Plugin : BasePlugin
 {
     internal static new ManualLogSource Log = null!;
+    internal static ConfigEntry<bool> AllowEditing = null!;
 
     public override void Load()
     {
         Log = base.Log;
+        AllowEditing = Config.Bind("Modifiers", "Allow editing", false,
+            "Adds an Edit button to Character > Skills > Modifiers, which changes the modifiers of a character you already have.\n" +
+            "Turn this on if you're adding new modifiers and want to use them without starting over.\n" +
+            "It can mess up the balance of the game: you could take a drawback for its points and drop it when it gets in the way.");
         var harmony = new Harmony("com.homelessginger.seasonalcharacter");
         // The end patch goes first: without it, the start patch must not run.
         if (Patch(harmony, "character creation (end)", typeof(PickerEnd))) Patch(harmony, "character creation", typeof(PickerStart));
         // Switching a modifier off only counts if it's also sent, so the cards stay as they were when that part can't work.
         if (Patch(harmony, "saving your picks", typeof(CreatePatch)) && Patch(harmony, "switching off common modifiers", typeof(CommonCardPatch)))
             Patch(harmony, "common modifiers text", typeof(CommonTextPatch));
-        Patch(harmony, "Modifiers tab", typeof(TabPatch));
+        // Without the clicks there's nothing to save, so then the tab stays a list.
+        if (Patch(harmony, "Modifiers tab", typeof(TabPatch)) && Patch(harmony, "editing (clicks)", typeof(EditorClickPatch))) Patch(harmony, "editing", typeof(EditorPatch));
+        Patch(harmony, "permanent modifiers text", typeof(PermanentPatch));
         Patch(harmony, "add-on effects", typeof(RaidStartPatch));
     }
 

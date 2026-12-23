@@ -18,6 +18,8 @@ namespace SeasonalCharacter.Server;
 /// <summary>
 /// Adds modifiers from seasons/*.json. A file has the same shape as the game's own season data ("common" and "personal" lists),
 /// so a future season can be dropped in as is. Names, pictures and mail can be written next to each modifier; HOW-TO.md explains it.
+/// "Kord Breach.json" holds the game's own modifiers the same way, so those can be changed too. The game's data is what's left
+/// when that file is missing or has a mistake in it.
 /// </summary>
 [Injectable(InjectionType.Singleton)]
 public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, ImageRouter images, ImageRouterService imageRoutes, TemplateTable templates, JsonUtil json, ISptLogger<SeasonFiles> logger)
@@ -68,25 +70,36 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
 
     private sealed class Problem(string message) : Exception(message);
 
-    public void Load(string folder)
+    public void Load(string folder, IReadOnlyDictionary<string, string> english)
     {
         if (!Directory.Exists(folder)) return;
+        var seasons = new List<(string Name, JsonObject Root)>();
         foreach (var file in Directory.GetFiles(folder, "*.json").Order(StringComparer.OrdinalIgnoreCase))
-        {
-            var name = System.IO.Path.GetFileName(file);
-            try { LoadFile(file, System.IO.Path.Combine(folder, "images")); }
-            catch (Exception e) when (e is JsonException or InvalidOperationException or IOException or Problem) { logger.Error($"[Seasonal Character] seasons/{name} couldn't be read, so it was skipped: {e.Message}"); }
-        }
+            Try(System.IO.Path.GetFileName(file), () => seasons.Add((System.IO.Path.GetFileName(file),
+                JsonNode.Parse(File.ReadAllText(file), documentOptions: Lenient) as JsonObject ?? throw new Problem("it should start with { and hold \"common\" and \"personal\" lists."))));
+        // The game's own season goes first, so the player's files can replace parts of it.
+        foreach (var (name, root) in seasons.OrderBy(s => IsBuiltIn(s.Root) ? 0 : 1)) Try(name, () => LoadSeason(System.IO.Path.GetFileNameWithoutExtension(name), root, System.IO.Path.Combine(folder, "images")));
+
+        // Text that wasn't changed stays the game's own, which is translated.
+        foreach (var key in _text.Keys.Where(k => english.GetValueOrDefault(k) == _text[k]).ToList()) _text.Remove(key);
         if (_text.Count == 0) return;
         foreach (var language in locales.Global.Values)
             language.AddTransformer(words => { if (words is not null) foreach (var (k, v) in _text) words[k] = v; return words; });
     }
 
-    private void LoadFile(string file, string pictures)
+    private void Try(string file, Action load)
     {
-        var root = JsonNode.Parse(File.ReadAllText(file), documentOptions: Lenient) as JsonObject ?? throw new Problem("it should start with { and hold \"common\" and \"personal\" lists.");
-        if (root["enabled"]?.GetValue<bool>() == false) return;
-        var season = root["season"]?.GetValue<string>() ?? System.IO.Path.GetFileNameWithoutExtension(file);
+        try { load(); }
+        catch (Exception e) when (e is JsonException or InvalidOperationException or IOException or Problem) { logger.Error($"[Seasonal Character] seasons/{file} couldn't be read, so it was skipped: {e.Message}"); }
+    }
+
+    private static bool IsBuiltIn(JsonObject root) => root["builtIn"] is JsonValue v && v.TryGetValue<bool>(out var yes) && yes;
+
+    private void LoadSeason(string fileName, JsonObject root, string pictures)
+    {
+        var on = root["enabled"]?.GetValue<bool>() != false;
+        if (!on && !IsBuiltIn(root)) return;
+        var season = root["season"]?.GetValue<string>() ?? fileName;
         if (root["common"] is null && root["personal"] is null) throw new Problem("it has no \"common\" or \"personal\" list.");
         if (root["text"] is JsonObject text) foreach (var (k, v) in text) _text[k] = v!.GetValue<string>();
 
@@ -98,26 +111,49 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
             foreach (var node in root[type] as JsonArray ?? [])
             {
                 var label = (node as JsonObject)?["name"]?.ToString() ?? (node as JsonObject)?["id"]?.ToString() ?? "a modifier";
-                try { added.Add(Read(node as JsonObject ?? throw new Problem("it isn't a { } block"), type, season, pictures, byCode)); }
-                catch (Exception e) when (e is JsonException or InvalidOperationException or FormatException or Problem) { logger.Warning($"[Seasonal Character] {season}: \"{label}\" was left out: {e.Message}"); }
+                try
+                {
+                    var source = node as JsonObject ?? throw new Problem("it isn't a { } block");
+                    if (on && source["enabled"]?.GetValue<bool>() != false) { added.Add(Read(source, type, season, pictures, byCode)); continue; }
+                    var hidden = IdOf(source, season);
+                    data.Common.RemoveAll(p => p.Id.ToString() == hidden);
+                    data.Personal.RemoveAll(p => p.Id.ToString() == hidden);
+                    data.Names[hidden] = label; // so that a conflict with it isn't reported as a mistake
+                }
+                catch (Exception e) when (e is JsonException or InvalidOperationException or FormatException or Problem) { logger.Warning($"[Seasonal Character] {season}: \"{label}\" {(Existing((node as JsonObject)?["id"]?.ToString()) is null ? "was left out" : "wasn't changed")}: {e.Message}"); }
             }
 
         foreach (var (perk, _) in added)
         {
-            // The same ID as an existing modifier means "use this version instead".
+            // The same ID as an existing modifier means "use this version instead", in the same place.
+            var list = perk.Type == "common" ? data.Common : data.Personal;
+            var at = list.FindIndex(p => p.Id == perk.Id);
+            if (at >= 0) { list[at] = perk; continue; }
             data.Common.RemoveAll(p => p.Id == perk.Id);
             data.Personal.RemoveAll(p => p.Id == perk.Id);
-            (perk.Type == "common" ? data.Common : data.Personal).Add(perk);
+            list.Add(perk);
         }
         foreach (var (perk, conflicts) in added)
             foreach (var other in conflicts)
             {
                 var match = data.Personal.FirstOrDefault(p => p.Id.ToString() == other || data.NameOf(p).Equals(other, StringComparison.OrdinalIgnoreCase));
-                if (match is null) { logger.Warning($"[Seasonal Character] {season}: \"{data.NameOf(perk)}\" conflicts with \"{other}\", which doesn't exist"); continue; }
+                if (match is null)
+                {
+                    if (!data.Names.Any(n => n.Key == other || n.Value.Equals(other, StringComparison.OrdinalIgnoreCase))) logger.Warning($"[Seasonal Character] {season}: \"{data.NameOf(perk)}\" conflicts with \"{other}\", which doesn't exist");
+                    continue;
+                }
                 Exclude(perk, match);
                 Exclude(match, perk);
             }
-        logger.Info($"[Seasonal Character] {season}: added {added.Count(a => a.Perk.Type == "personal")} to choose from and {added.Count(a => a.Perk.Type == "common")} for everyone");
+        logger.Info($"[Seasonal Character] {season}: {added.Count(a => a.Perk.Type == "personal")} to choose from and {added.Count(a => a.Perk.Type == "common")} for everyone");
+    }
+
+    private SeasonalPerk? Existing(string? id) => data.Common.Concat(data.Personal).FirstOrDefault(p => p.Id.ToString() == id);
+
+    private static string IdOf(JsonObject source, string season)
+    {
+        var given = source["id"]?.GetValue<string>();
+        return given is not null && GameId().IsMatch(given) ? given : MakeId($"{season}/{given ?? source["name"]?.GetValue<string>() ?? throw new Problem("it needs an \"id\" or a \"name\"")}");
     }
 
     private static void Exclude(SeasonalPerk perk, SeasonalPerk other)
@@ -128,11 +164,11 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
 
     private (SeasonalPerk, List<string>) Read(JsonObject source, string type, string season, string pictures, HashSet<string> byCode)
     {
+        var id = IdOf(source, season);
         var o = source.DeepClone().AsObject();
         string? Take(string key) { var v = o[key]?.GetValue<string>(); o.Remove(key); return v; }
         var (name, description, picture) = (Take("name"), Take("description"), Take("image"));
-        var given = o["id"]?.GetValue<string>();
-        var id = given is not null && GameId().IsMatch(given) ? given : MakeId($"{season}/{given ?? name ?? throw new Problem("it needs an \"id\" or a \"name\"")}");
+        o.Remove("enabled");
         o["id"] = id;
         o["type"] = type;
 
@@ -140,11 +176,12 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         else if (o["points"] is not JsonValue points || !points.TryGetValue<int>(out var worth) || worth == 0)
             throw new Problem("it needs \"points\": above 0 for a drawback, below 0 for a benefit.");
 
+        var undo = o["canUndo"]?.GetValue<bool>(); o.Remove("canUndo");
         var mail = o["mail"] as JsonObject; o.Remove("mail");
         var conflicts = (o["conflictsWith"] as JsonArray ?? []).Select(x => x!.GetValue<string>()).ToList(); o.Remove("conflictsWith");
         o["mutuallyExclusiveSeasonalPerkIds"] ??= new JsonArray();
         if (o["effects"] is not JsonArray effects) throw new Problem("it has no \"effects\" list.");
-        var code = new List<JsonObject>();
+        var (code, letters) = (new List<JsonObject>(), new List<string>());
         for (var i = 0; i < effects.Count; i++)
         {
             var effect = effects[i] as JsonObject ?? throw new Problem("an effect isn't a { } block");
@@ -153,11 +190,13 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
                 code.Add(effect);
                 effects[i] = new JsonObject { ["effectId"] = "stub" };
             }
-            else Check(effect, id, mail is not null);
+            else Check(effect, id, mail is not null, letters);
         }
-        o["imageUrl"] = Picture(picture, o["imageUrl"]?.GetValue<string>(), id, pictures);
+        o["imageUrl"] = Picture(picture, o["imageUrl"]?.GetValue<string>() ?? (picture is null ? Existing(id)?.ImageUrl : null), id, pictures);
 
-        if (mail is not null) data.Mail[id] = ReadMail(mail);
+        if (mail is not null) foreach (var letter in letters) data.Mail[letter] = ReadMail(mail);
+        data.CanUndo.Remove(id);
+        if (undo is { } can) data.CanUndo[id] = can;
         data.CodeEffects.Remove(id); // this modifier may replace one with the same ID
         if (code.Count > 0) data.CodeEffects[id] = code;
         if (name is not null) _text[$"{id} name"] = name;
@@ -166,7 +205,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         return (json.Deserialize<SeasonalPerk>(o.ToJsonString()) ?? throw new Problem("the game's format wasn't recognised"), conflicts);
     }
 
-    private void Check(JsonObject effect, string perkId, bool hasMail)
+    private void Check(JsonObject effect, string perkId, bool hasMail, List<string> letters)
     {
         var id = effect["effectId"]?.GetValue<string>() ?? throw new Problem("an effect has no \"effectId\".");
         if (!Effects.TryGetValue(id, out var needs)) throw new Problem($"this version of the game has no effect called \"{id}\". If an add-on's code does it, list it under \"codeEffects\".");
@@ -176,7 +215,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         foreach (var skill in effect["skillIds"] as JsonArray ?? [])
             if (!Enum.TryParse<SkillTypes>(skill!.GetValue<string>(), out _)) throw new Problem($"there's no skill called \"{skill}\".");
         if (id != "scheduled_mail") return;
-        if (hasMail) effect["mailTemplateId"] = perkId;
+        if (hasMail) letters.Add((effect["mailTemplateId"] ??= perkId).GetValue<string>());
         else if (effect["mailTemplateId"]?.GetValue<string>() is not { } template || !data.Mail.ContainsKey(template))
             throw new Problem("it sends mail, but doesn't say what's in it. Add a \"mail\" block.");
         effect["periodUnixSeconds"] ??= 604800;

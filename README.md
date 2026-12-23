@@ -7,10 +7,12 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 - **30+ personal modifiers from Season 1 (Kord Breach).** Take drawbacks to earn points and spend them on benefits. For example, Hemophilia (+2) and Incompetent (+10) pay for Kappa Protocol (-12).
 - **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character.
 - **The Modifiers tab** in Character > Skills, showing what your character has.
+- **An optional Edit button** on that tab, to change the modifiers of a character you already have. Off by default.
+- **Everything can be changed.** Hide or rebalance any built-in modifier in one JSON file.
 - **Your own modifiers.** Add more with a JSON file, including your own names, pictures, points and conflicts. This is also how a future season can be brought over.
 - **New kinds of effects, for modders.** An add-on mod can bring its own code for effects the game doesn't have.
 
-> **Modders:** a modifier can also do something the game has no effect for, using your own code. [Examples/CodeEffects](Examples/CodeEffects) is a complete, working example with two modifiers, and [the guide](#effects-that-need-code) below explains how it works. Needs version 1.1.0 or newer.
+> **Modders:** a modifier can also do something the game has no effect for, using your own code. [Examples/CodeEffects](Examples/CodeEffects) is a complete, working example with two modifiers, and [the guide](#effects-that-need-code) below explains how it works.
 
 ## Installing
 
@@ -21,24 +23,33 @@ Needs SPT 5.0.x and no other mods.
 3. Start the server. It should say `[Seasonal Character] ready`.
 4. Start the game with a new profile, choose **PvE Zone** and create your character. The PvP Season card stays locked, which is normal. The modifier pages come after choosing your appearance.
 
-**Modifiers can only be chosen while creating a character.** Characters you already have keep working and stay as they are, with an empty Modifiers tab.
+Characters you already have keep working and stay as they are, with an empty Modifiers tab. To give them modifiers, turn on `Allow editing` (see Settings).
 
 To uninstall, close the game and server, then delete `BepInEx/plugins/SeasonalCharacter` and `SPT_Runtime/user/mods/SeasonalCharacter`. Your characters still load. Season 1 modifiers saved on a character can stay partly active, because the game itself supports them.
 
 ## Settings
 
-`SPT_Runtime/user/mods/SeasonalCharacter/config.json`. Restart the server after changing it.
+**Changing modifiers later.** Off by default. In `BepInEx/config/com.homelessginger.seasonalcharacter.cfg` (made the first time you start the game), set `Allow editing = true`. An **Edit** button then appears in Character > Skills > Modifiers, for characters you already have. Turn it on if you're adding new modifiers and don't want to start over. It can mess up the balance of the game, since you could take a drawback for its points and drop it later.
 
-| Setting | Default | What it does |
-|---|---|---|
-| `builtInSeason` | `true` | Offers the Season 1 modifiers. `false` leaves only the ones you added. |
-| `commonModifiers` | all `true` | Set one to `false` to remove it completely. |
-| `hideModifiersWithNoEffect` | `true` | Hides Lucky, Unlucky, Armor Shortage and Black Division, which have no effect in SPT's data. |
-| `streetTaxRoubles` | `100000` | Weekly payment from Street Tax. The real amount isn't in the game files, so this is a guess. |
+**The modifiers themselves.** Every built-in modifier is in `SPT_Runtime/user/mods/SeasonalCharacter/seasons/Kord Breach.json`. Restart the server and the game after changing it.
+
+| Setting | What it does |
+|---|---|
+| `enabled` | `false` hides the modifier. At the top of the file, it hides all of them. |
+| `name`, `description`, `points` | What the card says, and what it gives or costs. |
+| `effects` | What it does, with all its numbers. |
+| `conflictsWith` | Modifiers that can't be combined with it. |
+| `canUndo` | Whether the Edit button can remove it again. Only Kappa Protocol starts as `false`. |
+| `mail` | What Street Tax and Kappa Protocol send. Street Tax's real amount isn't in the game files, so 100 000 roubles is a guess. |
+
+Lucky, Unlucky, Armor Shortage and Black Division are off in that file, because they have no effect in SPT's data.
+
+Updating the mod replaces `Kord Breach.json`. To keep a change, copy that modifier with its `id` into your own file in the same folder. Your version is then used instead.
 
 ## Good to know
 
-- Choices can't be changed after the character is created.
+- After adding a modifier or changing one in a file, restart both the server and the game. Your character is kept.
+- With `Allow editing` on, changes only work outside raids and follow the same points and conflicts. Skill levels a modifier gave are taken back when you remove it. No FiR for Hideout needs a game restart to take effect.
 - Mods that change insurance have nothing to work with on a character that has No Insurance. Switch it off during creation if you use one.
 - Fika hasn't been tested.
 - Almost every modifier has been checked in the game. If one doesn't do what its card says, please report it.
@@ -79,9 +90,10 @@ There are two ways. Start with the first, and only write code if the game has no
    ```
 
    - `points` above 0 is a drawback that gives points. Below 0 is a benefit that costs them.
+   - `"canUndo": false` makes it permanent: with `Allow editing` on, it can be added to a character but not removed. Use it for things that can't be put back, such as a one-time reward.
    - To give it a picture, put a PNG in a folder called `images` inside `seasons` and add `"image": "my-picture.png"`.
    - Modifiers under `"common"` instead of `"personal"` go to every new character, and players can switch them off during creation.
-5. Restart the server and create a new character.
+5. Restart the server and the game, then create a new character. To add it to one you already have, turn on [`Allow editing`](#settings).
 
 If something is wrong, only that modifier is left out, and the server window says which one and why.
 
@@ -125,16 +137,22 @@ Your season file describes the modifier as usual, and a small add-on mod of your
 
   `Register` also takes a method to run at the start of each raid: `(Player player, JsonObject settings) => { ... }`.
 
-- **Once, when the character is created:** a server mod with a class that implements `ICreationEffect`:
+- **Once, when a character gets the modifier:** a server mod with a class that implements `IModifierEffect`:
 
   ```csharp
   [Injectable]
-  public sealed class BadReputation : ICreationEffect
+  public sealed class BadReputation : IModifierEffect
   {
       public string EffectId => "example_trader_standing";
-      public void OnCreate(PmcData pmc, JsonObject settings) { /* change the new character here */ }
+      public void OnAdded(PmcData pmc, JsonObject settings) { /* change the character here */ }
+
+      // Optional. Without these two, the modifier can't be removed from a character again.
+      public bool CanUndo => true;
+      public void OnRemoved(PmcData pmc, JsonObject settings) { /* put everything back here */ }
   }
   ```
+
+  If the season file says `canUndo`, that wins over the code. It's the player's own game, so they can always change it.
 
 - **On the server at other times:** use `SeasonData.CodeEffectsOf` in your server mod to find out whether a character has the effect, and add its ID to `SeasonData.Handled`.
 
@@ -156,15 +174,15 @@ dotnet build Server -c Release -p:SptRoot="C:\SPT"
 python package.py
 ```
 
-`package.py` writes `SeasonalCharacter-1.1.0.zip`.
+`package.py` writes `SeasonalCharacter-1.0.0.zip`.
 
 Each release is built from the tag with its version. To compare your own build with it, add `-p:IncludeSourceRevisionInInformationalVersion=false` to both build commands. The client DLL then comes out identical. The server DLL differs only in a name that .NET generates from the folder it was built in.
 
-- `Client`: BepInEx plugin. Opens the game's modifier pages and tab for a PvE character, and adds the switches to the Common Modifiers page.
+- `Client`: BepInEx plugin. Opens the game's modifier pages and tab for a PvE character, adds the switches to the Common Modifiers page, and has the Edit button.
 - `Server`: SPT server mod. Checks and saves the choices, sends mail, and applies the effects the server is responsible for.
 
 ## Credits
 
-The Season 1 modifier names, artwork and design belong to Battlestate Games. The mod uses what is already in your game and doesn't include any of their files. The code was written with AI assistance (Claude).
+The Season 1 modifier names, artwork and design belong to Battlestate Games. The artwork comes from your own game. The mod only includes the modifiers' names, descriptions and numbers, so that you can edit them. The code was written with AI assistance (Claude).
 
 **Licence:** MIT
