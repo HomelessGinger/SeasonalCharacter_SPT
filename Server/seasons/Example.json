@@ -3,11 +3,12 @@
   "season": "Example",
   "enabled": false,
 
-  // Rules every new character gets. Each one can be switched off while creating the character.
+  // Rules every new character gets. Each one can be switched off while creating the character, unless it's "required".
   "common": [
     {
       "name": "Quick Learners",
       "description": "• Skills level up 20% faster",
+      "required": false, // true: always on. It can't be switched off for a new character, or removed later. Only for common ones.
       "effects": [
         { "effectId": "skill_experience_multiplicator", "multiplicator": 1.2, "skillIds": ["Endurance", "Strength", "Vitality", "Health", "Metabolism"] }
       ]

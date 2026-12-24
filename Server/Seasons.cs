@@ -71,7 +71,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
     private sealed class Problem(string message) : Exception(message);
 
     /// <summary>Effects done by this mod's own code. They don't need to be listed under "codeEffects".</summary>
-    public static readonly string[] Own = [MapSpawns.Extra, MapSpawns.Swap, Shortage.Id, Trades.Id, BotLoot.Id];
+    public static readonly string[] Own = [MapSpawns.Extra, MapSpawns.Set, MapSpawns.Swap, Shortage.Id, Trades.Id, BotLoot.Id];
 
     private string? ProblemOf(string effectId, JsonObject effect) => effectId switch
     {
@@ -89,6 +89,7 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
     {
         if (_seasons is not null) return _seasons;
         var seasons = new List<(string Name, JsonObject Root)>();
+        SeasonDefaults.Apply(Folder, logger);
         if (!Directory.Exists(Folder)) return _seasons = seasons;
         foreach (var file in Directory.GetFiles(Folder, "*.json").Order(StringComparer.OrdinalIgnoreCase))
             Try(System.IO.Path.GetFileName(file), () => seasons.Add((System.IO.Path.GetFileName(file),
@@ -341,6 +342,8 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         var undo = o["canUndo"]?.GetValue<bool>(); o.Remove("canUndo");
         var existing = o["addToExisting"]?.GetValue<bool>(); o.Remove("addToExisting");
         if (existing is not null && type != "common") throw new Problem("\"addToExisting\" only works for common modifiers.");
+        var required = o["required"]?.GetValue<bool>() == true; o.Remove("required");
+        if (required && type != "common") throw new Problem("\"required\" only works for common modifiers.");
         var mail = o["mail"] as JsonObject; o.Remove("mail");
         var conflicts = (o["conflictsWith"] as JsonArray ?? []).Select(x => x!.GetValue<string>()).ToList(); o.Remove("conflictsWith");
         var sameAs = Take("sameAs");
@@ -370,6 +373,8 @@ public sealed partial class SeasonFiles(SeasonData data, LocaleTable locales, Im
         if (undo is { } can) data.CanUndo[id] = can;
         data.AddToExisting.Remove(id);
         if (existing is { } give) data.AddToExisting[id] = give;
+        data.Required.Remove(id);
+        if (required) data.Required.Add(id);
         data.CodeEffects.Remove(id); // this modifier may replace one with the same ID
         if (code.Count > 0) data.CodeEffects[id] = code;
         if (name is not null) _text[$"{id} name"] = name;

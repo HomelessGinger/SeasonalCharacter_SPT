@@ -10,12 +10,13 @@ There are two kinds of files:
 
 ## Changing the built-in ones
 
-`Kord Breach.json` holds every modifier that comes with the game. Edit it directly, or, so that updating the mod doesn't undo your change, copy a modifier with its `id` into your own file and change it there. A few things to know:
+`Kord Breach.json` holds every modifier that comes with the game. Edit it directly. Updating the mod keeps what you changed, added or deleted, and adds what's new. Your file from before is then next to it as `Kord Breach.json.old`. The same goes for the two examples. You can also copy a modifier with its `id` into your own file and change it there. A few things to know:
 
 - `"enabled": false` hides a modifier. At the top of the file it hides all of them. Characters that have a hidden modifier keep it, but its effect stops until it's back.
 - Conflicts are written at both modifiers. To remove one, delete the name from both.
 - If you change what a modifier does, change its `description` too. Text you leave as it is stays translated in other languages.
-- If the file is missing or can't be read, the modifiers go back to how the game has them, including the ones that do nothing.
+- To get the original back, delete the file and restart the server.
+- If the file has a mistake in it and can't be read, the modifiers go back to how the game has them, including the ones that do nothing. It isn't updated until you fix it.
 
 ## Your own season
 
@@ -65,6 +66,7 @@ If the new season has an effect this version of the game doesn't know, modifiers
 | `enabled` | `false` hides it. |
 | `canUndo` | Whether a player who turned on `Allow editing` can remove it from a character again. `false` makes it permanent. If you leave it out, a modifier can be removed unless it sends one-time mail or its add-on can't undo it. |
 | `addToExisting` | Common ones only. `true` gives it, once, to characters that have modifiers but were made before this one was there. `false` takes it off those again, and they won't get it a second time. |
+| `required` | Common ones only. `true` means it's always on: players can't switch it off while creating a character, or remove it later. If they mix seasons and another one has the same modifier, they can still pick that version. Characters that already exist only get it if you also set `addToExisting`. Needs Seasonal Character 1.3.0. |
 | `conflictsWith` | Names or IDs of modifiers that can't be picked together with it. |
 | `image` | File name in `images`. Existing ones are 272×272 white on transparent PNGs. |
 | `mail` | For `scheduled_mail`: `text`, `items` (item ID and amount) and `"once": true` for a single delivery. |
@@ -97,6 +99,7 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `insurance_disabled`, `flea_market_npc_only`, `fresh_wounds_until_raid_end` | nothing |
 | `hideout_fir` | `"mode": "not_require"` |
 | `extra_spawns` | `bot`, `maps` (a chance from 0 to 100 for each). Optional: `escorts` (how many others come along, such as `3`, or `"1,2,2"` to pick one of these), `zones`, `time` in seconds (leave it out to have them there from the start) |
+| `set_spawns` | `bot`, `maps` (the exact chance from 0 to 100 for each, 0 means never), `otherMaps` (the chance on all other maps the bot is on, such as 0). One of the two is enough. Optional, for maps the bot isn't on normally: `escorts`, `zones` and `time`, like above |
 | `swap_spawns` | `from`, `to` (kinds of bots), `maps` (a list) |
 | `trader_shortage` | `traderId`, `offers` (a list, see below) |
 | `trader_offers` | `traderId`, `offers` (a list, see below) |
@@ -107,14 +110,21 @@ For the longer ones (`itemFilter`, `subEffects`), copy from a modifier in `Kord 
 
 ### Bots on maps
 
-`extra_spawns` and `swap_spawns` only count in raids of characters with the modifier. This one adds Killa to Interchange and Customs:
+`extra_spawns`, `set_spawns` and `swap_spawns` only count in raids of characters with the modifier. This one makes Killa more likely on Interchange, and adds him to Customs:
 
 `{ "effectId": "extra_spawns", "bot": "bossKilla", "maps": { "interchange": 50, "bigmap": 25 } }`
+
+And with this one he's only on Factory:
+
+`{ "effectId": "set_spawns", "bot": "bossKilla", "maps": { "factory4_day": 50, "factory4_night": 50 }, "otherMaps": 0 }`
 
 - Maps: `bigmap` (Customs), `factory4_day`, `factory4_night`, `interchange`, `laboratory`, `lighthouse`, `rezervbase` (Reserve), `sandbox` (Ground Zero), `sandbox_high` (Ground Zero, level 21 and up), `shoreline`, `tarkovstreets`, `woods`.
 - Bots: the names the game uses, with the same capitals. For example `bossKilla`, `bossTagilla`, `pmcBot` (Raiders), `exUsec` (Rogues), `pmcBotBlackDiv` (Black Division).
 - `pmcBotBlackDivSeason` is the season's Black Division. The game only has places for them on Woods, Shoreline, Streets and Ground Zero (level 21 and up). On other maps you get the usual Black Division instead.
-- Extra bots come on top of what the map already has, and the chance is rolled separately.
+- `extra_spawns` comes on top of what the map already has. A squad gets its own roll. A boss who's already on the map only gets more likely, so there are never two of him: Killa is on Interchange 75% of the time, and an extra 50 makes that 87.5%.
+- `set_spawns` replaces the chance the map has, and what `extra_spawns` or a spawn mod made of it. If a bot has several groups on a map, such as the Raiders, each group gets that chance. A boss on a new map brings his usual guards.
+- It leaves spawns alone that belong to an event in the raid, such as Partisan or the bosses on Terminal and Icebreaker. `swap_spawns` comes after it: with Raiders at 0 in The Lab, there's nobody Black Division could replace.
+- Some tasks need a boss on a certain map. They can't be done while he's never there.
 
 ### Offers a trader doesn't have
 
@@ -171,6 +181,6 @@ A `.json` file can only use the effects in the list above. Anything else needs a
 1. In your season file, list the new effect's ID under `"codeEffects"`, next to `"season"`. Then use it like any other effect. It can hold any settings you like:
    `"codeEffects": ["my_new_effect"]` and `"effects": [ { "effectId": "my_new_effect", "percent": 40 } ]`
 2. Write the code. An effect that works in raids goes in a client plugin, and one that changes the character when it gets the modifier goes in a server mod.
-3. Give players your season file and your add-on together. Without the add-on the modifier still shows up but that effect does nothing, and `BepInEx/LogOutput.log` says which add-on is missing.
+3. Give players your season file and your add-on together. Without the add-on the modifier still shows up but that effect does nothing, and `BepInEx/LogOutput.log` says which add-on is missing. Put it in your zip's `SeasonalCharacter/defaults` folder: players get their own copy in `seasons` and keep their changes when you update (needs Seasonal Character 1.3.0).
 
 A complete example with both kinds is at https://github.com/HomelessGinger/SeasonalCharacter_SPT/tree/main/Examples/CodeEffects

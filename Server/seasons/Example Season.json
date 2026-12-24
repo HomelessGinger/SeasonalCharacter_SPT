@@ -10,11 +10,12 @@
   "tag": "MY",
   // "logo": "my-logo.png",
 
-  // The season's rules. Each one can be switched off while creating the character.
+  // The season's rules. Each one can be switched off while creating the character, unless it has "required": true.
   "common": [
     {
       "name": "Greedy Prapor",
       "description": "• Prapor's prices are 30% higher",
+      "required": true, // Always on in this season. Without this line players can switch it off, like No Insurance below.
       "effects": [
         { "effectId": "trader_prices_by_trader_multiplicator", "traderIds": ["54cb50c76803fa8b248b4571"], "tradeAction": "buy", "multiplicator": 1.3 }
       ]

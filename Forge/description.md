@@ -6,13 +6,13 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 
 - **A Choose a Season page.** Play one season as it was, mix several, or play without one. If a modifier has different values in two seasons, you choose which one you want.
 - **30+ personal modifiers from Season 1 (Kord Breach).** Take drawbacks to earn points and spend them on benefits. For example, Hemophilia (+2) and Incompetent (+10) pay for Kappa Protocol (-12).
-- **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs, Armor Shortage, Black Division and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character.
+- **The season's common modifiers, each optional.** No Insurance, Handyman, Seasoned PMCs, Armor Shortage, Black Division and No FiR for Hideout. Click one on the Common Modifiers page to switch it off for that character. Seasons and add-ons can make some of theirs always on.
 - **Black Division, like in the season.** Squads of four can be on Woods, Shoreline, Streets and Ground Zero (level 21+), and they replace the Raiders in The Lab. How often and where is up to you.
 - **The season's trades.** 44 offers for what Black Division carries: dogtags, encryption keys, SSDs and laptops buy weapons, armor, ammo packs, cases and more.
 - **Four season achievements** for your character's modifiers: Believer, Don't Need Any Help, I Had a Plan and Genetic Lottery.
 - **The Modifiers tab** in Character > Skills, showing what your character has.
 - **An optional Edit button** on that tab, to change the modifiers of a character you already have. Off by default.
-- **Everything can be changed.** Hide or rebalance any built-in modifier in one JSON file.
+- **Everything can be changed.** Hide, rebalance or force any built-in modifier in one JSON file. Updates keep your changes.
 - **Your own modifiers.** Add more with a JSON file, including your own names, pictures, points and conflicts. They can be used with every season.
 - **Your own seasons.** A JSON file can also be a complete season with its own card, logo and rules.
 - **New kinds of effects, for modders.** An add-on mod can bring its own code for effects the game doesn't have.
@@ -31,11 +31,11 @@ Play your SPT character with Tarkov's seasonal modifiers. When you create a char
 
 Characters you already have keep working and stay as they are. To give them modifiers, turn on `Allow editing` (see Settings).
 
-Updating from 1.2.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. Characters you already have count as Kord Breach characters and keep what they have. Files with your own modifiers keep working and can be used with every season.
+Updating from 1.2.0: install it over the old version. Changes you made in the season files are kept, from this version on (see Settings). Characters you already have count as Kord Breach characters and keep what they have. Files with your own modifiers keep working and can be used with every season.
 
-Updating from 1.1.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. Characters with Black Division get the trades by themselves, and characters who already meet an achievement's rules earn it the next time you reach the main menu.
+Updating from 1.1.0: install it over the old version. Characters with Black Division get the trades by themselves, and characters who already meet an achievement's rules earn it the next time you reach the main menu.
 
-Updating from 1.0.0: install it over the old version. That replaces `Kord Breach.json`, so if you changed that file, note your changes first. The first time the server starts, characters you made with 1.0.0 get Black Division and Armor Shortage, which should have been in it from the start. If you don't want them, open `SPT_Runtime/user/mods/SeasonalCharacter/seasons/Kord Breach.json`, set `addToExisting` to `false` at both (or only one) and restart the server and the game. They're then taken off those characters again, and later updates won't bring them back. Characters without any modifiers stay as they are.
+Updating from 1.0.0: install it over the old version. The first time the server starts, characters you made with 1.0.0 get Black Division and Armor Shortage, which should have been in it from the start. If you don't want them, open `SPT_Runtime/user/mods/SeasonalCharacter/seasons/Kord Breach.json`, set `addToExisting` to `false` at both (or only one) and restart the server and the game. They're then taken off those characters again, and later updates won't bring them back. Characters without any modifiers stay as they are.
 
 ## Settings
 
@@ -51,6 +51,7 @@ Updating from 1.0.0: install it over the old version. That replaces `Kord Breach
 | `conflictsWith` | Modifiers that can't be combined with it. |
 | `canUndo` | Whether the Edit button can remove it again. Only Kappa Protocol starts as `false`. |
 | `addToExisting` | Common modifiers only. `true` gives it once to characters that have modifiers, but were made before this one was there. `false` takes it off those again. |
+| `required` | Common modifiers only. `true` means it's always on: it can't be switched off for a new character, or removed later. The card says "Always on" and has no checkbox. None of the built-in ones have it, so add `"required": true` to the ones you want to force. |
 | `mail` | What Street Tax and Kappa Protocol send. |
 
 Lucky and Unlucky are off in that file, because they have no effect in SPT's data.
@@ -65,7 +66,7 @@ Lucky and Unlucky are off in that file, because they have no effect in SPT's dat
 
 **With other spawn mods.** They have the last word. The squads are normal spawns in the map data, so a spawn mod can change or remove them. If it adds the season's Black Division to a map itself, this mod leaves that map to it. In The Lab only the kind of bot changes, not the chances, places or times. To leave Black Division to another mod completely, set its `enabled` to `false`.
 
-Updating the mod replaces `Kord Breach.json`. To keep a change, copy that modifier with its `id` into your own file in the same folder. Your version is then used instead.
+**Updating keeps your changes.** After an update, the server adds what's new to `Kord Breach.json` and leaves everything you changed, added or deleted the way you had it. The server window lists what it kept, and your file from before is next to it as `Kord Breach.json.old`. If the update changed the same setting as you, yours counts. To get the original back, delete `Kord Breach.json` and restart the server. This also works for changes you made in 1.2.0 or older, as long as you install over the old version instead of deleting it first.
 
 ## Adding modifiers and seasons
 

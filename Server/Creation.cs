@@ -43,6 +43,10 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
         // The picker sends the ones to add. A season-wide modifier in that list is one the player switched off.
         var seasons = data.Seasons.TakeFrom(requested);
         var common = data.Seasons.OneOfEach(data.Common.Where(p => !requested.Remove(p.Id.ToString()) && data.Seasons.IsIn(p, seasons)).ToList());
+        // The picker doesn't let the player switch these off. This is for a client half that doesn't know about them.
+        var missing = data.Common.Where(p => data.Seasons.IsIn(p, seasons) && data.Required.Contains(p.Id.ToString()) && !common.Any(c => data.Seasons.Same(c, p))).ToList();
+        common.AddRange(data.Seasons.OneOfEach(missing));
+        if (missing.Count > 0) logger.Warning($"[Seasonal Character] {string.Join(" and ", missing.Select(data.NameOf).Distinct())} can't be switched off in this season, so the character has {(missing.Count > 1 ? "them" : "it")} anyway");
         var picked = data.Personal.Where(p => requested.Contains(p.Id.ToString()) && data.Seasons.IsIn(p, seasons)).ToList();
         if (picked.Count != requested.Count) logger.Warning($"[Seasonal Character] {requested.Count - picked.Count} chosen modifiers aren't available and were skipped");
         if (BreaksRules(picked) is { } why)
@@ -81,7 +85,9 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
         if (wanted.Count != requested.Distinct().Count()) return No("The server doesn't have some of these modifiers any more. Restart the game.");
         var had = (pmc.SeasonalPerks ?? []).Select(x => x.ToString()).ToHashSet();
         var removed = known.Where(p => had.Contains(p.Id.ToString()) && !wanted.Contains(p)).ToList();
-        if (removed.FirstOrDefault(p => !CanUndo(p)) is { } stuck) return No($"{data.NameOf(stuck)} can't be removed.");
+        var seasons = data.Seasons.Of(profile);
+        var required = data.Common.Where(p => data.Required.Contains(p.Id.ToString()) && data.Seasons.IsIn(p, seasons)).ToList();
+        if (removed.FirstOrDefault(p => !CanUndo(p) || required.Any(r => data.Seasons.Same(r, p))) is { } stuck) return No($"{data.NameOf(stuck)} can't be removed.");
         if (BreaksRules(wanted.Where(data.Personal.Contains)) is { } why) return No(why);
         if (data.Seasons.Twice(wanted) is var (one, _)) return No($"You can only have one version of {data.Names.GetValueOrDefault(one, one)}.");
 
@@ -159,10 +165,10 @@ public sealed class CharacterSetup(SeasonData data, SaveServer saves, TemplateTa
 
     /// <summary>
     /// Whether the modifier can be taken off again. The season file decides. If it doesn't say, one-time rewards can't, and the
-    /// rest is up to the add-on that does the effect.
+    /// rest is up to the add-on that does the effect. A required one always stays.
     /// </summary>
-    public bool CanUndo(SeasonalPerk perk) => data.CanUndo.TryGetValue(perk.Id.ToString(), out var says) ? says
-        : !(perk.Effects ?? []).Any(e => e.EffectId == "scheduled_mail" && data.Mail.GetValueOrDefault(e.MailTemplateId?.ToString() ?? "")?.Once == true) && CodeOf(perk).All(x => x.AddOn.CanUndo);
+    public bool CanUndo(SeasonalPerk perk) => !data.Required.Contains(perk.Id.ToString()) && (data.CanUndo.TryGetValue(perk.Id.ToString(), out var says) ? says
+        : !(perk.Effects ?? []).Any(e => e.EffectId == "scheduled_mail" && data.Mail.GetValueOrDefault(e.MailTemplateId?.ToString() ?? "")?.Once == true) && CodeOf(perk).All(x => x.AddOn.CanUndo));
 
     private string? BreaksRules(IEnumerable<SeasonalPerk> personal)
     {

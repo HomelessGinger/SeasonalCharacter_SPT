@@ -56,6 +56,9 @@ public sealed class SeasonData(SeasonTable season)
     /// <summary>What a season file says under "addToExisting", by modifier ID. Only the ones that say anything.</summary>
     public Dictionary<string, bool> AddToExisting { get; } = [];
 
+    /// <summary>IDs of common modifiers with "required" in their season file: they can't be switched off.</summary>
+    public HashSet<string> Required { get; } = [];
+
     public SeasonChoice Seasons { get; } = new();
 
     public string NameOf(SeasonalPerk p) => Names.GetValueOrDefault(p.Id.ToString(), p.Id.ToString());

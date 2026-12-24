@@ -13,6 +13,7 @@
     <Reference Include="$(SptRoot)\SPT_Runtime\SemanticVersioning.dll" Private="false" />
     <Reference Include="$(SptRoot)\SPT_Runtime\0Harmony.dll" Private="false" />
     <Reference Include="$(SptRoot)\SPT_Runtime\Spectre.Console*.dll" Private="false" />
+    <EmbeddedResource Include="released\**\*.json" LogicalName="released/$([System.String]::Copy('%(RecursiveDir)').Replace('\','/'))%(Filename)%(Extension)" />
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
   </ItemGroup>
 </Project>

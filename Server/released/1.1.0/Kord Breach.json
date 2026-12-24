@@ -1,0 +1,791 @@
+{
+  // Every modifier of the season that comes with the game. Change anything you like, then restart the server and the game.
+  //   "enabled": false        hides a modifier
+  //   "canUndo": true         lets the Edit button take it off a character again, false makes it permanent
+  //   "addToExisting": true   gives it once to characters made before it was there, false takes it off those again
+  //   "conflictsWith"         is written at both modifiers, so remove a name from both
+  // Updating the mod replaces this file. To keep a change, copy that modifier with its "id" into your own file in this folder.
+  // HOW-TO.md explains the rest. If you change what a modifier does, change its "description" too, since that's the text on the card.
+  "season": "Kord Breach",
+  "builtIn": true,
+
+  // false hides all of them, which leaves only the ones from your own files.
+  "enabled": true,
+
+  // Rules every new character gets. Each one can be switched off while creating the character.
+  "common": [
+    {
+      "id": "69c41a19cd28c936320a7523",
+      "name": "No Insurance",
+      "description": "• Cannot insure items before raid",
+      "enabled": true,
+      "canUndo": true,
+      "effects": [
+        { "effectId": "insurance_disabled" }
+      ]
+    },
+    {
+      // The multiplier alone is 13%. The Crafting skill it starts with does the rest.
+      "id": "69c41a86383fc5c9ad03f3d5",
+      "name": "Handyman",
+      "description": "• Item crafting time is reduced by 50%\n• Crafting skill starts at level 51",
+      "enabled": true,
+      "canUndo": true,
+      "effects": [
+        { "effectId": "skill_level_preset", "skillIds": ["Crafting"], "intValue": 51 },
+        { "effectId": "craft_time_multiplicator", "multiplicator": 0.87 }
+      ]
+    },
+    {
+      "id": "69c41adf883efd5e3b09ccae",
+      "name": "Seasoned PMCs",
+      "description": "• Your character gains 25% more experience",
+      "enabled": true,
+      "canUndo": true,
+      "effects": [
+        { "effectId": "pmc_experience_multiplicator", "multiplicator": 1.25 }
+      ]
+    },
+    {
+      // trader_shortage: offers a trader doesn't have. These are the ones Kord Breach's traders were missing, taken from tarkov.dev's data of the season.
+      // Delete a line to keep that offer. "level" is the trader's loyalty level, and "plates" means only the version that comes with plates.
+      "id": "69ce5d9296f3b267fa08f137",
+      "name": "Armor Shortage",
+      "description": "• Traders across Tarkov are experiencing an armor shortage",
+      "enabled": true,
+      "addToExisting": true,
+      "canUndo": true,
+      "effects": [
+        {
+          // Prapor
+          "effectId": "trader_shortage", "traderId": "54cb50c76803fa8b248b4571",
+          "offers": [
+            { "item": "656f611f94b480b8a500c0db", "pay": "cash", "level": 4 }, // Granit 4 ballistic plate (Front)
+            { "item": "657b2797c3dbcb01d60c35ea", "pay": "cash", "level": 3 }, // Korund-VM ballistic plate (Back)
+            { "item": "654a4f8bc721968a4404ef18", "pay": "cash", "level": 4 }, // Korund-VM ballistic plate (Side)
+            { "item": "656f664200d62bcd2e024077", "pay": "cash", "level": 4 }, // Korund-VM ballistic plates (Front)
+            { "item": "5f5f41476bdad616ad46d631", "pay": "cash", "level": 4 }, // NPP KlASS Korund-VM body armor (Black)
+            { "item": "68948a95d8f2b85fb705e2a6", "pay": "barter", "level": 4 }, // 6B45 body armor (EMR)
+            { "item": "656f664200d62bcd2e024077", "pay": "barter", "level": 3 }, // Korund-VM ballistic plates (Front)
+            { "item": "5c0919b50db834001b7ce3b9", "pay": "barter", "level": 4 } // Maska-1SCh face shield (Olive Drab)
+          ]
+        },
+        {
+          // Skier
+          "effectId": "trader_shortage", "traderId": "58330581ace78e27b8b10cee",
+          "offers": [
+            { "item": "656fa0fb498d1b7e3e071d9c", "pay": "cash", "level": 3 }, // Global Armor’s Steel ballistic plate
+            { "item": "656f9fa0498d1b7e3e071d98", "pay": "cash", "level": 3 }, // SPRTN Omega ballistic plate
+            { "item": "656fa8d700d62bcd2e024084", "pay": "barter", "level": 4 }, // Cult Locust ballistic plate
+            { "item": "656fa25e94b480b8a500c0e0", "pay": "barter", "level": 3 } // Kiba Arms Titan ballistic plate
+          ]
+        },
+        {
+          // Peacekeeper
+          "effectId": "trader_shortage", "traderId": "5935c25fb3acc3127c3d8cd9",
+          "offers": [
+            { "item": "656fb21fa0dce000a2020f7c", "pay": "cash", "level": 3 }, // NewSphereTech level III ballistic plate
+            { "item": "5ac8d6885acfc400180ae7b0", "pay": "cash", "level": 4 }, // Ops-Core FAST MT Super High Cut helmet (Urban Tan)
+            { "item": "656fb0bd7c2d57afe200c0dc", "pay": "cash", "level": 3 }, // SPRTN Elaphros ballistic plate
+            { "item": "6557458f83942d705f0c4962", "pay": "cash", "level": 3 }, // SSAPI level III+ ballistic plate (Side)
+            { "item": "5e01ef6886f77445f643baa4", "pay": "cash", "level": 4 }, // Team Wendy EXFIL Ballistic Helmet (Coyote Brown)
+            { "item": "5c0e66e2d174af02a96252f4", "pay": "cash", "level": 4 }, // Velocity Systems SLAAP Plate (Tan)
+            { "item": "60a3c68c37ea821725773ef5", "pay": "barter", "level": 4 }, // CQC Osprey MK4A plate carrier (Protection, MTP)
+            { "item": "656fad8c498d1b7e3e071da0", "pay": "barter", "level": 3 }, // Monoclete level III PE ballistic plate
+            { "item": "655746010177119f4a097ff7", "pay": "barter", "level": 4 } // SAPI level III+ ballistic plate
+          ]
+        },
+        {
+          // Mechanic
+          "effectId": "trader_shortage", "traderId": "5a7c2eca46aef81a7ca2145d",
+          "offers": [
+            { "item": "6a8433fa2309518e9e03a2ae", "pay": "cash", "level": 4 }, // DevTac Ronin Mandible
+            { "item": "6a8433f15917e01c560716fc", "pay": "cash", "level": 4 } // DevTac Ronin Reinforced Crown Plate
+          ]
+        },
+        {
+          // Ragman
+          "effectId": "trader_shortage", "traderId": "5ac3b934156ae10c4430e83c",
+          "offers": [
+            { "item": "5c0e51be86f774598e797894", "pay": "cash", "level": 2 }, // 6B13 assault armor (Flora)
+            { "item": "60a3c70cde5f453f634816a3", "pay": "cash", "level": 3 }, // CQC Osprey MK4A plate carrier (Assault, MTP)
+            { "item": "544a5caa4bdc2d1a388b4568", "pay": "cash", "level": 4 }, // Crye Precision AVS plate carrier (Ranger Green)
+            { "item": "5b4329f05acfc47a86086aa1", "pay": "cash", "level": 4 }, // DevTac Ronin Respirator
+            { "item": "6a83392e992762b7bf08ffb8", "pay": "cash", "level": 4 }, // Diamond Age NovaSteel helmet (Olive Drab)
+            { "item": "628dc750b910320f4c27a732", "pay": "cash", "level": 3 }, // ECLiPSE RBAV-AF plate carrier (Ranger Green)
+            { "item": "5b40e3f35acfc40016388218", "pay": "cash", "level": 3 }, // HighCom Striker ACHHC IIIA helmet (Black)
+            { "item": "5b40e2bc5acfc40016388216", "pay": "cash", "level": 4 }, // HighCom Striker ULACH IIIA helmet (Desert Tan)
+            { "item": "5b44cf1486f77431723e3d05", "pay": "cash", "level": 4 }, // IOTV Gen4 body armor (Assault Kit, MultiCam)
+            { "item": "5d6d3be5a4b9361bc73bc763", "pay": "cash", "level": 4 }, // LShZ-2DTM aventail
+            { "item": "5d6d3829a4b9361bc8618943", "pay": "cash", "level": 4 }, // LShZ-2DTM face shield
+            { "item": "6759655674aa5e0825040d62", "pay": "cash", "level": 4 }, // MTEK FLUX Ballistic helmet (Olive Drab)
+            { "item": "67597ceea35600b4c10cea86", "pay": "cash", "level": 4 }, // MTEK STRIKE Ballistic helmet (Coyote)
+            { "item": "628d0618d1ba6e4fa07ce5a4", "pay": "cash", "level": 4 }, // NPP KlASS Bagariy plate carrier (EMR)
+            { "item": "5aa7e4a4e5b5b000137b76f2", "pay": "cash", "level": 3 }, // ZSh-1-2M helmet (Black cover)
+            { "item": "5ab8dced86f774646209ec87", "pay": "barter", "level": 4 }, // ANA Tactical M2 plate carrier (OD Green)
+            { "item": "5aa7e276e5b5b000171d0647", "pay": "barter", "level": 4 }, // Altyn assault helmet (Olive Drab)
+            { "item": "5aa7e373e5b5b000137b76f0", "pay": "barter", "level": 4 }, // Altyn helmet face shield
+            { "item": "693fd0e9deee848f70054999", "pay": "barter", "level": 4 }, // Crye Precision JPC Plate Carrier (MultiCam)
+            { "item": "5e9dacf986f774054d6b89f4", "pay": "barter", "level": 4 }, // FORT Defender-2 body armor
+            { "item": "5ca2151486f774244a3b8d30", "pay": "barter", "level": 4, "plates": true }, // FORT Redut-M body armor
+            { "item": "5ca21c6986f77479963115a7", "pay": "barter", "level": 4, "plates": true }, // FORT Redut-T5 body armor (Smog)
+            { "item": "65573fa5655447403702a816", "pay": "barter", "level": 4 }, // Granit Br4 ballistic plate
+            { "item": "63737f448b28897f2802b874", "pay": "barter", "level": 4 }, // Hexatac HPC Plate Carrier (MultiCam Black)
+            { "item": "5b44cd8b86f774503d30cba2", "pay": "barter", "level": 4 }, // IOTV Gen4 body armor (Full Protection Kit, MultiCam)
+            { "item": "609e8540d5c319764c2bc2e9", "pay": "barter", "level": 3 }, // NFM THOR Concealable Reinforced Vest body armor
+            { "item": "5f60c74e3b85f6263c145586", "pay": "barter", "level": 1 }, // Rys-T assault helmet (Black)
+            { "item": "5f60c85b58eff926626a60f7", "pay": "barter", "level": 4 }, // Rys-T face shield
+            { "item": "66b6295a8ca68c6461709efa", "pay": "barter", "level": 4 }, // Tasmanian Tiger Plate Carrier MKIII (Coyote Brown)
+            { "item": "5ca20ee186f774799474abc2", "pay": "barter", "level": 4 } // Vulkan-5 LShZ-5 bulletproof helmet (Black)
+          ]
+        },
+        {
+          // Ref
+          "effectId": "trader_shortage", "traderId": "6617beeaa9cfa777ca915b7c",
+          "offers": [
+            { "item": "545cdb794bdc2d3a198b456a", "pay": "barter", "level": 4 }, // 6B43 Zabralo-Sh body armor (EMR)
+            { "item": "5aa7e276e5b5b000171d0647", "pay": "barter", "level": 4 }, // Altyn assault helmet (Olive Drab)
+            { "item": "5e4ac41886f77406a511c9a8", "pay": "barter", "level": 4 }, // Ars Arma CPC MOD.1 plate carrier (A-TACS FG)
+            { "item": "60a3c70cde5f453f634816a3", "pay": "barter", "level": 3 }, // CQC Osprey MK4A plate carrier (Assault, MTP)
+            { "item": "656f611f94b480b8a500c0db", "pay": "barter", "level": 4 }, // Granit 4 ballistic plate (Front)
+            { "item": "5b40e1525acfc4771e1c6611", "pay": "barter", "level": 3 }, // HighCom Striker ULACH IIIA helmet (Black)
+            { "item": "5c0e655586f774045612eeb2", "pay": "barter", "level": 3 }, // HighCom Trooper TFO body armor (MultiCam)
+            { "item": "5b44d0de86f774503d30cba8", "pay": "barter", "level": 4 }, // IOTV Gen4 body armor (High Mobility Kit, MultiCam)
+            { "item": "5e4bfc1586f774264f7582d3", "pay": "barter", "level": 2 }, // MSA Gallet TC 800 High Cut combat helmet (Black)
+            { "item": "655746010177119f4a097ff7", "pay": "barter", "level": 4 } // SAPI level III+ ballistic plate
+          ]
+        }
+      ]
+    },
+    {
+      // extra_spawns: a squad (one leader and "escorts" others) that's there from the start, with a chance in percent for each map.
+      // Kord Breach used 38, and 100 in its last weeks. sandbox_high is Ground Zero for level 21 and up. Other maps work too; HOW-TO.md lists them.
+      // swap_spawns: Black Division takes the place of the Raiders in The Lab. Delete that line to keep the Raiders.
+      // If you'd rather let another mod decide where they spawn, set "enabled" to false.
+      "id": "69ce5e104e0a1c7ca20781c9",
+      "name": "Black Division",
+      "description": "• Black Division operatives can be encountered on specific locations",
+      "enabled": true,
+      "addToExisting": true,
+      "canUndo": true,
+      "effects": [
+        { "effectId": "extra_spawns", "bot": "pmcBotBlackDivSeason", "escorts": 3, "maps": { "woods": 38, "shoreline": 38, "tarkovstreets": 38, "sandbox_high": 38 } },
+        { "effectId": "swap_spawns", "from": "pmcBot", "to": "pmcBotBlackDiv", "maps": ["laboratory"] }
+      ]
+    },
+    {
+      "id": "69ce5eb3e4b79de94a0d78c8",
+      "name": "No FiR for Hideout",
+      "description": "• Hideout zones don't require the Found in Raid status",
+      "enabled": true,
+      "canUndo": true,
+      "effects": [
+        { "effectId": "hideout_fir", "mode": "not_require" }
+      ]
+    }
+  ],
+
+  // Rules to choose from. Drawbacks give points (above 0), benefits cost points (below 0).
+  "personal": [
+    {
+      "id": "69c3cd003ffdba4e68086bd7",
+      "name": "Hemophilia",
+      "description": "• Bleeding chance is increased by 25%",
+      "enabled": true,
+      "points": 2,
+      "canUndo": true,
+      "conflictsWith": ["Thrombophilia"],
+      "effects": [
+        { "effectId": "bleeding_chance_multiplicator", "multiplicator": 1.25 }
+      ]
+    },
+    {
+      "id": "69c3cddcfb79911cf20022d6",
+      "name": "Osteoporosis",
+      "description": "• Limb fracture chance is increased by 25%\n• Falling from heights deals 20% more damage",
+      "enabled": true,
+      "points": 3,
+      "canUndo": true,
+      "conflictsWith": ["Sturdy Bones"],
+      "effects": [
+        { "effectId": "fracture_chance_multiplicator", "multiplicator": 1.25 },
+        { "effectId": "fall_damage_multiplicator", "multiplicator": 1.2 }
+      ]
+    },
+    {
+      "id": "69c3d036042c81ad9209eeae",
+      "name": "Well That Hurt!",
+      "description": "• All medkit uses consume 25% more resource",
+      "enabled": true,
+      "points": 2,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        {
+          "effectId": "item_resource_drain_multiplicator",
+          "itemFilter": {
+            "include": [
+              { "field": "_tpl", "value": "590c657e86f77412b013051d" }, // Grizzly medical kit
+              { "field": "_tpl", "value": "60098ad7c2240c0fe85c570a" }, // AFAK tactical individual first aid kit
+              { "field": "_tpl", "value": "590c661e86f7741e566b646a" }, // Car first aid kit
+              { "field": "_tpl", "value": "590c678286f77426c9660122" }, // IFAK individual first aid kit
+              { "field": "_tpl", "value": "5755356824597772cb798962" }, // AI-2 medkit
+              { "field": "_tpl", "value": "544fb45d4bdc2dee738b4568" } // Salewa first aid kit
+            ],
+            "exclude": []
+          },
+          "multiplicator": 1.25
+        }
+      ]
+    },
+    {
+      "id": "69c3d21749d7d7c520026425",
+      "name": "Incompetent",
+      "description": "• All character skills are leveled 25% slower (Excluding Bolt-action Rifles)\n• All character skills can only be increased up to level 30 (Excluding Crafting)",
+      "enabled": true,
+      "points": 10,
+      "canUndo": true,
+      "conflictsWith": ["Average", "Prodigy"],
+      "effects": [
+        {
+          "effectId": "skill_experience_multiplicator",
+          "skillIds": ["AimDrills", "Assault", "AttachedLauncher", "Attention", "Charisma", "CovertMovement", "Crafting", "DMR", "Endurance", "HMG", "Health", "HeavyVests", "HideoutManagement", "Immunity", "Intellect", "LMG", "Launcher", "LightVests", "MagDrills", "Melee", "Metabolism", "Perception", "Pistol", "Revolver", "SMG", "Search", "Shotgun", "Strength", "StressResistance", "Surgery", "Throwing", "TroubleShooting", "Vitality", "WeaponTreatment"],
+          "multiplicator": 0.75
+        },
+        {
+          "effectId": "skill_max_level_cap",
+          "skillIds": ["AimDrills", "Assault", "AttachedLauncher", "Attention", "Charisma", "CovertMovement", "DMR", "Endurance", "HMG", "Health", "HeavyVests", "HideoutManagement", "Immunity", "Intellect", "LMG", "Launcher", "LightVests", "MagDrills", "Melee", "Metabolism", "Perception", "Pistol", "Revolver", "SMG", "Search", "Shotgun", "Sniper", "Strength", "StressResistance", "Surgery", "Throwing", "TroubleShooting", "Vitality", "WeaponTreatment"],
+          "intValue": 30
+        }
+      ]
+    },
+    {
+      "id": "69c3d2acfe3c5632e4045fe8",
+      "name": "Polydipsia",
+      "description": "• Hydration is consumed 15% faster",
+      "enabled": true,
+      "points": 2,
+      "canUndo": true,
+      "conflictsWith": ["Hypodipsia"],
+      "effects": [
+        { "effectId": "hydration_drain_multiplicator", "multiplicator": 1.2 }
+      ]
+    },
+    {
+      "id": "69c3d35feaf97663fb0bb367",
+      "name": "Chronic Fatigue Syndrome",
+      "description": "• Energy is consumed 20% faster",
+      "enabled": true,
+      "points": 2,
+      "canUndo": true,
+      "conflictsWith": ["Polyphagia", "Youth"],
+      "effects": [
+        { "effectId": "energy_drain_multiplicator", "multiplicator": 1.2 }
+      ]
+    },
+    {
+      "id": "69c3d43030f896ebef0ed357",
+      "name": "Personality Vacuum",
+      "description": "• Charisma skill cannot be increased\n• All trader items cost 20% more",
+      "enabled": true,
+      "points": 2,
+      "canUndo": true,
+      "conflictsWith": ["Third Leg"],
+      "effects": [
+        { "effectId": "skill_not_growing", "skillIds": ["Charisma"] },
+        {
+          "effectId": "trader_prices_by_trader_multiplicator",
+          "traderIds": ["5ac3b934156ae10c4430e83c", "58330581ace78e27b8b10cee", "5c0647fdd443bc2504c2d371", "5a7c2eca46aef81a7ca2145d", "5935c25fb3acc3127c3d8cd9", "579dc571d53a0658a154fbec", "54cb50c76803fa8b248b4571", "54cb57776803fa99248b456e"],
+          "tradeAction": "buy",
+          "multiplicator": 1.2
+        }
+      ]
+    },
+    {
+      "id": "69c3d4e949d7d7c52002642a",
+      "name": "Dr. Jekyll",
+      "description": "• After gaining the Fresh Wound status, it cannot be removed until the end of the raid",
+      "enabled": true,
+      "points": 1,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        { "effectId": "fresh_wounds_until_raid_end" }
+      ]
+    },
+    {
+      "id": "69c3d6a9af28f094100fe128",
+      "name": "Allergic",
+      "description": "• Become allergic to 3 random items from the Provisions or Medication category",
+      "enabled": true,
+      "points": 3,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        {
+          "effectId": "allergy",
+          "itemFilter": {
+            "include": [
+              { "field": "ParentId", "value": "5448f3a14bdc2d27728b4569" }, // Drug
+              { "field": "ParentId", "value": "5448f3a64bdc2d60728b456a" }, // Stimulant
+              { "field": "ParentId", "value": "543be6674bdc2df1348b4569" } // Food and drink
+            ],
+            "exclude": []
+          },
+          "randomSlotCount": 3,
+          "appliedRandomEffectCount": 1,
+          "subEffects": {"pain": {"enabled": true, "durationSeconds": 30}, "tremor": {"enabled": true, "durationSeconds": 20}, "tunnelVision": {"enabled": true, "durationSeconds": 20}, "onPainkillers": {"enabled": false, "durationSeconds": 0}, "healthRegeneration": {"enabled": true, "amount": -3, "durationSeconds": 30}, "hydrationRecovery": {"enabled": true, "amount": -3, "durationSeconds": 30}, "energyRecovery": {"enabled": true, "amount": -3, "durationSeconds": 30}}
+        }
+      ]
+    },
+    {
+      "id": "69c3da8fc0e4deb02605f3c9",
+      "name": "No Flea Market",
+      "description": "• Trading with players on the Flea Market is disabled",
+      "enabled": true,
+      "points": 10,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        { "effectId": "flea_market_npc_only" }
+      ]
+    },
+    {
+      "id": "69c3e8d8af28f094100fe130",
+      "name": "Marathon Runner",
+      "description": "• Arm and leg stamina is consumed 20% slower",
+      "enabled": true,
+      "points": -3,
+      "canUndo": true,
+      "conflictsWith": ["Exhaustion", "Sprinter"],
+      "effects": [
+        { "effectId": "stamina_consumption_body_parts_multiplicator", "bodyPartTypes": ["arms", "legs"], "multiplicator": 0.8 }
+      ]
+    },
+    {
+      "id": "69c405a9d7a7b2ca660e0c56",
+      "name": "Bushborne",
+      "description": "• Walking in vegetation generates 75% less noise and movement slowdown",
+      "enabled": true,
+      "points": -5,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        { "effectId": "bush_interaction_multiplicators", "multiplicatorPrimary": 0.25, "multiplicatorSecondary": 0.25 }
+      ]
+    },
+    {
+      "id": "69c406731d8aec4a2b0551bd",
+      "name": "Juice Time",
+      "description": "• Consuming a juice drink grants the Painkiller effect for 60 seconds",
+      "enabled": true,
+      "points": -2,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        {
+          "effectId": "allergy",
+          "itemFilter": {
+            "include": [
+              { "field": "_tpl", "value": "57513f07245977207e26a311" }, // Pack of apple juice
+              { "field": "_tpl", "value": "57513f9324597720a7128161" }, // Pack of Grand juice
+              { "field": "_tpl", "value": "57513fcc24597720a31c09a6" }, // Pack of Vita juice
+              { "field": "_tpl", "value": "544fb62a4bdc2dfb738b4568" } // Pack of Russian Army pineapple juice
+            ],
+            "exclude": []
+          },
+          "randomSlotCount": 4,
+          "appliedRandomEffectCount": 1,
+          "subEffects": {"pain": {"enabled": false, "durationSeconds": 30}, "tremor": {"enabled": false, "durationSeconds": 0}, "tunnelVision": {"enabled": false, "durationSeconds": 0}, "onPainkillers": {"enabled": true, "durationSeconds": 60}, "healthRegeneration": {"enabled": false, "amount": 1, "durationSeconds": 5}, "hydrationRecovery": {"enabled": false, "amount": 0, "durationSeconds": 0}, "energyRecovery": {"enabled": false, "amount": 0, "durationSeconds": 0}}
+        }
+      ]
+    },
+    {
+      // 150000 roubles, 1000 dollars and 1000 euros a week, like in the season.
+      "id": "69c40cb782362c4aff041510",
+      "name": "Street Tax",
+      "description": "• Once per week, some Scavs pay you protection money",
+      "enabled": true,
+      "points": -1,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        { "effectId": "scheduled_mail", "periodUnixSeconds": 604800, "mailTemplateId": "69ce6b95603956f0c0030557" }
+      ],
+      "mail": {"text": "Some local Scavs left this for you. They say it's for keeping the peace.", "items": {"5449016a4bdc2d6f028b456f": 150000, "5696686a4bdc2da3298b456a": 1000, "569668774bdc2da2298b4568": 1000}, "once": false}
+    },
+    {
+      "id": "69c40e131f8903ce7a06984c",
+      "name": "The Tarkov Shooter",
+      "description": "• Bolt-action Rifles skill leveling speed is increased by 100%\n• Bolt-action Rifles skill starts at level 25",
+      "enabled": true,
+      "points": -2,
+      "canUndo": true,
+      "conflictsWith": ["Average"],
+      "effects": [
+        { "effectId": "skill_level_preset", "skillIds": ["Sniper"], "intValue": 25 },
+        { "effectId": "skill_experience_multiplicator", "skillIds": ["Sniper"], "multiplicator": 2.0 }
+      ]
+    },
+    {
+      "id": "69c40f9f9b5263783d0fe51d",
+      "name": "Diet",
+      "description": "• All provisions consume 50% less resource",
+      "enabled": true,
+      "points": -2,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        {
+          "effectId": "item_resource_drain_multiplicator",
+          "itemFilter": {
+            "include": [
+              { "field": "ParentId", "value": "543be6674bdc2df1348b4569" } // Food and drink
+            ],
+            "exclude": []
+          },
+          "multiplicator": 0.5
+        }
+      ]
+    },
+    {
+      "id": "69c4116a383fc5c9ad03f3d1",
+      "name": "Thrombophilia",
+      "description": "• Bleeding chance is decreased by 25%",
+      "enabled": true,
+      "points": -2,
+      "canUndo": true,
+      "conflictsWith": ["Hemophilia"],
+      "effects": [
+        { "effectId": "bleeding_chance_multiplicator", "multiplicator": 0.75 }
+      ]
+    },
+    {
+      "id": "69c411d8883efd5e3b09ccab",
+      "name": "Hypodipsia",
+      "description": "• Hydration is consumed 20% slower",
+      "enabled": true,
+      "points": -2,
+      "canUndo": true,
+      "conflictsWith": ["Polydipsia"],
+      "effects": [
+        { "effectId": "hydration_drain_multiplicator", "multiplicator": 0.8 }
+      ]
+    },
+    {
+      "id": "69c412519b5263783d0fe520",
+      "name": "Polyphagia",
+      "description": "• Energy is consumed 20% slower",
+      "enabled": true,
+      "points": -2,
+      "canUndo": true,
+      "conflictsWith": ["Chronic Fatigue Syndrome", "Youth"],
+      "effects": [
+        { "effectId": "energy_drain_multiplicator", "multiplicator": 0.8 }
+      ]
+    },
+    {
+      "id": "69c41632d7a7b2ca660e0c59",
+      "name": "Sturdy Bones",
+      "description": "• Limb fracture chance is decreased by 25%\n• Falling from heights deals 20% less damage",
+      "enabled": true,
+      "points": -3,
+      "canUndo": true,
+      "conflictsWith": ["Osteoporosis"],
+      "effects": [
+        { "effectId": "fracture_chance_multiplicator", "multiplicator": 0.75 },
+        { "effectId": "fall_damage_multiplicator", "multiplicator": 0.8 }
+      ]
+    },
+    {
+      "id": "69ce62886e199f4bbe0ab19b",
+      "name": "Third Leg",
+      "description": "• Movement speed is decreased by 1%\n• Buying items at Therapist is 5% cheaper",
+      "enabled": true,
+      "points": 1,
+      "canUndo": true,
+      "conflictsWith": ["Sprinter", "Personality Vacuum"],
+      "effects": [
+        { "effectId": "sprint_speed_multiplicator", "multiplicator": 0.99 },
+        { "effectId": "trader_prices_by_trader_multiplicator", "traderIds": ["54cb57776803fa99248b456e"], "tradeAction": "buy", "multiplicator": 0.95 }
+      ]
+    },
+    {
+      // The container is sent only once. With "canUndo": true you can remove this again and keep it.
+      "id": "69ce64fe6e199f4bbe0ab1a1",
+      "name": "Kappa Protocol",
+      "description": "• Immediately receive Secure container Kappa",
+      "enabled": true,
+      "points": -12,
+      "canUndo": false,
+      "conflictsWith": [],
+      "effects": [
+        { "effectId": "scheduled_mail", "periodUnixSeconds": 31556926, "mailTemplateId": "69ce6921603956f0c003054c" }
+      ],
+      "mail": {"text": "Kappa Protocol: your secure container is attached. Don't lose it.", "items": {"5c093ca986f7740a1867ab12": 1}, "once": true}
+    },
+    {
+      "id": "6a578102e7737aa469066518",
+      "name": "Prodigy",
+      "description": "• Skill experience gain is increased by 30%",
+      "enabled": true,
+      "points": -5,
+      "canUndo": true,
+      "conflictsWith": ["Average", "Incompetent"],
+      "effects": [
+        {
+          "effectId": "skill_experience_multiplicator",
+          "skillIds": ["AimDrills", "Assault", "AttachedLauncher", "Attention", "Charisma", "CovertMovement", "Crafting", "DMR", "Endurance", "HMG", "Health", "HeavyVests", "HideoutManagement", "Immunity", "Intellect", "LMG", "Launcher", "LightVests", "MagDrills", "Melee", "Metabolism", "Perception", "Pistol", "Revolver", "SMG", "Search", "Shotgun", "Sniper", "Strength", "StressResistance", "Surgery", "Throwing", "TroubleShooting", "Vitality", "WeaponTreatment"],
+          "multiplicator": 1.3
+        }
+      ]
+    },
+    {
+      // Only ever did something on the official servers.
+      "id": "6a5789f713792e2c7c0d2a5b",
+      "name": "Lucky",
+      "description": "• Audentes fortuna iuvat!",
+      "enabled": false,
+      "points": -1,
+      "canUndo": true,
+      "conflictsWith": ["Unlucky"],
+      "effects": [
+        { "effectId": "lucky" }
+      ]
+    },
+    {
+      // Only ever did something on the official servers.
+      "id": "6a578ac032cea863f505beed",
+      "name": "Unlucky",
+      "description": "• Your bad luck can sometimes have dire consequences",
+      "enabled": false,
+      "points": 1,
+      "canUndo": true,
+      "conflictsWith": ["Lucky"],
+      "effects": [
+        { "effectId": "unlucky" }
+      ]
+    },
+    {
+      "id": "69c3ce913ffdba4e68086bdb",
+      "name": "Exhaustion",
+      "description": "• Arm and leg stamina recovers 20% slower\n• Arm and leg stamina is reduced by 10",
+      "enabled": true,
+      "points": 5,
+      "canUndo": true,
+      "conflictsWith": ["Marathon Runner", "Youth"],
+      "effects": [
+        { "effectId": "stamina_restore_body_parts_multiplicator", "bodyPartTypes": ["arms", "legs"], "multiplicator": 0.8 },
+        { "effectId": "stamina_scale_body_parts", "bodyPartTypes": ["arms", "legs"], "intValue": -10 }
+      ]
+    },
+    {
+      "id": "69c405332f253132020be099",
+      "name": "Safecracker",
+      "description": "• Mechanical keys have a 25% chance not to lose durability when used",
+      "enabled": true,
+      "points": -5,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        { "effectId": "key_durability_multiplicator", "keyTypes": ["mechanical"], "multiplicator": 0.25 }
+      ]
+    },
+    {
+      "id": "69c40ae21d8aec4a2b0551c2",
+      "name": "Sailor's Nostalgia",
+      "description": "• Consuming canned fish grants the Health Regeneration (+2) effect for 30 seconds",
+      "enabled": true,
+      "points": -2,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        {
+          "effectId": "allergy",
+          "itemFilter": {
+            "include": [
+              { "field": "_tpl", "value": "57347d5f245977448b40fa81" }, // Can of humpback salmon
+              { "field": "_tpl", "value": "57347d9c245977448b40fa85" }, // Can of herring
+              { "field": "_tpl", "value": "5673de654bdc2d180f8b456d" }, // Can of pacific saury
+              { "field": "_tpl", "value": "5bc9c29cd4351e003562b8a3" } // Can of sprats
+            ],
+            "exclude": []
+          },
+          "randomSlotCount": 4,
+          "appliedRandomEffectCount": 1,
+          "subEffects": {"pain": {"enabled": false, "durationSeconds": 30}, "tremor": {"enabled": false, "durationSeconds": 0}, "tunnelVision": {"enabled": false, "durationSeconds": 0}, "onPainkillers": {"enabled": false, "durationSeconds": 0}, "healthRegeneration": {"enabled": true, "amount": 2, "durationSeconds": 30}, "hydrationRecovery": {"enabled": false, "amount": 0, "durationSeconds": 0}, "energyRecovery": {"enabled": false, "amount": 0, "durationSeconds": 0}}
+        }
+      ]
+    },
+    {
+      "id": "69c40c0f5e9ce5a8970f6be9",
+      "name": "Youth",
+      "description": "• Energy is consumed 20% slower\n• Arm and leg stamina is increased by 10",
+      "enabled": true,
+      "points": -5,
+      "canUndo": true,
+      "conflictsWith": ["Exhaustion", "Chronic Fatigue Syndrome", "Polyphagia"],
+      "effects": [
+        { "effectId": "stamina_scale_body_parts", "bodyPartTypes": ["arms", "legs"], "intValue": 10 },
+        { "effectId": "energy_drain_multiplicator", "multiplicator": 0.8 }
+      ]
+    },
+    {
+      "id": "69c410831f8903ce7a06984f",
+      "name": "Hercules",
+      "description": "• Strength and Endurance skills start at level 15",
+      "enabled": true,
+      "points": -5,
+      "canUndo": true,
+      "conflictsWith": ["Average"],
+      "effects": [
+        { "effectId": "skill_level_preset", "skillIds": ["Strength", "Endurance"], "intValue": 15 }
+      ]
+    },
+    {
+      "id": "69c41111cd28c936320a7520",
+      "name": "Sprinter",
+      "description": "• Running speed is increased by 5%",
+      "enabled": true,
+      "points": -3,
+      "canUndo": true,
+      "conflictsWith": ["Marathon Runner", "Third Leg"],
+      "effects": [
+        { "effectId": "sprint_speed_multiplicator", "multiplicator": 1.05 }
+      ]
+    },
+    {
+      "id": "69ce64064e0a1c7ca20781d3",
+      "name": "Average",
+      "description": "• All character skills are set to level 25 but cannot be leveled further (Excluding Crafting skill)",
+      "enabled": true,
+      "points": -12,
+      "canUndo": true,
+      "conflictsWith": ["The Tarkov Shooter", "Hercules", "Incompetent", "Prodigy"],
+      "effects": [
+        {
+          "effectId": "skill_not_growing",
+          "skillIds": ["AimDrills", "Assault", "AttachedLauncher", "Attention", "Charisma", "CovertMovement", "Crafting", "DMR", "Endurance", "HMG", "Health", "HeavyVests", "HideoutManagement", "Immunity", "Intellect", "LMG", "Launcher", "LightVests", "MagDrills", "Melee", "Metabolism", "Perception", "Pistol", "Revolver", "SMG", "Search", "Shotgun", "Sniper", "Strength", "StressResistance", "Surgery", "Throwing", "TroubleShooting", "Vitality", "WeaponTreatment"]
+        },
+        {
+          "effectId": "skill_level_preset",
+          "skillIds": ["AimDrills", "Assault", "AttachedLauncher", "Attention", "Charisma", "CovertMovement", "DMR", "Endurance", "HMG", "Health", "HeavyVests", "HideoutManagement", "Immunity", "Intellect", "LMG", "Launcher", "LightVests", "MagDrills", "Melee", "Metabolism", "Perception", "Pistol", "Revolver", "SMG", "Search", "Shotgun", "Sniper", "Strength", "StressResistance", "Surgery", "Throwing", "TroubleShooting", "Vitality", "WeaponTreatment"],
+          "intValue": 25
+        }
+      ]
+    },
+    {
+      "id": "6a578b8c5372fb646802e5fa",
+      "name": "Underdog",
+      "description": "• You started the season later than everyone else, but it’s too early to count you out.\n• +4 additional Modifier Points.",
+      "enabled": true,
+      "points": 4,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        { "effectId": "stub" }
+      ]
+    },
+    {
+      "id": "69c3da13eaf97663fb0bb36d",
+      "name": "Broken Secure Container",
+      "description": "• Secure container can only be filled with cash, keys, dogtags, special equipment, certain containers and Battle Pass documents",
+      "enabled": true,
+      "points": 6,
+      "canUndo": true,
+      "conflictsWith": [],
+      "effects": [
+        {
+          "effectId": "pouch_item_filter_restrict",
+          "itemFilter": {
+            "include": [
+              { "field": "ParentId", "value": "543be5e94bdc2df1348b4568" }, // Key
+              { "field": "ParentId", "value": "5447e0e74bdc2d3c308b4567" }, // Special item
+              { "field": "_tpl", "value": "68fb41120760c7891606613c" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6662e9aca7e0b43baa3d5f74" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68fb412b0760c7891606613e" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6662e9cda7e0b43baa3d5f76" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68fb4143a854bc7ae80fad3e" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6662e9f37fa79a6d83730fa0" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68fb4157b280c103230e3b3c" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6662ea05f6259762c56f3189" }, // Dogtag USEC
+              { "field": "_tpl", "value": "59f32bb586f774757e1e8442" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68f15e26f1aa7e100a0ca208" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "675dc9d37ae1a8792107ca96" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "675dcb0545b1a2d108011b2b" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "684180bc51bf8645f7067bc8" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68f0f63c645c14a02104142a" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68f0f60a121d878a2303eedb" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "684181208d035f60230f63f9" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68f15cf222c8979ee308f495" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68df991142e96f583d042b8a" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68df9908972cf1e1ec07256a" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68df991dbeba86572e097ceb" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68df9927a38a5e37d80df6c9" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68f153aa7da590b6df0515da" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "68f15e53103c5d9d4f022c78" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6764207f2fa5e32733055c4a" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6764202ae307804338014c1a" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68418091b5b0c9e4c60f0e7a" }, // Dogtag USEC
+              { "field": "_tpl", "value": "684180ee9b6d80d840042e8a" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68f0f64f183146ea530330aa" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68f0f662859ebec8d501b76a" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68f15dbab2b53abd200b9378" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68df99a614ca2428b2017cd8" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68df99975d4e135b130392ca" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68df99b2f716906506098308" }, // Dogtag USEC
+              { "field": "_tpl", "value": "68df99c05d4e135b130392cc" }, // Dogtag USEC
+              { "field": "_tpl", "value": "5b9b9020e7ef6f5716480215" }, // Dogtag USEC
+              { "field": "ParentId", "value": "567849dd4bdc2d150f8b456e" }, // Map
+              { "field": "_tpl", "value": "60b0f6c058e0b0481a09ad11" }, // WZ Wallet
+              { "field": "_tpl", "value": "59fafd4b86f7745ca07e1232" }, // Key tool
+              { "field": "_tpl", "value": "62a09d3bcf4a99369e262447" }, // Gingy keychain
+              { "field": "_tpl", "value": "6937eccbfd921faceb0dfecd" }, // Loui Peeton deluxe wallet
+              { "field": "_tpl", "value": "5783c43d2459774bbe137486" }, // Simple wallet
+              { "field": "_tpl", "value": "5c093e3486f77430cb02e593" }, // Dogtag case
+              { "field": "ParentId", "value": "543be5dd4bdc2deb348b4569" }, // Money
+              { "field": "_tpl", "value": "6a354a30652075cf460944c6" }, // Marked dogtag BEAR
+              { "field": "_tpl", "value": "6a354a9a9cd7a91b45027a89" }, // Marked dogtag BEAR
+              { "field": "_tpl", "value": "6a354abe73339990030ca469" }, // Marked dogtag BEAR
+              { "field": "_tpl", "value": "6a354aa56632508bd10476dc" }, // Marked dogtag BEAR
+              { "field": "_tpl", "value": "6a3549435288a3fe6e085224" }, // Double dogtag BEAR
+              { "field": "_tpl", "value": "6a3548e72a963bcdd8098649" }, // Double dogtag USEC
+              { "field": "_tpl", "value": "6a354a6f8d465a55c70065c8" }, // Marked dogtag USEC
+              { "field": "_tpl", "value": "6a354a7e6632508bd10476d8" }, // Marked dogtag USEC
+              { "field": "_tpl", "value": "6a354a6240e6797a930312e5" }, // Marked dogtag USEC
+              { "field": "_tpl", "value": "6a354a077e4ccdbe95005266" }, // Marked dogtag USEC
+              { "field": "_tpl", "value": "59f32c3b86f77472a31742f0" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6a461aed7391ab085a093760" }, // BD dogtag •| Ferrum
+              { "field": "_tpl", "value": "6a461bf82b2264dbe10d0ee6" }, // BD dogtag •|| Green
+              { "field": "_tpl", "value": "6a461c41ec88c6b9a509fb17" }, // BD dogtag •||| Red
+              { "field": "_tpl", "value": "6a31807f17005505b70d5827" }, // Financial documents
+              { "field": "_tpl", "value": "6a3182dc6cd8de21cf0a3a7d" }, // Medical documents
+              { "field": "_tpl", "value": "6a31830dde69ceafd805afa0" }, // Technical documentation
+              { "field": "_tpl", "value": "6a317b9692cfdcddcb02a58e" }, // PMC personnel files
+              { "field": "_tpl", "value": "6a3181f178450ec91c0ea1aa" }, // Project documentation
+              { "field": "_tpl", "value": "6a31824878450ec91c0ea1ae" }, // Blueprints and technical documentation
+              { "field": "_tpl", "value": "6a31828557705071410ca00e" }, // Test documentation
+              { "field": "_tpl", "value": "6a3182b72fd891345e047eef" }, // User documentation
+              { "field": "_tpl", "value": "6937ecc3dbdccab44605fcf0" }, // Twitch rare dogtag case
+              { "field": "_tpl", "value": "697883474afb9f7de10380ba" }, // Poster tube
+              { "field": "_tpl", "value": "619cbf9e0a7c3a1a2731940a" }, // Keycard holder case
+              { "field": "_tpl", "value": "6aa2d537cfc9b36b300da067" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6aa2d55e0b4e81daf20cd212" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6aa2d585cfc9b36b300da06a" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6aa2d5ee11d6c6361804dd57" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6aa2d5d3667ebebca605d8f6" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6aa2d5af0b4e81daf20cd215" }, // Dogtag BEAR
+              { "field": "_tpl", "value": "6ab2d6031c7d617b290dd2b0" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6ab2d68819b981e6870f35d3" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6ab60a252bc101093f05029f" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6ab60a4d5c0779ba1e0aabad" },
+              { "field": "_tpl", "value": "6ab60a57615ae75bdd0e39ce" }, // Dogtag USEC
+              { "field": "_tpl", "value": "6ab60a62d60e0dec3e04ff2c" } // Dogtag USEC
+            ],
+            "exclude": []
+          }
+        }
+      ]
+    }
+  ]
+}

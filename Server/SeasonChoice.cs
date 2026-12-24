@@ -73,6 +73,9 @@ public sealed class SeasonChoice
         return p.Id.ToString() == (there.Select(v => Values.GetValueOrDefault(v)).Distinct().Count() == 1 ? there[0] : there[^1]);
     })];
 
+    /// <summary>Whether they're the same modifier, maybe from two seasons.</summary>
+    public bool Same(SeasonalPerk a, SeasonalPerk b) => a.Id == b.Id || Versions.GetValueOrDefault(a.Id.ToString())?.Contains(b.Id.ToString()) == true;
+
     public (string, string)? Twice(IEnumerable<SeasonalPerk> perks)
     {
         var ids = perks.Select(p => p.Id.ToString()).ToHashSet();
@@ -91,6 +94,7 @@ public sealed class SeasonChoice
             ["common"] = Count(data.Common, s.Id), ["personal"] = Count(data.Personal, s.Id),
         })]);
         info["commonIds"] = new JsonArray([.. data.Common.Select(p => (JsonNode)p.Id.ToString())]);
+        info["required"] = new JsonArray([.. data.Required.Select(x => (JsonNode)x)]);
         info["seasonOf"] = new JsonObject(SeasonOf.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value)));
         info["versions"] = new JsonArray([.. Versions.Values.Distinct().Select(v => (JsonNode)new JsonArray([.. v.Select(id => (JsonNode)new JsonObject { ["id"] = id, ["value"] = Values.GetValueOrDefault(id) })]))]);
         info["addOns"] = new JsonArray([.. AddOns.Select(a => (JsonNode)new JsonObject { ["name"] = a.Name, ["count"] = a.Count })]);

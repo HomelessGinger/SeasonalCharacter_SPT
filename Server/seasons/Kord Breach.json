@@ -4,7 +4,8 @@
   //   "canUndo": true         lets the Edit button take it off a character again, false makes it permanent
   //   "addToExisting": true   gives it once to characters made before it was there, false takes it off those again
   //   "conflictsWith"         is written at both modifiers, so remove a name from both
-  // Updating the mod replaces this file. To keep a change, copy that modifier with its "id" into your own file in this folder.
+  //   "required": true        (common ones only) keeps it always on: it can't be switched off for a new character, or removed later
+  // Updating the mod keeps your changes and adds what's new. To get the original back, delete this file and restart the server.
   // HOW-TO.md explains the rest. If you change what a modifier does, change its "description" too, since that's the text on the card.
   "season": "Kord Breach",
   "builtIn": true,
@@ -12,7 +13,7 @@
   // false hides all of them, which leaves only the ones from your own files.
   "enabled": true,
 
-  // Rules every new character gets. Each one can be switched off while creating the character.
+  // Rules every new character gets. Each one can be switched off while creating the character, unless it has "required": true.
   "common": [
     {
       "id": "69c41a19cd28c936320a7523",

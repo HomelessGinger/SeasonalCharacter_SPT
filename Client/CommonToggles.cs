@@ -33,7 +33,7 @@ internal static class CommonToggles
         if (card.GetComponentInParent<SeasonalCommonPerksState>(true) is not { } page) return; // on the Modifiers tab, where only editing changes anything
         card.gameObject.SetActive(Choice.Now.Shows(id));
         Attach(card, id, card.GetComponentInParent<EftAccountSideSelectionScreen>(true)?._seasonalPersonalPerksState?._perkTemplate,
-            x => !Off.Contains(x), x => { if (!Off.Remove(x)) Off.Add(x); });
+            x => !Off.Contains(x) || Choice.Now.Requires(x), Choice.Now.Requires(id) ? null : x => { if (!Off.Remove(x)) Off.Add(x); });
         CardExtras.Versions(card.transform, id, card._name, _ => null, to =>
         {
             if (to == id) return;
@@ -44,7 +44,7 @@ internal static class CommonToggles
     }
 
     /// <summary>What the server half leaves out: the ones switched off, and the versions of the others that weren't picked.</summary>
-    public static IEnumerable<string> LeftOut() => SeasonList.All.Count == 0 ? Off : SeasonList.Common.Where(id => Choice.Now.Has(id) && (Off.Contains(id) || !Choice.Now.Shows(id)));
+    public static IEnumerable<string> LeftOut() => SeasonList.All.Count == 0 ? Off : SeasonList.Common.Where(id => Choice.Now.Has(id) && (Off.Contains(id) && !Choice.Now.Requires(id) || !Choice.Now.Shows(id)));
 
     public static void Sort(SeasonalCommonPerksState page)
     {
@@ -146,7 +146,7 @@ internal static class CommonTextPatch
     private static void Postfix(SeasonalCommonPerksState __instance)
     {
         if (SeasonPage.Is(__instance)) return;
-        __instance._description.text = (Choice.Now.Seasons.Count switch { 0 => "Rules from add-ons. ", 1 => "The season's rules. ", _ => "The seasons' rules. " }) + "Click one to switch it off for this character. "
+        __instance._description.text = (Choice.Now.Seasons.Count switch { 0 => "Rules from add-ons. ", 1 => "The season's rules. ", _ => "The seasons' rules. " }) + (SeasonList.Common.Any(id => Choice.Now.Shows(id) && Choice.Now.Requires(id)) ? "Click one with a checkbox to switch it off for this character. " : "Click one to switch it off for this character. ")
             + (ServerInfo.CanEdit ? "You can change this later in Character > Skills > Modifiers." : "This can't be changed later.");
         CommonPageTitle.Show(__instance);
         CommonToggles.Sort(__instance);

@@ -1,0 +1,37 @@
+{
+  // An example to copy. It does nothing until "enabled" is true. HOW-TO.md explains every part.
+  "season": "Example",
+  "enabled": false,
+
+  // Rules every new character gets. Each one can be switched off while creating the character.
+  "common": [
+    {
+      "name": "Quick Learners",
+      "description": "• Skills level up 20% faster",
+      "effects": [
+        { "effectId": "skill_experience_multiplicator", "multiplicator": 1.2, "skillIds": ["Endurance", "Strength", "Vitality", "Health", "Metabolism"] }
+      ]
+    }
+  ],
+
+  // Rules to choose from. Drawbacks give points (above 0), benefits cost points (below 0).
+  "personal": [
+    {
+      "name": "Glass Bones",
+      "description": "• Limb fracture chance is increased by 60%\n• Falling from heights deals 50% more damage",
+      "points": 5,
+      "conflictsWith": ["Sturdy Bones", "Osteoporosis"],
+      "effects": [
+        { "effectId": "fracture_chance_multiplicator", "multiplicator": 1.6 },
+        { "effectId": "fall_damage_multiplicator", "multiplicator": 1.5 }
+      ]
+    },
+    {
+      "name": "Rich Uncle",
+      "description": "• Receive 250 000 roubles every week",
+      "points": -4,
+      "effects": [ { "effectId": "scheduled_mail", "periodUnixSeconds": 604800 } ],
+      "mail": { "text": "Don't spend it all at once.", "items": { "5449016a4bdc2d6f028b456f": 250000 } }
+    }
+  ]
+}

@@ -78,7 +78,7 @@ internal static class Editor
     /// <summary>The character's seasons, and anything else it has.</summary>
     private static bool Shows(string id) => Choice.Now.Shows(id) || Had.Contains(id) && !Choice.Now.Has(id);
 
-    private static bool Stuck(string id) => Had.Contains(id) && ServerInfo.Permanent.Contains(id);
+    private static bool Stuck(string id) => Had.Contains(id) && (ServerInfo.Permanent.Contains(id) || Choice.Now.Requires(id));
 
     private static void Refresh()
     {
@@ -296,10 +296,10 @@ internal static class PermanentPatch
         CardExtras.Versions(__instance.transform, perk.Id.ToString(), __instance._name, _ => null, null);
     }
 
-    /// <summary>Says so on the card if a modifier can't be removed later. When nothing can, there's no need to.</summary>
+    /// <summary>Says so on the card if a modifier can't be removed later. When nothing can, there's no need to. Required ones have a tag that says it.</summary>
     public static void Mark(TextMeshProUGUI description, string id)
     {
         const string note = "\n<color=#b8a878>• Can't be removed later</color>";
-        if (ServerInfo.CanEdit && ServerInfo.Permanent.Contains(id) && !description.text.EndsWith(note)) description.text += note;
+        if (ServerInfo.CanEdit && ServerInfo.Permanent.Contains(id) && !Choice.Now.Requires(id) && !description.text.EndsWith(note)) description.text += note;
     }
 }

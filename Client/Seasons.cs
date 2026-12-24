@@ -22,6 +22,10 @@ internal static class SeasonList
     public static List<string> Common => _common ??= [.. (ServerInfo.Get()["commonIds"]?.AsArray() ?? []).Select(x => (string)x!)];
     private static List<string>? _common;
 
+    /// <summary>Common modifiers that can't be switched off.</summary>
+    public static HashSet<string> Required => _required ??= [.. (ServerInfo.Get()["required"]?.AsArray() ?? []).Select(x => (string)x!)];
+    private static HashSet<string>? _required;
+
     public static string? Of(string id) => (_of ??= (ServerInfo.Get()["seasonOf"]?.AsObject() ?? []).ToDictionary(x => x.Key, x => (string)x.Value!)).GetValueOrDefault(id);
     private static Dictionary<string, string>? _of;
 
@@ -80,6 +84,9 @@ internal sealed class Choice(IEnumerable<string> seasons)
 
     public bool Shows(string id) => Has(id) && Current(id) == id;
 
+    /// <summary>Whether it has to stay on. If one of the chosen seasons says so, that counts for the other seasons' versions of it too.</summary>
+    public bool Requires(string id) => SeasonList.Required.Contains(id) || SeasonList.Versions(id)?.Any(v => Has(v.Id) && SeasonList.Required.Contains(v.Id)) == true;
+
     public string? Tag(string id) => SeasonList.All.Count == 0 ? null
         : SeasonList.Of(id) is null ? "Add-on"
         : Seasons.Count < 2 ? null
@@ -95,7 +102,7 @@ internal sealed class Choice(IEnumerable<string> seasons)
     }
 }
 
-/// <summary>What this mod adds to a card: where the modifier is from, and buttons for its versions.</summary>
+/// <summary>What this mod adds to a card: where the modifier is from, whether it's always on, and buttons for its versions.</summary>
 internal static class CardExtras
 {
     private const string TagStart = "  <size=13><color=#95a5a8>";
@@ -106,7 +113,8 @@ internal static class CardExtras
     {
         var text = name.text ?? "";
         if (text.IndexOf(TagStart, StringComparison.Ordinal) is >= 0 and var at) text = text[..at];
-        name.text = Choice.Now.Tag(id) is { } tag ? $"{text}{TagStart}{tag}</color></size>" : text;
+        var tags = string.Join(" · ", new[] { Choice.Now.Tag(id), Choice.Now.Requires(id) ? "<color=#b8a878>Always on</color>" : null }.OfType<string>());
+        name.text = tags != "" ? $"{text}{TagStart}{tags}</color></size>" : text;
     }
 
     /// <param name="points">What to show for a version besides its season.</param>
