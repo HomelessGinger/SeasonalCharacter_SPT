@@ -90,7 +90,7 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `skill_experience_multiplicator` | `skillIds`, `multiplicator` |
 | `skill_level_preset`, `skill_max_level_cap` | `skillIds`, `intValue` (level) |
 | `skill_not_growing` | `skillIds` |
-| `trader_prices_by_trader_multiplicator` | `traderIds`, `tradeAction` (`buy`), `multiplicator` |
+| `trader_prices_by_trader_multiplicator` | `traderIds`, `tradeAction` (`buy`), `multiplicator`. For prices in money, at the trader and for their offers on the flea market. Trades for items stay the same |
 | `item_resource_drain_multiplicator` | `itemFilter`, `multiplicator` |
 | `key_durability_multiplicator` | `keyTypes` (`mechanical`), `multiplicator` |
 | `pouch_item_filter_restrict` | `itemFilter` |

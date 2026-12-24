@@ -9,7 +9,7 @@ namespace CodeEffectsExample;
 
 /// <summary>An effect that works in raids: each kill restores part of your stamina.</summary>
 [BepInPlugin("com.example.codeeffects", "Example-CodeEffects", "1.0.0")]
-[BepInDependency("com.homelessginger.seasonalcharacter", "1.0.0")]
+[BepInDependency("com.homelessginger.seasonalcharacter", "^1.0.0")]
 public sealed class Plugin : BasePlugin
 {
     public const string StaminaOnKill = "example_stamina_on_kill";
