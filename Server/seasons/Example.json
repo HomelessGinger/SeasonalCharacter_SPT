@@ -1,4 +1,5 @@
 {
+  // This file comes from version 1.4.0 of the mod.
   // An example to copy. It does nothing until "enabled" is true. HOW-TO.md explains every part.
   "season": "Example",
   "enabled": false,

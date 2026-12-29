@@ -40,14 +40,37 @@ public sealed class SeasonChoice
     /// <summary>Files that aren't a season, with how many modifiers of their own they have.</summary>
     public List<(string Name, int Count)> AddOns { get; } = [];
 
-    /// <summary>Characters from before seasons could be chosen have the first one.</summary>
+    /// <summary>Characters with modifiers from before seasons could be chosen have the first one.</summary>
     public string First { get; set; } = IdOf("Kord Breach");
 
     public static string IdOf(string season) => MakeId($"season:{season}");
-    public static string MakeId(string from) => Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(from.ToLowerInvariant())))[..24];
 
-    public List<string> Of(SptProfile? profile) => profile?.SptData?.ExtensionData?.TryGetValue(Note, out var note) == true
-        ? [.. (note?.ToString() ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries)] : [First];
+    /// <summary>An ID like the game's own that's always the same for the same text.</summary>
+    public static string MakeId(string from)
+    {
+        var hash = SHA256.HashData(Encoding.UTF8.GetBytes(from.ToLowerInvariant()));
+        return Convert.ToHexStringLower(hash)[..24];
+    }
+
+    /// <summary>The seasons a character has.</summary>
+    public List<string> Of(SptProfile? profile)
+    {
+        if (profile?.SptData?.ExtensionData?.TryGetValue(Note, out var note) != true)
+        {
+            return profile?.CharacterData?.PmcData?.SeasonalPerks is { Count: > 0 } ? [First] : [];
+        }
+        return [.. (note?.ToString() ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries)];
+    }
+
+    /// <summary>
+    /// The seasons a character has after the player changed them. One whose file isn't there at the moment stays, for when it's back.
+    /// </summary>
+    public List<string> Change(List<string> current, List<string>? requested)
+    {
+        if (requested is null) return current;
+        var missing = current.Where(id => All.All(s => s.Id != id));
+        return [.. missing, .. All.Select(s => s.Id).Where(requested.Contains)];
+    }
 
     public static void Save(SptProfile profile, IEnumerable<string> seasons)
     {
@@ -66,37 +89,57 @@ public sealed class SeasonChoice
     }
 
     /// <summary>One version of each. The newest counts, unless they're all the same.</summary>
-    public List<SeasonalPerk> OneOfEach(List<SeasonalPerk> perks) => [.. perks.Where(p =>
+    public List<SeasonalPerk> OneOfEach(List<SeasonalPerk> perks) => [.. perks.Where(perk => IsTheOne(perk.Id.ToString(), perks))];
+
+    private bool IsTheOne(string id, List<SeasonalPerk> perks)
     {
-        if (!Versions.TryGetValue(p.Id.ToString(), out var versions)) return true;
-        var there = versions.Where(v => perks.Any(x => x.Id.ToString() == v)).ToList();
-        return p.Id.ToString() == (there.Select(v => Values.GetValueOrDefault(v)).Distinct().Count() == 1 ? there[0] : there[^1]);
-    })];
+        if (!Versions.TryGetValue(id, out var versions)) return true;
+        var present = versions.Where(version => perks.Any(p => p.Id.ToString() == version)).ToList();
+        var areEqual = present.Select(version => Values.GetValueOrDefault(version)).Distinct().Count() == 1;
+        return id == (areEqual ? present[0] : present[^1]);
+    }
 
     /// <summary>Whether they're the same modifier, maybe from two seasons.</summary>
-    public bool Same(SeasonalPerk a, SeasonalPerk b) => a.Id == b.Id || Versions.GetValueOrDefault(a.Id.ToString())?.Contains(b.Id.ToString()) == true;
+    public bool Same(SeasonalPerk a, SeasonalPerk b) =>
+        a.Id == b.Id || Versions.GetValueOrDefault(a.Id.ToString())?.Contains(b.Id.ToString()) == true;
 
+    /// <summary>Two versions of the same modifier among these, if there are any.</summary>
     public (string, string)? Twice(IEnumerable<SeasonalPerk> perks)
     {
         var ids = perks.Select(p => p.Id.ToString()).ToHashSet();
-        foreach (var id in ids) if (Versions.GetValueOrDefault(id)?.FirstOrDefault(v => v != id && ids.Contains(v)) is { } other) return (id, other);
+        foreach (var id in ids)
+        {
+            var other = Versions.GetValueOrDefault(id)?.FirstOrDefault(version => version != id && ids.Contains(version));
+            if (other is not null) return (id, other);
+        }
         return null;
     }
 
     /// <summary>For the game.</summary>
     public void Describe(JsonObject info, SeasonData data)
     {
-        int Count(List<SeasonalPerk> perks, string season) => perks.Count(p => SeasonOf.GetValueOrDefault(p.Id.ToString()) == season);
         info["noSeason"] = None;
-        info["seasons"] = new JsonArray([.. All.Select(s => (JsonNode)new JsonObject
-        {
-            ["id"] = s.Id, ["number"] = s.Number, ["name"] = s.Name, ["tag"] = s.Tag, ["gameLogo"] = s.GameLogo, ["logo"] = s.Logo, ["description"] = s.Description,
-            ["common"] = Count(data.Common, s.Id), ["personal"] = Count(data.Personal, s.Id),
-        })]);
+        info["seasons"] = new JsonArray([.. All.Select(DescribeSeason)]);
         info["commonIds"] = new JsonArray([.. data.Common.Select(p => (JsonNode)p.Id.ToString())]);
-        info["required"] = new JsonArray([.. data.Required.Select(x => (JsonNode)x)]);
+        info["required"] = new JsonArray([.. data.Required.Select(id => (JsonNode)id)]);
         info["seasonOf"] = new JsonObject(SeasonOf.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value)));
-        info["versions"] = new JsonArray([.. Versions.Values.Distinct().Select(v => (JsonNode)new JsonArray([.. v.Select(id => (JsonNode)new JsonObject { ["id"] = id, ["value"] = Values.GetValueOrDefault(id) })]))]);
-        info["addOns"] = new JsonArray([.. AddOns.Select(a => (JsonNode)new JsonObject { ["name"] = a.Name, ["count"] = a.Count })]);
+        info["versions"] = new JsonArray([.. Versions.Values.Distinct().Select(DescribeVersions)]);
+        info["addOns"] = new JsonArray([.. AddOns.Select(a => new JsonObject { ["name"] = a.Name, ["count"] = a.Count })]);
+
+        JsonNode DescribeSeason(Season season) => new JsonObject
+        {
+            ["id"] = season.Id,
+            ["number"] = season.Number,
+            ["name"] = season.Name,
+            ["tag"] = season.Tag,
+            ["gameLogo"] = season.GameLogo,
+            ["logo"] = season.Logo,
+            ["description"] = season.Description,
+            ["common"] = CountOf(data.Common, season.Id),
+            ["personal"] = CountOf(data.Personal, season.Id),
+        };
+        int CountOf(List<SeasonalPerk> perks, string season) => perks.Count(p => SeasonOf.GetValueOrDefault(p.Id.ToString()) == season);
+        JsonNode DescribeVersions(List<string> versions) =>
+            new JsonArray([.. versions.Select(id => new JsonObject { ["id"] = id, ["value"] = Values.GetValueOrDefault(id) })]);
     }
 }

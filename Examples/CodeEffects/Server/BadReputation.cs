@@ -15,7 +15,7 @@ public record ModMetadata : IModMetadata
     public SemanticVersioning.Version Version { get; init; } = new("1.0.0");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.0");
     public List<string>? Incompatibilities { get; init; }
-    public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; } = new() { ["com.homelessginger.seasonalcharacter"] = new("^1.0.0") };
+    public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; } = new() { ["com.homelessginger.seasonalcharacter"] = new("^1.3.0") };
     public string? Url { get; init; }
     public bool? IsBundleMod { get; init; } = false;
     public string License { get; init; } = "MIT";
@@ -37,6 +37,6 @@ public sealed class BadReputation : IModifierEffect
 
     private static void Change(PmcData pmc, double by)
     {
-        foreach (var trader in pmc.TradersInfo!.Values) trader.Standing = Math.Round((trader.Standing ?? 0) + by, 2);
+        foreach (var trader in pmc.TradersInfo!.Values) trader.Standing = Math.Round((trader.Standing ?? 0) + by, 4);
     }
 }

@@ -6,7 +6,8 @@ files = {
     "BepInEx/plugins/CodeEffects/CodeEffects.dll": "Client/bin/Release/net10.0/CodeEffects.dll",
     # The server loads mods in alphabetical order, and this one needs SeasonalCharacter to be loaded first.
     "SPT_Runtime/user/mods/SeasonalCharacter.CodeEffects/CodeEffects.Server.dll": "Server/bin/Release/net10.0/CodeEffects.Server.dll",
-    "SPT_Runtime/user/mods/SeasonalCharacter/seasons/Code Example.json": "Code Example.json",
+    # The server gives players their own copy in "seasons", and keeps their changes when the add-on is updated.
+    "SPT_Runtime/user/mods/SeasonalCharacter/defaults/Code Example.json": "Code Example.json",
 }
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     for name, src in files.items(): z.write(os.path.join(here, src), name)

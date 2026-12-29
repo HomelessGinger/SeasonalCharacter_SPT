@@ -1,4 +1,5 @@
 {
+  // This file comes from version 1.4.0 of the mod.
   // A complete season of your own, to copy. It does nothing until "enabled" is true.
   // It gets its own card on the Choose a Season page. "Your own season" in HOW-TO.md explains every part.
   "season": "My Season",

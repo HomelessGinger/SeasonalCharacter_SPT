@@ -11,7 +11,7 @@ Two modifiers whose effects the game doesn't have. To start your own, download t
 
 ## Try it
 
-You need Seasonal Character, the .NET 10 SDK and an SPT 5.0 install that has been started once. From this folder:
+You need Seasonal Character 1.3.0 or newer, the .NET 10 SDK and an SPT 5.0 install that has been started once. From this folder:
 
 ```
 dotnet build Client -c Release -p:SptRoot="C:\SPT"
@@ -21,7 +21,7 @@ python package.py
 
 Extract `CodeEffects-1.0.0.zip` into your SPT folder and create a new character, or turn on `Allow editing` and add them to one you have. Both modifiers are on the Personal Modifiers page.
 
-To remove it, delete `BepInEx/plugins/CodeEffects`, `SPT_Runtime/user/mods/SeasonalCharacter.CodeEffects` and `SPT_Runtime/user/mods/SeasonalCharacter/seasons/Code Example.json`.
+To remove it, delete `BepInEx/plugins/CodeEffects`, `SPT_Runtime/user/mods/SeasonalCharacter.CodeEffects` and `Code Example.json` in both `SPT_Runtime/user/mods/SeasonalCharacter/defaults` and `SPT_Runtime/user/mods/SeasonalCharacter/seasons`.
 
 ## Making it your own
 

@@ -4,13 +4,13 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>SeasonalCharacter</AssemblyName>
-    <Version>1.3.0</Version>
+    <Version>1.4.0</Version>
     <DebugType>none</DebugType>
     <SptRoot Condition="'$(SptRoot)' == ''">$(MSBuildThisFileDirectory)..\..\..\..</SptRoot>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="$(SptRoot)\BepInEx\core\BepInEx.Core.dll;$(SptRoot)\BepInEx\core\BepInEx.Unity.IL2CPP.dll;$(SptRoot)\BepInEx\core\0Harmony.dll;$(SptRoot)\BepInEx\core\Il2CppInterop.Runtime.dll" Private="false" />
     <Reference Include="$(SptRoot)\BepInEx\plugins\sptushonka\SPTushonka.Common.dll" Private="false" />
-    <Reference Include="$(SptRoot)\BepInEx\interop\Assembly-CSharp*.dll;$(SptRoot)\BepInEx\interop\Il2Cppmscorlib.dll;$(SptRoot)\BepInEx\interop\UnityEngine*.dll;$(SptRoot)\BepInEx\interop\Comfort*.dll;$(SptRoot)\BepInEx\interop\Sirenix*.dll;$(SptRoot)\BepInEx\interop\Il2CppSystem*.dll;$(SptRoot)\BepInEx\interop\BitPacking.dll;$(SptRoot)\BepInEx\interop\Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="$(SptRoot)\BepInEx\interop\Assembly-CSharp*.dll;$(SptRoot)\BepInEx\interop\Il2Cppmscorlib.dll;$(SptRoot)\BepInEx\interop\UnityEngine*.dll;$(SptRoot)\BepInEx\interop\Comfort*.dll;$(SptRoot)\BepInEx\interop\Sirenix*.dll;$(SptRoot)\BepInEx\interop\Il2CppSystem*.dll;$(SptRoot)\BepInEx\interop\BitPacking.dll;$(SptRoot)\BepInEx\interop\CoreServices.dll;$(SptRoot)\BepInEx\interop\Diz.Binding.dll;$(SptRoot)\BepInEx\interop\DissonanceVoip.dll;$(SptRoot)\BepInEx\interop\PlayerEnums.dll;$(SptRoot)\BepInEx\interop\Unity.TextMeshPro.dll" Private="false" />
   </ItemGroup>
 </Project>

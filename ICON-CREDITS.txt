@@ -1,0 +1,35 @@
+The pictures of Free Points and of the modifiers that are new in UNTAR Control are from https://game-icons.net and licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+Changed: made into PNG files in grey, with a transparent background instead of a black one and some space around them.
+
+Icons made by Lorc:
+- Coagulopathy: "bleeding-wound", https://game-icons.net/1x1/lorc/bleeding-wound.html
+- Extrovert: "conversation", https://game-icons.net/1x1/lorc/conversation.html
+- Zero to Hero: "barefoot", https://game-icons.net/1x1/lorc/barefoot.html
+- No Love from Fence: "broken-heart", https://game-icons.net/1x1/lorc/broken-heart.html
+- Deadline: "sands-of-time", https://game-icons.net/1x1/lorc/sands-of-time.html
+- Peacekeeper's Insurance: "checked-shield", https://game-icons.net/1x1/lorc/checked-shield.html
+
+Icons made by Delapouite:
+- Supply Shortage: "cargo-crate", https://game-icons.net/1x1/delapouite/cargo-crate.html
+- Smart PMCs: "graduate-cap", https://game-icons.net/1x1/delapouite/graduate-cap.html
+- Shaky Aim: "convergence-target", https://game-icons.net/1x1/delapouite/convergence-target.html
+- Introvert: "person", https://game-icons.net/1x1/delapouite/person.html
+- No Scav Runs: "robber-mask", https://game-icons.net/1x1/delapouite/robber-mask.html
+- No Repairs: "hammer-break", https://game-icons.net/1x1/delapouite/hammer-break.html
+- Heavyweight: "weight", https://game-icons.net/1x1/delapouite/weight.html
+- Friend's Extract: "exit-door", https://game-icons.net/1x1/delapouite/exit-door.html
+- Fast Crafting: "crafting", https://game-icons.net/1x1/delapouite/crafting.html
+- Enhanced Secure Container: "locked-box", https://game-icons.net/1x1/delapouite/locked-box.html
+- Lockpicker: "lock-picking", https://game-icons.net/1x1/delapouite/lock-picking.html
+- Advanced Hideout: "family-house", https://game-icons.net/1x1/delapouite/family-house.html
+- Schizo: "human-ear", https://game-icons.net/1x1/delapouite/human-ear.html
+- Loose Tongue: "tongue", https://game-icons.net/1x1/delapouite/tongue.html
+- Peace Market: "shop", https://game-icons.net/1x1/delapouite/shop.html
+- Free Points: "card-joker", https://game-icons.net/1x1/delapouite/card-joker.html
+
+Icons made by DarkZaitzev:
+- Three-Fingered: "severed-hand", https://game-icons.net/1x1/darkzaitzev/severed-hand.html
+- Kleptomaniac: "robber-hand", https://game-icons.net/1x1/darkzaitzev/robber-hand.html
+
+Icons made by John Colburn:
+- Tap, Rack, Roll: "pistol-gun", https://game-icons.net/1x1/john-colburn/pistol-gun.html

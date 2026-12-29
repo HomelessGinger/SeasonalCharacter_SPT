@@ -10,13 +10,16 @@ There are two kinds of files:
 
 ## Changing the built-in ones
 
-`Kord Breach.json` holds every modifier that comes with the game. Edit it directly. Updating the mod keeps what you changed, added or deleted, and adds what's new. Your file from before is then next to it as `Kord Breach.json.old`. The same goes for the two examples. You can also copy a modifier with its `id` into your own file and change it there. A few things to know:
+`Kord Breach.json` (Season 1) and `UNTAR Control.json` (Season 2) hold every modifier that comes with the mod. What's said about `Kord Breach.json` here goes for both, unless it says otherwise. Edit them directly. Updating the mod keeps what you changed, added or deleted, and adds what's new. If you changed anything, your file from before is then next to it as `Kord Breach.json.old`, or `.old2` and so on if there already is one. The same goes for the two examples. You can also copy a modifier with its `id` into your own file and change it there. If several seasons have that modifier, this only changes the version of the oldest one. For another season's version, edit that season's file. A few things to know:
 
+- To remove a modifier, set `"enabled": false` at it. If you delete its block in `Kord Breach.json` instead, the game's own version of it comes back.
 - `"enabled": false` hides a modifier. At the top of the file it hides all of them. Characters that have a hidden modifier keep it, but its effect stops until it's back.
+- Both seasons have a cheat that's off: `Free Points`, the last modifier in each file. It gives 10000 points and does nothing else, so you can take every positive modifier without any negative ones. Set `"enabled": true` at it in the seasons you want it for. For a season of your own, copy its block.
 - Conflicts are written at both modifiers. To remove one, delete the name from both.
 - If you change what a modifier does, change its `description` too. Text you leave as it is stays translated in other languages.
-- To get the original back, delete the file and restart the server.
-- If the file has a mistake in it and can't be read, the modifiers go back to how the game has them, including the ones that do nothing. It isn't updated until you fix it.
+- To get the original back, delete the file and restart the server. The two examples don't come back by themselves: copy them from the `defaults` folder next to this one.
+- Keep backups in another folder. A copy of `Kord Breach.json` in this one is only used while the original can't be read, and the server window says so.
+- If the file has a mistake in it and can't be read, the modifiers of Kord Breach go back to how the game has them, including the ones that do nothing. For `UNTAR Control.json`, the season is gone until you fix it, because this version of the game doesn't have it. Neither file is updated in the meantime.
 
 ## Your own season
 
@@ -66,18 +69,19 @@ If the new season has an effect this version of the game doesn't know, modifiers
 | `enabled` | `false` hides it. |
 | `canUndo` | Whether a player who turned on `Allow editing` can remove it from a character again. `false` makes it permanent. If you leave it out, a modifier can be removed unless it sends one-time mail or its add-on can't undo it. |
 | `addToExisting` | Common ones only. `true` gives it, once, to characters that have modifiers but were made before this one was there. `false` takes it off those again, and they won't get it a second time. |
-| `required` | Common ones only. `true` means it's always on: players can't switch it off while creating a character, or remove it later. If they mix seasons and another one has the same modifier, they can still pick that version. Characters that already exist only get it if you also set `addToExisting`. Needs Seasonal Character 1.3.0. |
+| `required` | Common ones only. `true` means it's always on: players can't switch it off while creating a character, or remove it later. If they mix seasons and another one has the same modifier, they can still pick that version while creating the character. Characters that already exist only get it if you also set `addToExisting`, and not if they were made with it switched off. Needs Seasonal Character 1.3.0. |
 | `conflictsWith` | Names or IDs of modifiers that can't be picked together with it. |
 | `image` | File name in `images`. Existing ones are 272×272 white on transparent PNGs. |
-| `mail` | For `scheduled_mail`: `text`, `items` (item ID and amount) and `"once": true` for a single delivery. |
-| `id` | Optional. Using an existing modifier's ID replaces that modifier, except in a season, where it becomes that season's version. |
+| `seasonImage` | Optional: the address of a picture from another server mod, such as SPT's Season Backport. It's used while that mod is there, and `image` otherwise. To use your own picture either way, delete this part. |
+| `mail` | For `scheduled_mail`: `text`, `items` (item ID and amount) and `"once": true` for a single delivery. Optional: `ifMissing`, such as `{ "ID of an item from a mod": "ID of what to send without it" }`. |
+| `id` | Optional: 24 characters, only 0-9 and a-f in small letters, such as `5f0c1d2e3a4b5c6d7e8f9a0b`. Make up your own. Using an existing modifier's ID replaces that modifier, except in a season, where it becomes that season's version. |
 | `sameAs` | In a season: the name this modifier has in another season. See "Your own season" above. |
 
-Without an `id`, one is made from the season and modifier name. Renaming either later removes the modifier from existing characters, so set an `id` if you plan to rename it.
+Without an `id`, one is made from the season and modifier name. Renaming either later removes the modifier from existing characters, so set an `id` if you plan to rename it. Anything else than 24 of those characters counts as a name, and doesn't keep the modifier when the season is renamed.
 
 ## Effects
 
-For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
+For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less. The game ignores a multiplier of exactly 0, so use `0.00001` for "never" or "nothing".
 
 | Effect | Needs |
 |---|---|
@@ -86,15 +90,15 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `pmc_experience_multiplicator`, `craft_time_multiplicator` | `multiplicator` |
 | `stamina_consumption_body_parts_multiplicator`, `stamina_restore_body_parts_multiplicator` | `bodyPartTypes` (`arms`, `legs`), `multiplicator` |
 | `stamina_scale_body_parts` | `bodyPartTypes`, `intValue` (added to maximum stamina) |
-| `bush_interaction_multiplicators` | `multiplicatorPrimary`, `multiplicatorSecondary` (noise and slowdown) |
-| `skill_experience_multiplicator` | `skillIds`, `multiplicator` |
+| `bush_interaction_multiplicators` | `multiplicatorPrimary`, `multiplicatorSecondary` (slowdown and noise) |
+| `skill_experience_multiplicator` | `skillIds`, `multiplicator`. Optional: `"inRaidsOnly": true` leaves out what you learn outside of raids, such as crafting in the hideout |
 | `skill_level_preset`, `skill_max_level_cap` | `skillIds`, `intValue` (level) |
 | `skill_not_growing` | `skillIds` |
-| `trader_prices_by_trader_multiplicator` | `traderIds`, `tradeAction` (`buy`), `multiplicator`. For prices in money, at the trader and for their offers on the flea market. Trades for items stay the same |
+| `trader_prices_by_trader_multiplicator` | `traderIds`, `tradeAction` (`buy`, `repair`, `insurance` or `treatment`), `multiplicator`. Use one effect for each action. `buy` is for prices in money, at the trader and for their offers on the flea market; trades for items stay the same, `trader_barter_extra` is for those. With `repair`, the game only multiplies what the trader adds to an item's own repair price, so the total changes by less |
 | `item_resource_drain_multiplicator` | `itemFilter`, `multiplicator` |
-| `key_durability_multiplicator` | `keyTypes` (`mechanical`), `multiplicator` |
+| `key_durability_multiplicator` | `keyTypes` (`mechanical` for keys, `electronic` for keycards), `multiplicator` (the chance that a use is free: 0.4 means 40%) |
 | `pouch_item_filter_restrict` | `itemFilter` |
-| `allergy` | `itemFilter`, `randomSlotCount`, `subEffects` |
+| `allergy` | `itemFilter`, `randomSlotCount` (how many items are drawn from the filter), `subEffects`. More than one in a modifier means more draws, which all do what the first one says |
 | `scheduled_mail` | `periodUnixSeconds` (604800 is a week), plus a `mail` block |
 | `insurance_disabled`, `flea_market_npc_only`, `fresh_wounds_until_raid_end` | nothing |
 | `hideout_fir` | `"mode": "not_require"` |
@@ -104,6 +108,26 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less.
 | `trader_shortage` | `traderId`, `offers` (a list, see below) |
 | `trader_offers` | `traderId`, `offers` (a list, see below) |
 | `bot_loot` | `bots` (a list), `items` (a chance from 0 to 100 for each item ID). Optional: `maps` (a list, leave it out for every map) |
+| `empty_start` | nothing. The character starts with an empty stash and only pockets. Can't be undone, or added to a character that exists |
+| `trader_standing` | `traderId`, `standing` (the reputation the character gets with that trader, such as `-7`). Set once, and can't be undone |
+| `trader_repair_disabled` | nothing. Traders don't repair, repair kits still work |
+| `container_keeps_fir` | nothing. What's in the secure container stays Found in Raid when you die. Optional: `containers` (a list of item IDs) for only these containers. IDs that aren't in the game are skipped, as long as one is |
+| `bleeding_always_heavy` | nothing. A light bleeding turns into a heavy one |
+| `aim_strain` | `seconds`. After aiming for that long: hand tremor, pain and tunnel vision until you stop. Optional: `lasts` (seconds the effects go on for after you stop, 3 if you leave it out) |
+| `reload_drops_magazine` | `chance` from 0 to 100. That many reloads drop the old magazine on the ground |
+| `weight_limits` | `overweight` (kilograms you can carry more before you're overweight), `maximum` (kilograms on top of the most you can carry). Below 0 makes it less |
+| `malfunctions_known` | nothing. You see what's wrong with a jammed weapon without inspecting it |
+| `extra_scav_extract` | Optional: `count` (1 if you leave it out). Each raid as a PMC, that many random Scav extracts are open for you too. They're in your list of extracts |
+| `scav_disabled` | nothing. The character can't play as a Scav |
+| `hideout_zones` | `zones`: the level for each hideout zone, such as `{ "Vents": 1, "BitcoinFarm": 1 }`, with the names from `UNTAR Control.json`. The character starts with them built. Can't be undone, or added to a character that exists |
+| `padlock_picking` | `seconds` (how long a padlock takes, without a sound), `tools` (a list of item IDs, one of them has to be on the character). Tools don't wear out |
+| `deadline` | `days`: how many real days the character has to reach one of the story's endings, from when it gets the modifier. After that it's wiped the next time the game starts, with a backup in `user/profiles/SeasonalCharacter-deadline`. The Modifiers tab shows the time left. While the modifier is off in the file, nobody is wiped |
+| `phantom_sounds` | `every` (seconds) and `chance` (0 to 100): that often, there may be sounds that aren't there. `sounds`: which kinds, each with a `weight` (a higher one comes more often) and optionally `after` (how often there was something in this raid before that kind can come). There are `steps`, `voices`, `whispers`, `threats`, `memories`, `shots`, `mortars` and `rareWhispers`. Optional: `chanceIncrease` (added to the chance each time nothing happens), `minSounds` and `maxSounds` (1 if you leave them out), `within` (seconds they're spread over, 10 if you leave it out) and `volume` from 0 to 1. Bots don't hear them. Without the season's own sound file, similar sounds of this game are used, and there are no `whispers`, `threats`, `memories` and `rareWhispers` |
+| `loose_tongue` | `lines`: a list of what makes the character say something, each with `actions`, `chance` (0 to 100, every time it happens) and `phrases` (the game's names for its voice lines). For `item_picked_up`, `items` says which kinds of items. The names are all in `UNTAR Control.json` |
+| `allergy_random` | `count`. Goes with `allergy`: only that many of its effects each time, drawn anew. Without it, you get all of them |
+| `trader_insurance` | `traderId`, `currency` (the item ID of roubles, dollars or euros), `percent` (a list with a number for each loyalty level). For a trader who doesn't insure gear normally. Also works with `insurance_disabled`. Optional: `storageHours` (how long he keeps what came back), `returnChance` (0 to 100, SPT's setting or 85 if you leave it out) and `excluded` (a list of item categories). The first three of these, and `percent`, are the same for all characters who can insure there |
+| `trader_barter_extra` | `traderIds`, `count`: how many more of each item these traders want in a trade that isn't for money, at the trader and on the flea market |
+| `flea_market_event` | `days`. The flea market is closed until then, see [below](#a-flea-market-that-opens-later) |
 | `stub` | nothing, and does nothing |
 
 For the longer ones (`itemFilter`, `subEffects`), copy from a modifier in `Kord Breach.json`.
@@ -146,11 +170,26 @@ And with this one he's only on Factory:
 - `cost` is a list of item IDs with how many of each. For money, use roubles (`5449016a4bdc2d6f028b456f`), dollars (`5696686a4bdc2da3298b456a`) or euros (`569668774bdc2da2298b4568`).
 - `level` is the loyalty level, 1 if you leave it out.
 - Weapons, helmets and armor come the way SPT has them by default. For another build, use `"preset"` with a preset's ID instead of `"item"`, or list the `parts` yourself, each with its own `parts` if it has any. Black Division in `Kord Breach.json` has examples.
-- The stock doesn't run out, and the offers aren't on the flea market. It doesn't work on Fence.
+- `limit` is how many the character can buy until the trader restocks, such as `"limit": 2`. Some editions of the game get a bit more, like with the trader's own limits. Without it, the stock doesn't run out.
+- The offers aren't on the flea market. It doesn't work on Fence.
+
+### A flea market that opens later
+
+With `flea_market_event`, the character only sees traders' offers on the flea market until `days` have passed since getting the modifier. Those are real days, and `0` opens it at once. Everything else is optional:
+
+`{ "effectId": "flea_market_event", "days": 7, "liters": 15, "traderId": "5935c25fb3acc3127c3d8cd9", "items": { "5d1b36a186f7742523398433": 5, "5d1b371186f774253763a656": 3 }, "currencies": ["569668774bdc2da2298b4568"], "minLevel": 1, "feePercent": 7 }`
+
+- `items` is a list of items to hand in for opening it sooner, each with how much it counts. `liters` is how much it takes in all, and `traderId` who gives the task. They only work together. The task's texts talk about fuel, so it's best with things that have liters.
+- `currencies` is the money it takes, as item IDs: roubles, dollars or euros. Other players' offers in anything else are converted to the first one.
+- `minLevel` and `feePercent` replace the usual level 15 and 5%.
+- `"itemLevels": false` lifts the levels that single items or whole categories ask for. Things that ask for more than level 79 aren't meant for players and stay locked.
+- `"allowedItems": ["655746010177119f4a097ff7"]` is a list of items that can be bought and sold although they're banned from the flea market. Only characters with the modifier see other players' offers of them, and only once it's open.
+- `offers` is how many offers the character can have at once: a list of `from` and `to` (the flea market rating), `count` and `countForSpecialEditions`. `UNTAR Control.json` has a full one.
+- A modifier with `flea_market_npc_only`, such as No Flea Market, keeps it closed.
 
 ### Extra loot on bots
 
-`bot_loot` puts items in a bot's backpack, pockets or rig, on top of what it already has. If there's no room, the item is left out. This one gives a quarter of the Raiders on Reserve a graphics card:
+`bot_loot` puts items in a bot's backpack, pockets or rig, on top of what it already has. If there's no room, the item is left out. Weapons, helmets and armor come with their usual parts, ammo packs are full, and money and loose ammo come in the amounts bots usually have. Your own Scav doesn't get any of it. This one gives a quarter of the Raiders on Reserve a graphics card:
 
 `{ "effectId": "bot_loot", "bots": ["pmcBot"], "maps": ["rezervbase"], "items": { "57347ca924597744596b4e71": 25 } }`
 
@@ -181,6 +220,6 @@ A `.json` file can only use the effects in the list above. Anything else needs a
 1. In your season file, list the new effect's ID under `"codeEffects"`, next to `"season"`. Then use it like any other effect. It can hold any settings you like:
    `"codeEffects": ["my_new_effect"]` and `"effects": [ { "effectId": "my_new_effect", "percent": 40 } ]`
 2. Write the code. An effect that works in raids goes in a client plugin, and one that changes the character when it gets the modifier goes in a server mod.
-3. Give players your season file and your add-on together. Without the add-on the modifier still shows up but that effect does nothing, and `BepInEx/LogOutput.log` says which add-on is missing. Put it in your zip's `SeasonalCharacter/defaults` folder: players get their own copy in `seasons` and keep their changes when you update (needs Seasonal Character 1.3.0).
+3. Give players your season file and your add-on together. Without the add-on the modifier still shows up but that effect does nothing, and `BepInEx/LogOutput.log` says which add-on is missing. Put it in your zip's `SPT_Runtime/user/mods/SeasonalCharacter/defaults` folder: players get their own copy in `seasons` and keep their changes when you update (needs Seasonal Character 1.3.0). Pictures go straight into `SPT_Runtime/user/mods/SeasonalCharacter/seasons/images`. Keep the file's name the same in every version. To uninstall your add-on, players delete the file from both folders.
 
 A complete example with both kinds is at https://github.com/HomelessGinger/SeasonalCharacter_SPT/tree/main/Examples/CodeEffects
