@@ -12,6 +12,7 @@ namespace SeasonalCharacter;
 /// </summary>
 [BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.4.0")]
 [BepInDependency("com.sptushonka.core")]
+[BepInDependency(Fika.Id, BepInDependency.DependencyFlags.SoftDependency)]
 public sealed class Plugin : BasePlugin
 {
     internal static new ManualLogSource Log = null!;
@@ -73,6 +74,7 @@ public sealed class Plugin : BasePlugin
     private void PatchItemsAndExtracts()
     {
         Patch("dropped magazines", typeof(ReloadPatch));
+        if (Fika.Installed) Patch("dropped magazines (Fika)", typeof(FikaReloadPatch));
         Patch("allergies", typeof(AllergyPatch));
         Patch("allergies (medicine with several uses)", typeof(AllergyMedicinePatch));
         Patch("weight limits", typeof(WeightPatch));

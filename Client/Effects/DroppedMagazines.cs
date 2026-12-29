@@ -1,3 +1,4 @@
+using System.Reflection;
 using Comfort.Common;
 using EFT;
 using EFT.InventoryLogic;
@@ -9,7 +10,7 @@ namespace SeasonalCharacter;
 [HarmonyPatch(typeof(Player.FirearmController), nameof(Player.FirearmController.ReloadMag))]
 internal static class ReloadPatch
 {
-    private static bool Prefix(Player.FirearmController __instance, Magazine magazine, Callback callback)
+    internal static bool Prefix(Player.FirearmController __instance, Magazine magazine, Callback callback)
     {
         var player = __instance._player;
         if (player == null || !player.IsYourPlayer || __instance.Item?.GetCurrentMagazine() is null) return true;
@@ -18,4 +19,15 @@ internal static class ReloadPatch
         __instance.QuickReloadMag(magazine, callback);
         return false;
     }
+}
+
+/// <summary>Fika's players have a ReloadMag of their own, which doesn't call the game's.</summary>
+[HarmonyPatch]
+internal static class FikaReloadPatch
+{
+    private static MethodBase TargetMethod() =>
+        AccessTools.DeclaredMethod("Fika.Core.Main.ClientClasses.HandsControllers.FikaClientFirearmController:ReloadMag");
+
+    private static bool Prefix(Player.FirearmController __instance, Magazine magazine, Callback callback) =>
+        ReloadPatch.Prefix(__instance, magazine, callback);
 }

@@ -94,8 +94,21 @@ internal static class Lockpicking
         _door = null;
         if (owner == null) return;
         owner.CloseObjectivesPanel();
-        if (done && door != null && PadlockOf(door) is { } padlock) Open(padlock);
+        if (done && door != null && PadlockOf(door) is { } padlock)
+        {
+            if (Fika.Installed) OpenForEveryone(padlock);
+            else Open(padlock);
+        }
         if (_hadWeapon && owner.Player is { ActiveHealthController.IsAlive: true } player) player.TrySetLastEquippedWeapon(true, null);
+    }
+
+    /// <summary>With Fika, the others only hear of it if it's exactly what a hit does. That includes the sound and the sparks.</summary>
+    private static void OpenForEveryone(HandlerInteractable padlock)
+    {
+        var target = padlock.GetComponent<TriggerBallistic>();
+        target.EmitTrigger();
+        target._isDone = true;
+        Plugin.Log.LogInfo($"picked the padlock of {padlock._interactable?.name} for everyone");
     }
 
     /// <summary>What a hit does, without the sound and the sparks.</summary>
