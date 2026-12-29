@@ -17,8 +17,10 @@ internal static class PhantomPlayer
 
     public static bool Started => Listener is not null;
 
-    /// <summary>False once the raid is over or the player is dead.</summary>
-    public static bool CanPlay => Listener != null && Listener.ActiveHealthController is { IsAlive: true } && BetterAudio.Instantiated;
+    public static bool RaidIsOver => Listener == null;
+
+    /// <summary>False while the player is dead. With Fika, someone may still revive them.</summary>
+    public static bool CanPlay => Listener!.ActiveHealthController is { IsAlive: true } && BetterAudio.Instantiated;
 
     public static void Start(Player listener, float volume)
     {

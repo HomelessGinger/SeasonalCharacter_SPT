@@ -10,7 +10,7 @@ namespace SeasonalCharacter;
 /// The game applies season modifiers to any character that has them, and has finished screens for choosing and viewing them.
 /// It only hides those screens outside the PvP season, so this opens them for PvE.
 /// </summary>
-[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.4.0")]
+[BepInPlugin("com.homelessginger.seasonalcharacter", "homelessginger-SeasonalCharacter", "1.4.1")]
 [BepInDependency("com.sptushonka.core")]
 [BepInDependency(Fika.Id, BepInDependency.DependencyFlags.SoftDependency)]
 public sealed class Plugin : BasePlugin
@@ -98,6 +98,7 @@ public sealed class Plugin : BasePlugin
         Patch("talking (health effects)", typeof(TalkEffectPatch));
         Patch("talking (shots)", typeof(TalkShotPatch));
         Patch("talking (damage)", typeof(TalkDamagePatch));
+        Patch("talking (hits)", typeof(TalkHitPatch));
         Patch("talking (ricochets)", typeof(TalkRicochetPatch));
         Patch("talking (rockets)", typeof(TalkRocketPatch));
         Patch("talking (fire mode)", typeof(TalkFireModePatch));

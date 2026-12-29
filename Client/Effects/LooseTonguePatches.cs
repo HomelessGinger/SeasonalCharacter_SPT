@@ -22,15 +22,24 @@ internal static class TalkShotPatch
     }
 }
 
-/// <summary>For whoever was hit, so also for what you hit.</summary>
 [HarmonyPatch(typeof(Player), nameof(Player.ApplyDamageInfo))]
 internal static class TalkDamagePatch
 {
     private static void Postfix(Player __instance, DamageInfo damageInfo)
     {
-        if (damageInfo.Damage <= 0) return;
-        if (LooseTongue.Is(__instance)) LooseTongue.Did("damage_taken");
-        else if (LooseTongue.Is(damageInfo.Player?.iPlayer)) LooseTongue.Did("damage_dealt");
+        if (damageInfo.Damage > 0 && LooseTongue.Is(__instance)) LooseTongue.Did("damage_taken");
+    }
+}
+
+/// <summary>
+/// What you hit. In someone else's Fika raid, the damage is done in the host's game, but your own still counts your hits.
+/// </summary>
+[HarmonyPatch(typeof(BaseStatisticsManager), nameof(BaseStatisticsManager.OnEnemyDamage))]
+internal static class TalkHitPatch
+{
+    private static void Postfix(DamageInfo damage)
+    {
+        if (damage.Damage > 0 && LooseTongue.Is(damage.Player?.iPlayer)) LooseTongue.Did("damage_dealt");
     }
 }
 

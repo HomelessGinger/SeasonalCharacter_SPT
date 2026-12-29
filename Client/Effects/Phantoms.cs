@@ -54,11 +54,12 @@ internal static class Phantoms
     public static void Tick(float dt)
     {
         if (!PhantomPlayer.Started) return;
-        if (!PhantomPlayer.CanPlay)
+        if (PhantomPlayer.RaidIsOver)
         {
             Stop();
             return;
         }
+        if (!PhantomPlayer.CanPlay) return;
         PhantomPlayer.PlayDue();
 
         _untilNextTry -= dt;

@@ -1,6 +1,6 @@
 Yes this mods code is heavily AI assisted. and so are the docs (im not writing those lol). I am a software developer by trade, I just wanted to play the 5.0 release asap. now its turned into a larger mod supporting other seasons
 
-Untested with FIKA
+**FIKA:** Very quickly tested but not thorough at all. I loaded in with two characters, saw each character had their modifiers, and moved on. Please let me know if any FIKA issues arise and I will try to look into them. Black Division only depends on the host, see Help.
 
 ---
 
@@ -430,6 +430,7 @@ Your characters still load afterwards. Custom modifiers stop working. Season 1 m
 - **Do I need the Season Backport?** No. The Season 2 tab lists what's different without it.
 - **Where are the UN soldiers?** Not in SPT's version of the game.
 - **I don't hear whispers with Schizo.** You need to copy the sound file, see the Season 2 tab.
+- **Does it work with FIKA?** Quickly tested, see the top. Black Division is the only modifier that runs off the host: its squads, the ones replacing the Raiders in The Lab, and the extra loot they carry only depend on whether the host has it. If only a joining player has it, it does nothing in that raid. Its trades still belong to each player who has it. A headless host has no modifiers, so there's no Black Division. The same goes for your own modifiers with `extra_spawns`, `set_spawns`, `swap_spawns` or `bot_loot`.
 - **My change in a file does nothing.** Restart both the server and the game, and look for a message in the server window.
 
 #### Bug reports

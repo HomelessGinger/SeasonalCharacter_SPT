@@ -101,7 +101,8 @@ Black Division dropped SSDs and laptops in the season too, but I couldn't find h
 - Changes only work outside raids and follow the same points and conflicts. Skill levels a modifier gave are taken back when you remove it. No FiR for Hideout needs a game restart to take effect, and so does the task of Peace Market.
 - Mods that change insurance have nothing to work with on a character that has No Insurance. Switch it off during creation if you use one.
 - SPT's Season Backport is optional. It brings the season's quests, items and trade offers, this mod brings the modifiers. With both, the modifiers have the season's own pictures, and Enhanced Secure Container is the real Epsilon X. You can add or remove it at any time.
-- Fika hasn't been tested.
+- **Fika:** Very quickly tested but not thorough at all. I loaded in with two characters, saw each character had their modifiers, and moved on. Please let me know if any FIKA issues arise and I will try to look into them.
+- **Fika, host only:** Black Division is the only modifier that runs off the host: its squads, the ones replacing the Raiders in The Lab, and the extra loot they carry only depend on whether the host has it. If only a joining player has it, it does nothing in that raid. Its trades still belong to each player who has it. A headless host has no modifiers, so there's no Black Division. The same goes for modifiers you make with `extra_spawns`, `set_spawns`, `swap_spawns` or `bot_loot`. Everything else works for each player on their own.
 - Almost every modifier has been checked in the game. If one doesn't do what its card says, please report it.
 - The mod makes no internet connections. It only talks to your own SPT server.
 
@@ -228,7 +229,7 @@ dotnet build Server -c Release -p:SptRoot="C:\SPT"
 python package.py
 ```
 
-`package.py` writes `SeasonalCharacter-1.4.0.zip`.
+`package.py` writes `SeasonalCharacter-1.4.1.zip`.
 
 Each release is built from the tag with its version. To compare your own build with it, add `-p:IncludeSourceRevisionInInformationalVersion=false` to both build commands. The client DLL then comes out identical. The server DLL differs only in a name that .NET generates from the folder it was built in.
 
