@@ -13,6 +13,7 @@ internal static class SeasonList
     private static List<Season>? _all;
     private static List<string>? _common;
     private static HashSet<string>? _required;
+    private static Dictionary<string, string>? _needs;
     private static Dictionary<string, string>? _seasonOf;
     private static Dictionary<string, List<(string, string)>>? _versions;
 
@@ -29,10 +30,13 @@ internal static class SeasonList
     /// <summary>Common modifiers that can't be switched off.</summary>
     public static HashSet<string> Required => _required ??= [.. ListOf("required").Select(x => (string)x!)];
 
+    /// <summary>By ID of a common modifier: the one it can't be on without.</summary>
+    public static Dictionary<string, string> Needs => _needs ??= MapOf("needs");
+
     /// <summary>The season a modifier is from. Null for one from an add-on.</summary>
     public static string? Of(string id)
     {
-        _seasonOf ??= (ServerInfo.Get()["seasonOf"]?.AsObject() ?? []).ToDictionary(x => x.Key, x => (string)x.Value!);
+        _seasonOf ??= MapOf("seasonOf");
         return _seasonOf.GetValueOrDefault(id);
     }
 
@@ -52,6 +56,9 @@ internal static class SeasonList
         }
         return _versions.GetValueOrDefault(id);
     }
+
+    private static Dictionary<string, string> MapOf(string key) =>
+        (ServerInfo.Get()[key]?.AsObject() ?? []).ToDictionary(x => x.Key, x => (string)x.Value!);
 
     private static JsonArray ListOf(string key) => ServerInfo.Get()[key]?.AsArray() ?? [];
 

@@ -28,6 +28,9 @@ internal static class Editor
     /// <summary>The modifiers it gets if this is saved.</summary>
     private static readonly HashSet<string> Picked = [];
 
+    /// <summary>Modifiers that open tasks and were added since the start. The game only gets its list of tasks at the start.</summary>
+    public static readonly HashSet<string> TasksMissing = [];
+
     private static readonly SeasonSwitch Switcher = new(Had, HadSeasons, Picked);
 
     /// <summary>The tab was opened, which always starts with only looking.</summary>
@@ -83,7 +86,10 @@ internal static class Editor
 
     private static void Toggle(string id)
     {
-        if (!Picked.Remove(id)) Picked.Add(id);
+        var on = !Picked.Contains(id);
+        var changed = Links.With(id, on);
+        if (on) Picked.UnionWith(changed.Where(x => x == id || !IsFixed(x)));
+        else Picked.ExceptWith(changed);
         Refresh();
     }
 
@@ -97,13 +103,13 @@ internal static class Editor
         else if (Switcher.Remove(season) is { } permanent)
         {
             var name = SeasonList.All.First(s => s.Id == season).Name;
-            UiHelpers.Ask($"{NameOf(permanent)} can't be removed, so your character has to keep {name}.", "Season stays", null);
+            UiHelpers.Ask(Words.Say("{0} can't be removed, so your character has to keep {1}.", NameOf(permanent), name), Words.Say("Season stays"), null);
             return;
         }
         Refresh();
     }
 
-    private static string NameOf(string id) => LocalizationExtensions.Localized($"{id} name", null);
+    private static string NameOf(string id) => Words.Find($"{id} name") ?? id;
 
     /// <summary>Another version of a modifier was clicked. If the old one was picked, the new one takes its place.</summary>
     private static void Switch(string from, string to)
@@ -140,8 +146,8 @@ internal static class Editor
     /// <summary>Whether it can't be removed, or can't be added any more.</summary>
     private static bool IsFixed(string id)
     {
-        if (Had.Contains(id)) return ServerInfo.Permanent.Contains(id) || Choice.Now.Requires(id);
-        return ServerInfo.AtStartOnly.Contains(id);
+        if (Had.Contains(id)) return ServerInfo.Permanent.Contains(id) || Choice.Now.Requires(id) || Links.ThatNeed(id).Any(x => Had.Contains(x) && IsFixed(x));
+        return ServerInfo.AtStartOnly.Contains(id) || (Links.NeededBy(id) is { } needed && !Had.Contains(needed) && IsFixed(needed));
     }
 
     private static void Refresh()
@@ -236,7 +242,11 @@ internal static class Editor
             .Select(NameOf)
             .ToList();
         if (permanent.Count == 0) Send();
-        else UiHelpers.Ask($"You can't remove this again later: {string.Join(", ", permanent)}.\n\nSave anyway?", "Permanent modifier", Send);
+        else
+        {
+            var question = $"{Words.Say("You can't remove this again later: {0}.", string.Join(", ", permanent))}\n\n{Words.Say("Save anyway?")}";
+            UiHelpers.Ask(question, Words.Say("Permanent modifier"), Send);
+        }
     }
 
     private static void Send()
@@ -256,6 +266,8 @@ internal static class Editor
             {
                 EditReply.Apply(_profile, perks, reply);
                 Market.Edited(_profile);
+                TasksMissing.IntersectWith(Picked);
+                TasksMissing.UnionWith(Picked.Where(id => !Had.Contains(id) && CustomEffects.Has(id, MoreEffects.Tasks)));
                 if (_list is not null) TabLogo.Show(_list);
                 StopEditing();
                 return;
@@ -264,8 +276,8 @@ internal static class Editor
         catch (Exception e)
         {
             Plugin.Log.LogError($"Saving the modifiers failed: {e}");
-            problem = "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.";
+            problem = Words.Say("Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.");
         }
-        UiHelpers.Ask(problem, "Modifiers not saved", null);
+        UiHelpers.Ask(problem, Words.Say("Modifiers not saved"), null);
     }
 }

@@ -1,0 +1,188 @@
+{
+  // The modifiers of UNTAR Control in Hungarian. Machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of "../Kord Breach/en.json".
+
+  // The season
+  "season description": "Az ENSZ Tarkovban van, és fogytán az ellátmány",
+
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Nincs biztosítás",
+  "69c41a19cd28c936320a7523 description": "• A biztosítás nem elérhető",
+  // Supply Shortage
+  "6acc9ac83e6ce6f2e705a42d name": "Ellátmányhiány",
+  "6acc9ac83e6ce6f2e705a42d description": "• Tarkovban hiány van élelmiszerből, gyógyászati készletekből, nagy hátizsákokból és robbanószerekből",
+  // Smart PMCs
+  "6acc9d81bd0cb72e350ce7ac name": "Okos PMC-k",
+  "6acc9d81bd0cb72e350ce7ac description": "• A képességek fejlődési sebessége 25%-kal nő",
+  // Peace Market
+  "6acc9c0bab6ccf4ead084fb9 name": "Békepiac",
+  "6acc9c0bab6ccf4ead084fb9 description": "• A bolhapiac akkor nyílik meg, ha átadsz Peacekeepernek 15 liter üzemanyagot, vagy 7 nappal a módosító megszerzése után\n• A pénzneme euró, a díj 7%, és nincs szintkövetelmény",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofília",
+  "69c3cd003ffdba4e68086bd7 description": "• A vérzés esélye 70%-kal nő",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Csontritkulás",
+  "69c3cddcfb79911cf20022d6 description": "• A végtagtörés esélye 50%-kal nő\n• A magasból esés 50%-kal több sebzést okoz",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Na, ez fájt!",
+  "69c3d036042c81ad9209eeae description": "• Az elsősegélykészletek 33%-kal több erőforrást fogyasztanak",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Tehetségtelen",
+  "69c3d21749d7d7c520026425 description": "• A képességek fejlődési sebessége 100%-kal csökken",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipszia",
+  "69c3d2acfe3c5632e4045fe8 description": "• A hidratáció 25%-kal gyorsabban fogy",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Krónikus fáradtság szindróma",
+  "69c3d35feaf97663fb0bb367 description": "• Az energia 20%-kal gyorsabban fogy",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Nulla személyiség",
+  "69c3d43030f896ebef0ed357 description": "• A Karizma képesség nem fejleszthető\n• A kereskedők minden tárgya és szolgáltatása 50%-kal drágább",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Ha megkapod a Nyílt seb állapotot, az a raid végéig nem szüntethető meg",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Allergiás",
+  "69c3d6a9af28f094100fe128 description": "• Allergiás leszel 4 véletlenszerű tárgyra az Élelmiszerek vagy a Gyógyszerek kategóriából",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Nincs bolhapiac",
+  "69c3da8fc0e4deb02605f3c9 description": "• A bolhapiacon nem kereskedhetsz más játékosokkal",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Harmadik láb",
+  "69ce62886e199f4bbe0ab19b description": "• A mozgási sebesség 2%-kal csökken\n• A vásárlás Therapistnál 5%-kal olcsóbb",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Peches",
+  "6a578ac032cea863f505beed description": "• A balszerencsédnek néha szörnyű következményei lehetnek",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Kimerültség",
+  "69c3ce913ffdba4e68086bdb description": "• A karok és lábak állóképessége 20 ponttal csökken",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Törött biztonsági tároló",
+  "69c3da13eaf97663fb0bb36d description": "• A biztonsági tárolóba csak készpénz, kulcsok, dögcédulák, stimulánsok, speciális felszerelés, bizonyos tárolók és Battle Pass-dokumentumok tehetők",
+  // Coagulopathy
+  "6abe354ab9c8e746a10e3816 name": "Koagulopátia",
+  "6abe354ab9c8e746a10e3816 description": "• Minden vérzés azonnal Súlyos vérzéssé válik",
+  // Three-Fingered
+  "6abff35e2fbf92ee0b0e5da0 name": "Háromujjú",
+  "6abff35e2fbf92ee0b0e5da0 description": "• 15% eséllyel elejted a tárat újratöltéskor",
+  // Shaky Aim
+  "6ac032680362b792d409e34d name": "Remegő kéz",
+  "6ac032680362b792d409e34d description": "• A 3 másodpercnél hosszabb célzás kézremegést, fájdalmat és csőlátást okoz",
+  // Extrovert
+  "6accbd15b225cf16f80033c1 name": "Extrovertált",
+  "6accbd15b225cf16f80033c1 description": "• A képességek fejlődési sebessége 30%-kal csökken, ha egyedül játszol a raidekben",
+  // Schizo
+  "6ace3ece69ee666558048e51 name": "Skizo",
+  "6ace3ece69ee666558048e51 description": "• A karaktered néha nem létező hangokat hall",
+  // Loose Tongue
+  "6ace43460ccbdf9a30010857 name": "Jár a szája",
+  "6ace43460ccbdf9a30010857 description": "• A karaktered bármilyen művelet után néha megszólal",
+  // No Scav Runs
+  "6acf704f83a32465a9090a80 name": "Nincs Scav raid",
+  "6acf704f83a32465a9090a80 description": "• Nem játszhatsz Scavként",
+  // No Repairs
+  "6ae1c34d13281a98c807284a name": "Nincs javítás",
+  "6ae1c34d13281a98c807284a description": "• A kereskedőknél nem javíttathatsz tárgyakat",
+  // Deadline
+  "6b0703efba7b3c1bd50f023f name": "Határidő",
+  "6b0703efba7b3c1bd50f023f description": "• 30 napon belül el kell érned a történet bármelyik befejezését. Ha kicsúszol a határidőből, a szezonális karaktered nullázódik",
+  // Zero to Hero
+  "6b086468822b55e1e9020c30 name": "Nulláról hőssé",
+  "6b086468822b55e1e9020c30 description": "• Teljesen üres karakterrel kezdesz, bónusztárgyak nélkül",
+  // No Love from Fence
+  "6aec881f81ace8c719023dd6 name": "Fence nem szeret",
+  "6aec881f81ace8c719023dd6 description": "• A kapcsolatod Fence-szel -7.0 értékről indul",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maratonfutó",
+  "69c3e8d8af28f094100fe130 description": "• A karok és lábak állóképessége 25%-kal lassabban fogy",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Bokorlakó",
+  "69c405a9d7a7b2ca660e0c56 description": "• A növényzetben járva 75%-kal kisebb a zaj, és nem lassulsz le",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Gyümölcslé-idő",
+  "69c406731d8aec4a2b0551bd description": "• Az orosz hadsereg ananászlevének elfogyasztása 240 másodpercre Fájdalomcsillapító hatást ad",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Védelmi pénz",
+  "69c40cb782362c4aff041510 description": "• Hetente egyszer néhány Scav nagy összegű védelmi pénzt fizet neked",
+  "69c40cb782362c4aff041510 mail": "Néhány helyi Scav hagyta itt ezt neked. Azt mondják, a béke kedvéért.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "A tarkovi lövész",
+  "69c40e131f8903ce7a06984c description": "• 51-es szintű Mesterlövész puska képességgel kezdesz",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Diéta",
+  "69c40f9f9b5263783d0fe51d description": "• Minden élelmiszer 50%-kal kevesebb erőforrást fogyaszt",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofília",
+  "69c4116a383fc5c9ad03f3d1 description": "• A vérzés esélye 100%-kal csökken",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hipodipszia",
+  "69c411d8883efd5e3b09ccab description": "• A hidratáció 50%-kal lassabban fogy",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifágia",
+  "69c412519b5263783d0fe520 description": "• Az energia 45%-kal lassabban fogy",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Erős csontok",
+  "69c41632d7a7b2ca660e0c59 description": "• A végtagtörés esélye 50%-kal csökken\n• A magasból esés 30%-kal kevesebb sebzést okoz",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Kappa protokoll",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Kappa biztonsági tárolóval kezdesz",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Kappa protokoll: mellékelve találod a biztonsági tárolódat. Ne veszítsd el.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Csodagyerek",
+  "6a578102e7737aa469066518 description": "• A képességek fejlődési sebessége 20%-kal nő",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Szerencsés",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Safecracker
+  "69c405332f253132020be099 name": "Kasszafúró",
+  "69c405332f253132020be099 description": "• A mechanikus kulcsok és a kulcskártyák 40% eséllyel nem veszítenek a tartósságukból használatkor",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Tengerésznosztalgia",
+  "69c40ae21d8aec4a2b0551c2 description": "• Egy halkonzerv elfogyasztása 600 másodpercre Életerő regeneráció (+1) hatást ad",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Fiatalság",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Az energia 20%-kal lassabban fogy\n• A karok és lábak állóképessége 25 ponttal nő",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Herkules",
+  "69c410831f8903ce7a06984f description": "• 20-as szintű Erő és Kitartás képességgel kezdesz",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Sprinter",
+  "69c41111cd28c936320a7520 description": "• A futási sebesség 15%-kal nő",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Átlagos",
+  "69ce64064e0a1c7ca20781d3 description": "• A karakter minden képessége 30-as szintű, de tovább nem fejleszthető",
+  // Heavyweight
+  "6abe333493a068fa5608a316 name": "Nehézsúlyú",
+  "6abe333493a068fa5608a316 description": "• A mozgási sebesség 5%-kal csökken\n• A maximális teherbírás 30 kg-mal nő (a Túlsúlyos állapot küszöbe 5 kg-mal nő)",
+  // Tap, Rack, Roll
+  "6ac02be7be64ac9f53035556 name": "Rácsap, felhúz, tüzel",
+  "6ac02be7be64ac9f53035556 description": "• 40-es szintű Hibaelhárítás képességgel kezdesz\n• Az elakadás elhárításához már nem kell megvizsgálni a fegyvert",
+  // Friend's Extract
+  "6ac2ca8562fbcb5a1f060a7c name": "Baráti kijárat",
+  "6ac2ca8562fbcb5a1f060a7c description": "• Minden PMC raidben elérhető egy további Scav kijárat (ha a helyszínen van ilyen)",
+  // Introvert
+  "6accc062173abe0c9d02ee0a name": "Introvertált",
+  "6accc062173abe0c9d02ee0a description": "• A képességek fejlődési sebessége 30%-kal nő, ha egyedül játszol a raidekben",
+  // Kleptomaniac
+  "6acf72a083a32465a9090a83 name": "Kleptomániás",
+  "6acf72a083a32465a9090a83 description": "• 40-es szintű Keresés képességgel kezdesz\n• Ennek a képességnek a fejlődési sebessége 100%-kal nő",
+  // Lockpicker
+  "6ad9c731ed908ed04708dddd name": "Zártörő",
+  "6ad9c731ed908ed04708dddd description": "• Multifunkciós szerszámmal feltörheted az ajtók és tárolók lakatjait",
+  // Peacekeeper's Insurance
+  "6ae1c2eb0fc988b86c0100b0 name": "Peacekeeper biztosítása",
+  "6ae1c2eb0fc988b86c0100b0 description": "• Peacekeeper euróért biztosítja a felszerelésedet",
+  // Advanced Hideout
+  "6aec8d6ec7db33989c01d221 name": "Fejlett rejtekhely",
+  "6aec8d6ec7db33989c01d221 description": "• Előre megépített rejtekhelyzónákkal kezdesz: Bitcoin farm, Edzőterem, Scav doboz és egyebek",
+  // Fast Crafting
+  "6acf71e39f88b4fdb903ca3c name": "Gyors tárgykészítés",
+  "6acf71e39f88b4fdb903ca3c description": "• 40-es szintű Tárgykészítés képességgel kezdesz\n• Ennek a képességnek a fejlődési sebessége 100%-kal nő",
+  // Enhanced Secure Container
+  "6b08665f822b55e1e9020c39 name": "Fejlesztett biztonsági tároló",
+  "6b08665f822b55e1e9020c39 description": "• Epszilon biztonsági tárolóval kezdesz, és a benne lévő tárgyak halál után is megőrzik a FiR státuszukat",
+  "6b08665f822b55e1e9020c39 mail": "Fejlesztett biztonsági tároló: mellékelve találod az Epszilont. A benne lévő tárgyak akkor is megőrzik a Raidben talált státuszukat, ha meghalsz.",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Ingyen pontok",
+  "8ed9fdc437c1844129fcff30 description": "• Csalás: ad 10000 pontot, és semmi mást nem csinál"
+}

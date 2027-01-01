@@ -19,7 +19,7 @@ namespace SeasonalCharacter.Server;
 
 /// <summary>bot_loot: things some bots may carry on top of what they usually do, in the raids of characters with the modifier.</summary>
 [Injectable(InjectionType.Singleton)]
-public sealed class BotLoot(SeasonData data, BotTable bots, TemplateTable templates, LocationTable locations, MapSpawns raids, SaveServer saves,
+public sealed class BotLoot(SeasonData data, BotTable bots, TemplateTable templates, LocationTable locations, MapSpawns raids,
     BotGeneratorHelper helper, BotLootGenerator generator, WholeItems whole)
 {
     public const string Id = "bot_loot";
@@ -54,7 +54,7 @@ public sealed class BotLoot(SeasonData data, BotTable bots, TemplateTable templa
     {
         // A player's own Scav is made the same way as the others.
         if (bot.IsPlayerScav || bot.RoleLowercase is not { } role) return;
-        foreach (var effect in data.CodeEffectsOf(saves.FindPmc(sessionId), Id))
+        foreach (var effect in data.CodeEffectsOf(raids.CharacterFor(sessionId), Id))
         {
             if (!effect["bots"]!.AsArray().Any(b => b!.GetValue<string>().Equals(role, StringComparison.OrdinalIgnoreCase))) continue;
             if (effect["maps"] is JsonArray maps && !maps.Any(m => raids.IsOn(sessionId, m!.GetValue<string>()))) continue;

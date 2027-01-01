@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Vietnamese. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Quy tắc từ các add-on.",
+  "The season's rules.": "Quy tắc của mùa giải.",
+  "The seasons' rules.": "Quy tắc của các mùa giải.",
+  "Click one with a checkbox to switch it off for this character.": "Nhấp vào quy tắc có ô đánh dấu để tắt nó cho nhân vật này.",
+  "Click one to switch it off for this character.": "Nhấp vào một quy tắc để tắt nó cho nhân vật này.",
+  "You can change this later in Character > Skills > Modifiers.": "Bạn có thể thay đổi sau trong Tính cách > Kỹ năng > Modifiers.",
+  "This can't be changed later.": "Sau này không thể thay đổi nữa.",
+  "ADD-ONS": "ADD-ON",
+  "Deadline missed": "Đã trễ hạn chót",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Không có modifier nào để chọn. Hãy tiếp tục mà không có modifier, hoặc quay lại và chọn một mùa giải.",
+  "You selected zero seasons.": "Bạn chưa chọn mùa giải nào.",
+  "You selected {0} as your only season.": "Bạn chỉ chọn một mùa giải: {0}.",
+  "You selected {0}.": "Bạn đã chọn {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "Chỉ có modifier từ các add-on của bạn xuất hiện trên màn hình lựa chọn.",
+  "No modifiers will be applied.": "Sẽ không có modifier nào được áp dụng.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "Chỉ có modifier từ mùa giải này và các add-on của bạn xuất hiện trên màn hình lựa chọn.",
+  "Only modifiers from this season will appear in the selection screen.": "Chỉ có modifier từ mùa giải này xuất hiện trên màn hình lựa chọn.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Modifier từ tất cả các mùa giải này và các add-on của bạn sẽ xuất hiện trên màn hình lựa chọn.",
+  "Modifiers from all these seasons will appear in the selection screen.": "Modifier từ tất cả các mùa giải này sẽ xuất hiện trên màn hình lựa chọn.",
+  "YOUR SEASONS": "CÁC MÙA GIẢI CỦA BẠN",
+  "YOUR SEASON": "MÙA GIẢI CỦA BẠN",
+  "CONTINUE": "TIẾP TỤC",
+  "BACK": "QUAY LẠI",
+  "CHOOSE A SEASON": "CHỌN MÙA GIẢI",
+  "Pick one to play it as it was, or several to mix them.": "Chọn một mùa giải để chơi đúng như nguyên bản, hoặc chọn nhiều mùa giải để kết hợp.",
+  "{0} common and {1} personal modifiers": "{0} modifier chung và {1} modifier cá nhân",
+  "SEASON {0}": "MÙA GIẢI {0}",
+  "CUSTOM SEASON": "MÙA GIẢI TÙY CHỈNH",
+  "Always available": "Luôn có sẵn",
+  "No season selected.": "Chưa chọn mùa giải nào.",
+  "{0}, with its own values.": "{0}, với các giá trị nguyên bản.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Kết hợp. Nếu một modifier khác nhau giữa các mùa giải, bạn sẽ chọn phiên bản mình muốn.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Không thể gỡ bỏ {0}, nên nhân vật của bạn phải giữ {1}.",
+  "Season stays": "Giữ nguyên mùa giải",
+  "You can't remove this again later: {0}.": "Sau này bạn không thể gỡ bỏ nữa: {0}.",
+  "Save anyway?": "Vẫn lưu?",
+  "Permanent modifier": "Modifier vĩnh viễn",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Đã xảy ra lỗi. Xem chi tiết trong BepInEx/LogOutput.log. Hãy khởi động lại game trước khi chơi tiếp.",
+  "Modifiers not saved": "Modifier chưa được lưu",
+  "POINTS LEFT: {0}": "ĐIỂM CÒN LẠI: {0}",
+  "EDIT": "SỬA",
+  "SAVE": "LƯU",
+  "CANCEL": "HỦY",
+  "SEASONS": "MÙA GIẢI",
+  "{0} common, {1} personal": "{0} chung, {1} cá nhân",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Mở khóa {0:F1}",
+  "Pick the lock": "Mở khóa bằng dụng cụ",
+
+  // The Scav side
+  "This character can't play as a Scav": "Nhân vật này không thể chơi với vai Scav",
+
+  // On the cards
+  "Always on": "Luôn bật",
+  "Add-on": "Add-on",
+  "Can't be removed later": "Không thể gỡ bỏ sau này",
+  "Restart the game to get its tasks": "Khởi động lại game để nhận các nhiệm vụ",
+  "Ending reached in time. This character is safe": "Đã đạt một kết thúc đúng hạn. Nhân vật này an toàn",
+  "Missed. This is a backup, so it won't be wiped again": "Đã trễ hạn. Đây là bản sao lưu nên sẽ không bị xóa sạch tiến trình nữa",
+  "Time ran out. This character is wiped at the next game start": "Đã hết thời gian. Nhân vật này sẽ bị xóa sạch tiến trình ở lần khởi động game tiếp theo",
+  "Deadline: {0} ({1})": "Hạn chót: {0} ({1})",
+  "The Flea Market is open": "Chợ trời đang mở",
+  "Stays closed because of another modifier": "Vẫn đóng vì một modifier khác",
+  "Opens by {0} ({1})": "Mở muộn nhất vào {0} ({1})",
+  "Restart the game for its task.": "Khởi động lại game để nhận nhiệm vụ.",
+  "{0} of {1} liters.": "{0}/{1} lít.",
+  "MMMM d, yyyy, HH:mm": "dd/MM/yyyy, HH:mm",
+  "{0} days left": "còn {0} ngày",
+  "{0} hours left": "còn {0} giờ",
+  "{0} minutes left": "còn {0} phút",
+  "about a minute left": "còn khoảng một phút",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "Game đã gửi một yêu cầu mà server không hiểu. Phần client và phần server của mod có cùng phiên bản không?",
+  "This profile has no character yet.": "Hồ sơ này chưa có nhân vật.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Một số modifier trong số này không còn trên server. Hãy khởi động lại game.",
+  "{0} can't be removed.": "Không thể gỡ bỏ {0}.",
+  "{0} is always on in {1}.": "{0} luôn bật trong {1}.",
+  "{0} is from {1}, so the character has to keep that season.": "{0} thuộc {1}, nên nhân vật phải giữ mùa giải đó.",
+  "{0} can only be picked for a new character.": "Chỉ có thể chọn {0} cho nhân vật mới.",
+  "{0} is from a season this character doesn't have.": "{0} thuộc một mùa giải mà nhân vật này không có.",
+  "{0} needs {1}.": "{0} cần có {1}.",
+  "You can only have one version of {0}.": "Bạn chỉ có thể có một phiên bản của {0}.",
+  "The modifiers cost {0} more points than you have.": "Bạn thiếu {0} điểm để dùng các modifier này.",
+  "{0} and {1} can't be combined.": "Không thể kết hợp {0} với {1}.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} không đạt được kết thúc nào trước hạn chót và đã bị xóa sạch tiến trình. Có một bản sao lưu. Để chơi lại {0}, hãy đóng game và server rồi sao chép tệp từ {1} sang {2}. Nhân vật mới sẽ bị thay thế.",
+  "Traders don't repair anything for this character.": "Các thương nhân không sửa chữa gì cho nhân vật này.",
+  "The Flea Market is open to you.": "Chợ trời đã mở cửa cho bạn.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Những người khác đã mang đủ nhiên liệu. Đoàn xe tải đang trên đường, và Chợ trời đã mở cửa cho bạn.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} lít",
+  "a day": "một ngày",
+  "{0} days": "{0} ngày",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Hiện không có ai giao dịch trên Chợ trời. Đoàn xe tải tiếp tế cho chợ là của chúng tôi, và giờ xe đang nằm im. Mang cho tôi {0} lít nhiên liệu là xe sẽ chạy lại.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Chỉ tính bình đầy, và bạn có thể kết hợp các loại.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Không chỉ có mình bạn đang gom. Nếu bạn muốn chờ, những người khác sẽ gom đủ sau {0} kể từ lúc bạn đến đây.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} lít, trong các bình đầy. Tôi sẽ báo tài xế chuẩn bị.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "Vậy là được {0} lít. Đoàn xe tải đang trên đường, và Chợ trời đã mở cửa cho bạn.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Đưa vật phẩm: {0} (100% tài nguyên, mỗi bình {1} lít)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Bạn chỉ có thể mua {0} món này cho đến khi thương nhân nhập thêm hàng.",
+  "The Flea Market isn't open to this character yet.": "Chợ trời chưa mở cửa cho nhân vật này.",
+  "The Flea Market doesn't take this currency.": "Chợ trời không nhận loại tiền này.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Trang bị được bảo hiểm của bạn ở {location} đang được tìm kiếm. Tôi sẽ báo tin cho bạn.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Đây là trang bị bạn đã bảo hiểm và làm mất vào ngày {date} lúc {time}. Hãy nhận lại trước khi hết thời gian lưu kho.",
+  "None of the gear you insured could be found on {location}.": "Không tìm thấy món trang bị được bảo hiểm nào của bạn ở {location}.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "Không ai trở về từ {location} với trang bị được bảo hiểm. Mất hẳn rồi.",
+  "The storage time of your insured gear is over.": "Đã hết thời gian lưu kho trang bị được bảo hiểm của bạn.",
+  "The insurance from {date} at {time} is settled.": "Bảo hiểm từ ngày {date} lúc {time} đã được giải quyết xong."
+}

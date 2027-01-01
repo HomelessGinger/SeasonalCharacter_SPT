@@ -1,0 +1,293 @@
+{
+  // The tasks and modifiers of Kord Breach in Czech. Most of the modifiers have the game's own texts. The rest is machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Bez pojištění",
+  "69c41a19cd28c936320a7523 description": "• Před raidem není možné pojistit předměty",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Kutil",
+  "69c41a86383fc5c9ad03f3d5 description": "• Čas potřebný pro výrobu předmětů je snížen o 50 %\n• Dovednost Výroba začíná na 51. úrovni",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "Zkušení PMC",
+  "69c41adf883efd5e3b09ccae description": "• Vaše postava získává o 25 % více zkušeností",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Nedostatek balistické výstroje",
+  "69ce5d9296f3b267fa08f137 description": "• Obchodníci napříč celým Tarkovem se potýkají s nedostatkem balistické výstroje",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• Je možné na určitých místech natrefit na operátory Black Division",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Úkoly Kord Breach",
+  "3341473f14047c8323e617a0 description": "• Úkoly sezóny jsou k dispozici, začínají úkolem Uninvited Guests - Part 1 od Prapora\n• Vyžaduje Black Division",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Úkryt bez NvR",
+  "69ce5eb3e4b79de94a0d78c8 description": "• Zóny Úkrytu nevyžadují předměty Nalezené v Raidu",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofilie",
+  "69c3cd003ffdba4e68086bd7 description": "• Pravděpodobnost krvácení je zvýšena o 25 %",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporóza",
+  "69c3cddcfb79911cf20022d6 description": "• Pravděpodobnost zlomenin je zvýšena o 25 %\n• Pády z výšky způsobují o 20 % více poškození",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Tak to bolelo!",
+  "69c3d036042c81ad9209eeae description": "• Všechny lékárničky spotřebovávají 25 % zdrojů navíc",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Neschopný",
+  "69c3d21749d7d7c520026425 description": "• Všechny dovednosti postavy se zvyšují o 25 % pomaleji (kromě Odstřelovacích pušek)\n• Všechny dovednosti postavy je možné zvýšit pouze na úroveň 30 (kromě Výroby)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polydipsie",
+  "69c3d2acfe3c5632e4045fe8 description": "• Hydratace je spotřebovávána o 15 % rychleji",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Chronický únavový syndrom",
+  "69c3d35feaf97663fb0bb367 description": "• Energie je spotřebovávána o 20 % rychleji",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Osobnostní vakuum",
+  "69c3d43030f896ebef0ed357 description": "• Není možné zvyšovat dovednost Charisma\n• Obchodníci prodávají vše s 20% přirážkou",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Čerstvé rány není možné odebrat do konce raidu",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alergický",
+  "69c3d6a9af28f094100fe128 description": "• Získáte alergii na 3 náhodné předměty z kategorie proviantů a léčiv",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Žádný bleší trh",
+  "69c3da8fc0e4deb02605f3c9 description": "• Obchodování s ostatními hráči na bleším trhu je vypnuté",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maratonský běžec",
+  "69c3e8d8af28f094100fe130 description": "• Výdrž rukou a nohou je spotřebovávána o 20 % pomaleji",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Křovák",
+  "69c405a9d7a7b2ca660e0c56 description": "• Chůze vegetací vytváří o 75 % méně hluku a zpomalení pohybu",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Čas na džusík",
+  "69c406731d8aec4a2b0551bd description": "• Konzumace džusů přidá efekt \"na lécích\" na 60 vteřin",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Pouliční daň",
+  "69c40cb782362c4aff041510 description": "• Jednou týdně vám někteří Scavové zaplatí výpalné",
+  "69c40cb782362c4aff041510 mail": "Pár místních Scavů tu pro vás tohle nechalo. Prý je to za to, aby byl klid.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Střelec z Tarkova",
+  "69c40e131f8903ce7a06984c description": "• Dovednost Odstřelovací pušky se zvyšuje o 100 % rychleji\n• Dovednost Odstřelovací pušky začíná na 25. úrovni",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Dieta",
+  "69c40f9f9b5263783d0fe51d description": "• Všechny provianty spotřebovávají o 50 % méně zdrojů",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofilie",
+  "69c4116a383fc5c9ad03f3d1 description": "• Pravděpodobnost krvácení je snížena o 25 %",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hypodipsie",
+  "69c411d8883efd5e3b09ccab description": "• Hydratace je spotřebovávána o 20 % pomaleji",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polyfagie",
+  "69c412519b5263783d0fe520 description": "• Energie je spotřebovávána o 20 % pomaleji",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Pevné kosti",
+  "69c41632d7a7b2ca660e0c59 description": "• Pravděpodobnost zlomenin je snížena o 25 %\n• Pády z výšky způsobují o 20 % méně poškození",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Třetí noha",
+  "69ce62886e199f4bbe0ab19b description": "• Pohyb je zpomalen o 1 %\n• Terapeutka prodává předměty o 5 % levněji",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protokol Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Ihned obdržíte zabezpečený kontejner Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protokol Kappa: váš zabezpečený kontejner je v příloze. Neztraťte ho.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Talent",
+  "6a578102e7737aa469066518 description": "• Zkušenosti v dovednostech jsou získávány o 30 % rychleji",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Štastlivý",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Smolař",
+  "6a578ac032cea863f505beed description": "• Vaše štěstí může mít někdy hrozivé následky",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Vyčerpání",
+  "69c3ce913ffdba4e68086bdb description": "• Výdrž rukou a nohou se obnovuje o 20 % pomaleji\n• Výdrž rukou a nohou je snížena o 10",
+  // Safecracker
+  "69c405332f253132020be099 name": "Kasař",
+  "69c405332f253132020be099 description": "• Mechanické klíče mají 25% pravděpodobnost se neopotřebovat při použití",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Námořníkův stesk",
+  "69c40ae21d8aec4a2b0551c2 description": "• Konzumace plechovky ryb přidá efekt regenerace zdraví (+2) na 30 vteřin",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Mládí",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Energie je spotřebovávána o 20 % pomaleji\n• Výdrž rukou a nohou je zvýšena o 10",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Héraklés",
+  "69c410831f8903ce7a06984f description": "• Dovednosti Síla a Vytrvalost začínají na 15. úrovni",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Sprinter",
+  "69c41111cd28c936320a7520 description": "• Rychlost běhání je zvýšena o 5 %",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Průměrný",
+  "69ce64064e0a1c7ca20781d3 description": "• Všechny dovednosti postavy jsou nastaveny na 25. úroveň a není je možné zvyšovat (kromě Výroby)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Underdog",
+  "6a578b8c5372fb646802e5fa description": "• Začali jste sezónu později než ostatní, ale odepisovat vás je ještě brzy.\n• +4 body modifikátorů navíc.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Rozbitý zabezpečený kontejner",
+  "69c3da13eaf97663fb0bb36d description": "• Zabezpečené kontejnery pojmou jen hotovost, klíče, psí známky, speciální vybavení, některé kontejnery a Battle Pass dokumenty",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Body zdarma",
+  "8ed9fdc437c1844129fcff30 description": "• Cheat: dá 10000 bodů a nic jiného nedělá",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "Á, to jsi ty. Rád vidím, že jsi ještě naživu... Někdo mi likviduje lidi, rovnou celé jednotky, chápeš? Prostě zmizí ze světa. A nikdo si neklade žádné požadavky! Já ty hajzly, co za to můžou, najdu, o tom nepochybuj. Ale teď mám na krku něco, co nepočká. Pomůžeš mi? Nejvíc spěchá jeden kus techniky, který jsem měl dostat z pobřeží ke klientovi na sever. Plán byl takový, že to moji hoši vyzvednou u kontaktu v přístavu a předají to řidiči BTR. Jenže se vůbec neozvali! Můžeš se po mých lidech poohlédnout, nebo aspoň po té zásilce? Hádám, že je dostali někde u pobřeží, takže tam začni hledat.",
+  "6a4f528221e50974ab006f6f finishMessage": "Díky, že jsi to dotáhl do konce. Klient už na to vybavení čekal. Teď se můžeme pustit do druhé části téhle šlamastyky a najít toho, kdo mi loví chlapy.",
+  "6a4f536ffbc8e969860a978a": "Najít kufřík s vojenským vybavením na Shoreline",
+  "43384ffe92152c7b498be62e": "Prohledat boudu u věže Sordi na Shoreline",
+  "807bed5ed66e720e558e2701": "Prohledat druhé patro meteorologické stanice na Shoreline",
+  "d700eb38581b05048f9afceb": "Prohledat vodní elektrárnu na Shoreline",
+  "b15d5ea68b9bec9b2a795ef6": "Donést kufřík s vojenským vybavením BTR Řidiči",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Mladý muži. Jistě jste slyšel, že v Tarkově začal působit tým specialistů z neznámé PMC. Podle mých informací nepatří k žádné z místních frakcí, takže by nám mohli být užiteční. Ráda bych s nimi v jisté záležitosti navázala kontakt. Podrobnosti prozradit nemohu a nebudu po Vás chtít, abyste vyjednával. Potřebuji jen, abyste doručil dopis s mým návrhem. Nechte ho na recepci ve druhém patře ústředí TerraGroup. Snažte se nepřitahovat pozornost. Za žádných okolností nepoužívejte signální světlice a nezkřižte cestu Skierovu řidiči! Nejlepší bude odejít podzemní chodbou pod nedalekým výškovým domem nebo přes bývalý kontrolní bod Emercom. A obsah dopisu je samozřejmě důvěrný. Pokud se ho pokusíte otevřít, dozvím se to.",
+  "6a4f83001b7350af050b2e1f finishMessage": "Nechal jste ten dopis na správném místě, že ano? Zatím se mi nikdo neozval... Ale to už není Vaše starost. Tady je Vaše odměna.",
+  "e11c872b9d943ead62ce13d4": "Ukrýt dopis od Therapist na recepci ve druhém patře kanceláří TerraGroup na Ground Zero (v jednom raidu)",
+  "33b5da213c796b5334f98eab": "Odejít z lokace přes východ Schodiště do sklepa Nakatani nebo Kontrolní bod Emercom (v jednom raidu)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "Prapor už ti všechno řekl. Od pobřeží byla slyšet pořádná střelba, takže bych nepočítal s tím, že se odtamtud jeho chlapi dostali. Čekám na tebe s tou bednou. Je to důležitá zásilka!",
+  "6a4f54977f8bf26ebdf5efd0": "Získat a předat kufřík s vojenským vybavením",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Tak jo, je čas zjistit si něco o těch čurácích. Tys na ně v terénu nenarazil, co? Á, zapomeň na to. Stejně bys mi toho asi moc neřekl. Vím jen, že to nejsou BEAR ani USEC a že je zajímají hlavně objekty TerraGroup. Ale musím si to všechno ověřit. Můžeš zařídit sledování tras, které ti chlapi nejspíš používají? Slyšel jsem, že se vyhýbají otevřeným prostranstvím, takže nejdřív zajdi do města. Tam máš větší šanci, že něco najdeš. A mrkni i na pobřeží. Těm hajzlům se tam nějak povedlo přepadnout můj tým...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "Vybral jsi dobrá místa? No, doufejme, že se něco chytne. Zrovna se mi odmlčel další tým ve městě, tak jsem všem ostatním nařídil, ať se zatím drží při zemi. Teď můžeme jen čekat, co tvoje kamery zachytí.",
+  "9701faf1cae457c0831ac231": "Umístit WI-FI kameru do Uralu u vodní elektrárny na Shoreline",
+  "3f957c309e835aced460c597": "Umístit WI-FI kameru do bagru u potoka poblíž základny pašeráků na Shoreline",
+  "bcee43762846c3c9313c161a": "Umístit WI-FI kameru do kabiny nákladního auta u ulice Mira na Ground Zero",
+  "2e9c4cbd357ef2a577373b10": "Umístit WI-FI kameru do žlutého autobusu v podzemním tunelu na Ground Zero",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "Konečně nějaká dobrá zpráva, do prdele! Ti kreténi se ukázali na pár kamerách ve městě. Celá jednotka v černém, výstroj rozhodně není ruská, ale na vybavení USEC to taky nevypadá. To znamená, že je někdo dostal přes hranice, a s přátelskými úmysly sem teda sakra nepřišli. Musíme se jim postavit, než nám odříznou všechny trasy. Můžeš mi přinést něco z jejich výstroje? Mám kámoše, co se v těchhle věcech vyzná. Třeba nám řekne, s kým to vlastně jdeme do války. Budu potřebovat jejich neprůstřelné vesty nebo nosné vesty.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Výborná práce. Myslím, že nikdo jiný než ty by teď takové bojovníky nesundal. Čím dřív zjistíme, kde takové vojáky cvičí a jaký hajzl se rozhodl poslat je do Tarkova, tím líp... Ať za tím stojí kdokoli, má spoustu prostředků a ještě větší ambice.",
+  "2d440023af8086eaf7206d6e": "Předat jakékoliv nosiče plátů Black Division",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "Doufám, že jsi po těch chlapech v černém už nešel, co? Jsme v pěkných sračkách... Sotva jsem předal jejich výstroj, zazvonil mi telefon. Z nejvyšších míst. Prý se do toho nemám plést, nemám se s tou jednotkou pouštět do boje a mám odstranit všechna pozorovací místa. A kdo se mi bude zodpovídat za chlapy, které jsem ztratil, co? Řekni mi, přijdou snad ty týlové krysy a nahradí mrtvé? Jenže já s tím nemůžu udělat ani hovno. Když se v tom budeme dál rýpat, bude to mít následky. To mi dali jasně najevo. Můžou mě smést i se vším, co jsem vybudoval, a tebe semelou jen tak mimochodem. O tom ani na vteřinu nepochybuj. Takže ty kamery musí pryč. Zvládneš to?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "Je z toho pěkný bordel, ale co se dá dělat. Drž se při zemi a zůstaň naživu. S těmihle návštěvníky je teď Tarkov o dost nebezpečnější.",
+  "2cc00f0e2608d1376c4da18c": "Vzít zpět WI-FI kameru z Uralu u vodní elektrárny na Shoreline",
+  "41a3c9245c20c115c5f97930": "Předat kameru",
+  "597820c48cd85c65eb5801d8": "Vzít zpět WI-FI kameru z bagru u potoka poblíž základny pašeráků na Shoreline",
+  "a941ca3d691f19b368fe1ff7": "Předat kameru",
+  "e6e92d21587a2029cfae1e2c": "Vzít zpět WI-FI kameru z kabiny nákladního auta u ulice Mira na Ground Zero",
+  "a26b040febcd3dbb08a2fbb2": "Předat kameru",
+  "0970c1d42ad446ba3262f52d": "Vzít zpět WI-FI kameru ze žlutého autobusu v podzemním tunelu na Ground Zero",
+  "73ed6fc3ac62ebf0e60bd1ba": "Předat kameru",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "Nazdar, bratře! Ani se tě nebudu ptát, jestli jsi narazil na ty \"návštěvníky\" v černých uniformách. Hned mi došlo, že jsi nepřišel náhodou. Věděl jsi, že pro tebe v téhle věci budu mít práci, co? Ze všech vzorků, co se ke mně dostaly, je jasné, že tihle chlapi jsou opravdoví profíci. Takže se nedivím, že mě lidi zasypali poptávkou po výstroji se stejnými vlastnostmi nebo aspoň se stejným maskováním... Byl bych blázen, kdybych si takovou příležitost nechal ujít. Potřebuju kompletní soupravu všeho, co nosí. Jakmile ji budu mít, dám dohromady vlastní verze, nebo možná udělám přesnou kopii celé jejich výstroje. A neboj, ty se k ní dostaneš jako první! Jen mě nezklam, jo?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "No tak tomu říkám práce! I když je trochu divné, že chybí balistické pláty... ale to je jen detail. Důležité je, že jsi mi přinesl všechno, co jsem potřeboval. Díky! Teď je řada na mně, abych se dal do práce. Stav se později, budu pro tebe mít něco nového.",
+  "e534660821534451853aebb2": "Předat předmět nalezený v raidu: Nosič plátů First Spear Siege-R Optimized M.A.S.S. (Black Division)",
+  "ce00911289ec8df9089e8ca4": "Předat předmět nalezený v raidu: Nosič plátů Spiritus Systems LV-119 (Black Division V2)",
+  "746a15b17a648b33b001fd52": "Předat předmět nalezený v raidu: Nosič plátů Ferro Concepts FCPC V5 (Black Division)",
+  "6aa3298a1eb459458d3a6146": "Předat předmět nalezený v raidu: Nosič plátů Spiritus Systems LV-119 (Black Division V1)",
+  "bc4c612bb38b06f356062ea4": "Předat předmět nalezený v raidu: Modulární batoh Tasmanian Tiger Modular Pack 45 Plus (Vícebarevný Černý)",
+  "0d6a133957c64933c0a37b02": "Předat předmět nalezený v raidu: Zásahový batoh Mystery Ranch 2 Day (Černý)",
+  "bcd585f6a4836f5fb909cf38": "Předat předmět nalezený v raidu: Popruhy Mystery Ranch NICE Frame Load Sling",
+  "e60d28d93dbdd9295d743ffc": "Předat předmět nalezený v raidu: Plynová maska Avon M53A1",
+  "36d35905b8ff8bbda1fffd41": "Předat předmět nalezený v raidu: Respirátor Gentex Ops-Core SOTR",
+  "383f1df1b09f18b7f2e9e68e": "Předat předmět nalezený v raidu: Balistické brýle Gatorz Specter MILSPEC",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Určitě už jsi slyšel o novém hráči v tom našem malém tarkovském konfliktu. Takovou práci bych nenabídl jen tak někomu, ale ta jednotka mě zaujala a chci informace přímo od zdroje. A tady přicházíš na řadu ty. Mým lidem se zatím nepodařilo žádného z těch bojovníků dostat. Jako by byli vždycky ve výhodnější pozici a nikdy se nenechali zaskočit... Takže rizika pro tebe budou vyšší než obvykle. Ale já chci o jejich cílech a plánech vědět víc a na rozdíl od Prapora tu není nikdo, kdo by mi mohl nařídit, abych se stáhl. Nejdřív musíme odposlechnout jejich komunikaci. K tomu potřebuju čerstvé šifrovací klíče, které u sebe nosí velitelé jednotek. Myslíš, že je dokážeš sehnat?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "Jak dlouho už je s sebou taháš? Brzo přestanou platit. Dej je sem. Ozvu se ti, až budu mít víc informací.",
+  "622bbb73975c1f929ffe0461": "Získat šifrovací klíče Black Division",
+  "bf0f91f318d9dfec67f4430e": "Předat nalezený předmět",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "Tvoje kódy se hodily, takže sis vysloužil malou odměnu. Jejich radisti ten neoprávněný signál docela rychle zachytili a přešli na rádiový klid. Ale aspoň teď máme s čím pracovat. Ta jednotka provádí několik operací denně. Všechny, které jsme zachytili, se týkaly odvozu dokumentů a materiálů TerraGroup. Taky mluvili o zničení pár objektů, o kterých jsem ani nevěděl, že existují. Na druhou stranu, možná už tou dobou odposlech našli a krmili nás sračkami. Tak či tak, teď potřebuju vzorek materiálů, které se snaží dostat z města. Musíme zjistit, jestli vůbec stojí za to kvůli těm datům plýtvat prostředky. Přines mi něco cenného a odměna tě nezklame.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Tak v takovýchhle taškách převážejí utajované dokumenty? Vypadá to, že toho odvážejí tolik, že už jim nestačí ani zabezpečené kontejnery. Nebo si možná myslí, že s těmihle taškami mají větší šanci propašovat část dat přes hranice. Co já kurva vím. Neztrácej se. Práce pro tebe bude ještě spousta.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Najít v raidu kufřík s dokumenty",
+  "196db518c2a763fcf0be5674": "Předat nalezený předmět",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Ty dokumenty, co jsi mi přinesl, se mi líbily. Ale na digitálních úložištích bude informací mnohem víc a ta se určitě odvážejí společně s těmi složečkami. Možná jsou dokonce nějak označená nebo zapečetěná. Svoje lidi zatím riskovat nehodlám, takže je tahle práce na tobě. Moc velkou šanci najít jejich tábory podle mě nemáš, takže plán zůstává stejný: odchyť je v oblastech, které už znáš, a doufej v dobrý úlovek. Přines mi každý disk s daty, který najdeš. Nějaké otázky?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "To zatím stačí. Člověk si říká, jestli v těch objektech TerraGroup po nájezdech těch operátorů vůbec něco zbylo. Při takovém množství dat je jasné, že o každém zařízení TerraGroup měli podrobné informace už předem: polohu, přístupové kódy a všechno ostatní. Věci, které nemám ani já. A ty zvěsti o neznámých zařízeních v regionu? Nakonec to nejsou žádné kecy.",
+  "dc0650d0b2509bcdcfbae996": "Získat 14-4 KORD SSD",
+  "acce49e5f6c8740328a5d758": "Předat nalezené informace",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "Je čas na pořádnou práci. Podařilo se mi určit polohu jednoho z objektů, o kterých kromě těch operátorů nikdo neví. A pokud počítám správně, sami tam ještě nebyli. Do toho objektu posílám svoje lidi. Snad sis vážně nemyslel, že bych tě pustil do svojí operace? Neboj, práci pro tebe mám i tak. Vezmi ji a nebudeš litovat. Aby se moji hoši dostali hladce dovnitř i ven, musíme ty operátory zaměstnat a vyvolat trochu chaosu. Počítám, že už máš z jejich výstroje nasbíráno docela dost? Použij ji a rozhoď jim operaci.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Přesně tohle jsem potřeboval. Moji lidé už jsou na cestě, ale tvůj podíl jsem dal stranou předem, takže si ho klidně vyzvedni. Ještě jedna věc. Moji chlapi možná budou potřebovat někoho, kdo jim bude krýt záda, takže radši zůstaň na příjmu.",
+  "f8e9707d2ac1adeb9fe83707": "Eliminovat operátory Black Division, zatímco máte na sobě nosič plátů Black Division",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "Dobře, že ses neztratil. I s tvou pomocí moje lidi nějak odhalili. Všechny do jednoho je zabili na zpáteční cestě, když procházeli úsekem trasy přes samotné centrum města. Ale ještě předtím můj tým ohlásil, že našel odolný notebook s hodně tvrdým zabezpečením. V případě útoku ho měli moji hoši schovat do jedné z tajných skrýší tam v centru. Nemám důvod o nich pochybovat, takže by tam ten stroj pořád měl být. Prohledej ty skrýše, najdi notebook a přines mi ho. Cokoli bylo uložené v takhle uzavřeném objektu TerraGroup, bude mít obrovskou cenu, i když třeba ne přímo.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "Těla mých lidí jsi u těch skrýší neviděl? Tak to se jim podařilo ty operátory odlákat, než padli. To je dobře. Nejsem žádný laciný šmelinář. Když uzavřu dohodu, dodržím ji. Odměna už na tebe čeká. Běž si ji vyzvednout.",
+  "6a4f64f1ca96a0831f08433a failMessage": "Ještě že cizím nevěřím. Měl jsi vzácnou šanci se mnou spolupracovat a posral jsi ji kvůli nějakým naivním sračkám, kterými tě nakrmil Mechanic. To jsem měl čekat. Vypadni, žoldáku.",
+  "b90d51bef00228bca2339d1a": "Najít notebook ve Fencově skrýši na Streets of Tarkov",
+  "0a8398bd9116a29b5e1e703d": "Předat nalezený předmět",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Ahoj. Vím, že teď pracuješ s Fencem. Nebudu ti dělat přednášku o tom, jak riskantní je s ním obchodovat, ale něco ti říct musím. Nějak se mu podařilo najít zařízení TerraGroup, o kterých nikde nepadla ani zmínka, a teď z nich odváží materiály a vybavení. Zamysli se, co může být na takových místech ukryté, když se i pokusy na lidech a smrtící viry daly odhalit snáz než tyhle tajné objekty. Fence se o okolní svět už dávno nezajímá a já sám se upřímně řečeno taky moc necítím být jeho součástí. To ale neznamená, že půjde zdravý rozum stranou. Dát takové materiály do rukou někomu, kdo je prodá každému, kdo zaplatí, je obrovské riziko. Jestli chceš, nejdřív si ty dokumenty přečti sám. Dám ti klíče, aby ses mohl pokusit šifru prolomit. Doufám, že se rozhodneš správně a ten notebook přineseš mně.",
+  "6a4f658002d214b87f065c47 finishMessage": "Jsem rád, že jsi na mé straně. Chvíli jsem si myslel, že ta data Fencovi opravdu prodáš. Upřímně, ani by mě to nepřekvapilo, když vidím, kam tenhle svět spěje... Ale lidi jako ty mi dávají naději, že něco z toho ještě dokážeme napravit a nepozabíjet se přitom navzájem.",
+  "6a4f658002d214b87f065c47 failMessage": "Nevěřím, že ses tak rozhodl vědomě. Možná jsi to uspěchal, nebo jsi podcenil následky. Teď můžeme jen doufat, že to zařízení a data v něm byly utajené z jiných důvodů než kvůli tomu, jak jsou nebezpečné nebo důležité. I když, abych řekl pravdu, sám tomu nevěřím...",
+  "229d1a927bbc1d087b6cf9d5": "Dešifrovat data z notebooku z tajného zařízení",
+  "40c8444efce3b3feaccd4de1": "Přečíst data získaná z Fencova notebooku",
+  "877b551afd428c25d30b94ba": "Předat notebook",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Ahoj. Už to nemůžu dál přehlížet. Nedávno jsme spolu mluvili o materiálech, které Black Division odváží z Tarkova. Tehdy ses už rozhodl, ale žádám tě o pomoc znovu. Podle mých informací ti operátoři vytlačili z laboratoře TerraGroup všechny ostatní a teď se tam pravidelně vracejí. Možná něco hledají, nebo to tam možná úplně vybílují. Tak či tak je to pro nás jen riziko. Co když město ještě nesrovnali se zemí jenom kvůli nějaké obyčejné šedé složce s chemickým vzorcem uvnitř? Tuhle teorii bych si radši na vlastní kůži neověřoval. Musíme to zařízení vyčistit, nebo aspoň operaci Black Division zpomalit. Poskytnu ti všechny prostředky, které můžu, ale potřebuju, aby ses do toho zapojil přímo ty.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Nevím, jak moc jsme změnili celkový poměr sil. Každopádně teď není vhodná chvíle polevit v ostražitosti. Udělám, co půjde, abych zjistil víc o tom, jak jsou jejich síly koordinované. Jakmile najdu slibnou stopu, dám ti vědět.",
+  "40180d6f502dd8d90f687a9d": "Eliminovat operátory Black Division v The Lab",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Pojď, posaď se, nemá smysl tu postávat... Cestou sem jsi na ty vojáky v černém nenarazil, že ne? Dobře. Partizán se s nimi nedávno střetl, když se stahoval, a sotva vyvázl živý. Musí se s nimi něco udělat, jinak to skončí špatně. A nemluvím o rabování, jaké provozují Scavové. Tohle je mnohem vážnější hrozba. Ti vojáci jsou nebezpečnější než kdokoli jiný, s kým jsme měli co do činění. Právě proto by byla chyba jít proti nim čelem. Lovci mají dobrý důvod klást pasti, a ne se vrhat na vlky s nožem. Ti vojáci pořád pročesávají okolí našeho zdravotního střediska. A tam je zasáhneme. Potřebuju, abys u každého vstupu do areálu umístil nálož TNT. Partizán zaujme pozici v nedalekém lese, a až výbuchy udělají své, skupinu dorazí.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "Pár těch výbuchů jsem snad slyšel i já. Vypadá to, že si Partizán vyrovnal účty s těmi, co ho minule přepadli. Musíš znát svého nepřítele a musíš znát i vlastní meze. Tentokrát to vyšlo, ale tím to neskončí. Tak si dávej pozor a nevyhledávej potíže.",
+  "313fd1ce1f0b5a2f57b83810": "Umístit cihlu TNT TP-200 u západní díry v plotě zdravotního střediska na Shoreline",
+  "e3b1f2de749b1faa0cf54833": "Umístit cihlu TNT TP-200 u severní díry v plotě zdravotního střediska na Shoreline",
+  "e665588f840c29b786b9a306": "Umístit cihlu TNT TP-200 u východní díry v plotě zdravotního střediska na Shoreline",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Zpátky k naší operaci. Našel jsem zdroje těch rádiových přenosů. Ty signální body tam dřív nebyly a podle jejich rozmístění někdo vybudoval celou síť rádiových převaděčů, aby úplně pokryl velké území. Na vlastní oči jsem ty převaděče neviděl, ale jsem přesvědčený, že patří k infrastruktuře Black Division. Koordinují přes ně operace a díky nim mají všechny jejich jednotky dokonalý přehled o situaci. V Tarkově jim to dává obrovskou výhodu, ale tu jim můžeme vzít. Pomůžeš mi? Projdi vyvýšená místa a zvlášť si všímej nejvyšších staveb: antén, věží, komínů a podobně. Někde tam nahoře má Black Division svoje převaděče. Vezmi si s sebou optiku a hledej dvě vysílačky spojené do jednoho celku. Až je najdeš, znič je.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Skvělá práce, příteli. Doufejme, že je to aspoň na chvíli zpomalí.",
+  "6a6005143f5f3400df29df08": "Zničit vysílač na továrním komíně u nedokončené stavby na Customs",
+  "6a6005291934f2a1dc8149fe": "Zničit vysílač na stožáru elektrického vedení na Customs",
+  "6a600538ae3ecd4fe4cd0dc3": "Zničit vysílač na vrcholu hory na Woods",
+  "6a60053cfb7fdb4890ce1cf6": "Zničit vysílač na věži mobilního operátora na Woods",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Myslím, že už vím, co hledají. Každý z notebooků, které Black Division sbírá v zařízeních TerraGroup, obsahuje části nějakého přístupového kódu... Může to být univerzální klíč, nebo třeba příkaz k aktivaci zvláštního protokolu. Ten vzorec je vidět až po prvotním dešifrování, a i pak jen na některých noteboocích. Sám prostě nemám čas zpracovat dost dat, takže se bez tvé pomoci neobejdu. Jestli chceš zjistit, o co Black Division doopravdy jde, hledej notebooky s jejich pečetí. Potřebuju, abys provedl prvotní dešifrování, v podstatě použil prvních pár \"klíčů\", a hlavní část prolomení pak převezmu já. Instrukce ti dám. Až budeš hotový, přenes data na jakékoli vhodné úložiště a přines mi ho. Za práci ti zaplatím, ať už nakonec najdeme všechny odpovědi, nebo ne.",
+  "6a4f7a63e41198323708563b finishMessage": "Díky, že jsi ty disky přinesl. Data z několika získaných notebooků už jsem zanalyzoval a probral to s Elektronikem. S tím protokolem jsem se mýlil. Myslím, že je to prostě distribuovaná databáze. Ale na rozdíl od komerčních systémů ze světa IT je postavená úplně jinak. TerraGroup zjevně obětovala výkon a dostupnost ve prospěch vícevrstvého zabezpečení a rozsáhlého systému řízení přístupu. Skoro to vypadá, že by o ta data radši navždy přišli, než aby se dostala do cizích rukou. Takže se obávám, že ti nic zajímavého nepovím, dokud nebudu mít čas prozkoumat ty notebooky mnohem důkladněji.",
+  "12632684c21f7e8c5d232e9f": "Předat data z odolného notebooku Black Division",
+
+  // Price for Information (Lightkeeper)
+  "6a4f8263880234875007d5fa description": "Samozřejmě. Nejsou to obyčejní žoldáci. Hrají důležitou roli v tom, co se děje teď, i v tom, co se stane později.\n\nAle neřeknu ti víc, než potřebuješ vědět. Už jsi jim zkřížil cestu. Zjevně chceš něco ovlivnit. Tímhle způsobem ale nic nezměníš. Jen se staneš dalším z jejich cílů.\n\nNavrhuji jinou dohodu. Naprav své chyby vlastníma rukama a možná se s tebou o informace, které hledáš, podělím.\n\nNejdřív musíme vyčistit jednu trasu. Projdi cestu od pobřeží přes vojenskou základnu až do lesů a cestou odstraň všechny potenciální hrozby. Pokud ale uvidíš Black Division, za žádných okolností se s nimi nepouštěj do boje.",
+  "6a4f8263880234875007d5fa finishMessage": "Opravdu to pořád nechápeš, nebo prostě odmítáš věřit tomu, co vidíš? USEC byli od samého začátku nástrojem TerraGroup. A jako každý nástroj ztratili hodnotu, jakmile posloužili svému účelu. Black Division se ale na rozdíl od nich zodpovídá přímo těm, kdo určují běh událostí ve světě. A tím nemyslím manažery TerraGroup.\n\nZařízení korporace v Tarkově už nepotřebují ochranu. Město vyžaduje přesnější nástroj, který chirurgicky odstraní vše, co sem nepatří. A nedoporučoval bych ti do té operace zasahovat.",
+  "a5b9dd7702fe93d59a6ecdb5": "Použít přesun ze Shoreline na Lighthouse (v jednom raidu)",
+  "daa0a73915a25ad6a5107c0b": "Použít přesun z Lighthouse na Reserve (v jednom raidu)",
+  "d4ac418897df5e5c2ba40bce": "Použít přesun z Reserve na Woods (v jednom raidu)",
+  "3e752f0963c137ebc42dd735": "Eliminovat jakýchkoliv 10 cílů kromě Black Division během plnění ostatních úkolů",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "Chceš vidět celý obraz, ale zapomínáš, že jsi pořád jen nástroj. Aby ses dozvěděl víc, musíš se povznést nad situaci a zapomenout na strany konfliktu, které znáš. Jsi si jistý, že jsi na to připravený? Pak pozorně poslouchej svůj další úkol. Pokyny musíš dodržet přesně. Nejdřív vyzvedni předmět z kontejneru 14 v parkovacích garážích Ultra. K tomu musíš obnovit dodávku proudu v elektrárně, pak vyjít nahoru do Burger Spotu a najít na toaletách skrytý panel. Použij na panelu kartu s označením #11SR a sejdi do zabezpečené místnosti TerraGroup v garážích. Je vedle eskalátoru z OLI a průrazu ve zdi garáží. Uvnitř je páka, která otevře kontejner 14. Samotný kontejner stojí v garážích pod IDEA, u výjezdu směrem k elektrárně. Hledej zelený kontejner s označením TerraGroup. Až budeš mít kufr, vydej se do centra. Dostaň se do restaurace ve třetím patře hotelu Pinewood. Kufr nech na balkoně. Potom vystřel žlutou signální světlici poblíž tramvaje, která se propadla do podzemí. A pamatuj: nesmí být žádní svědci. Operaci proveď v noci a nenechávej naživu nikoho, kdo tě mohl vidět. Až bude vše hotovo, vrať se ke mně.",
+  "6a4f82d2c871d92f960543c6 finishMessage": "Kdybych ti řekl, co je uvnitř, na tuhle práci bys nekývl. Ale neboj se, není tam virus ani radiace.\n\nV jedné věci jsi měl pravdu. Black Division má i jiné úkoly než čištění zařízení. V Tarkově jsou stále vzorky, na jejichž získání by nejbližší konkurenti TerraGroup potřebovali nejméně deset let. Neřeknu ti, co jsou zač ani co dělají.\n\nNěkteré věci mají větší cenu než celé město a všichni, kdo v něm žijí. Lidé mohou zemřít, ale dary musí přežít do nového světa. Po operaci Black Division v Tarkově už plánu nebude nic stát v cestě.",
+  "77290e11928c2ae37676e2a9": "Eliminovat na Interchange jakékoliv cíle mezi 20:00 a 08:00 (v jednom raidu)",
+  "866bf719f6365b5196afb0b3": "Najít skrytý panel na přístupovou kartu na toaletách Burger Spotu na Interchange (v jednom raidu)",
+  "bb79b288bb6be0e773534022": "Najít skrytou zabezpečenou místnost TerraGroup na Interchange (v jednom raidu)",
+  "54bd37365a37aa668bf6ad49": "Najít kontejner 14 na Interchange a získat k němu přístup (v jednom raidu)",
+  "08ef80dd2e1fe09de81d30db": "Vzít bednu z uhlíkových vláken z kontejneru 14 (v jednom raidu)",
+  "14b2e6fd6c15ae04b0ecd15e": "Použít přesun z Interchange na Streets of Tarkov (v jednom raidu)",
+  "7002d9c7e7322c1851882c6d": "Eliminovat na Streets of Tarkov jakékoliv cíle mezi 20:00 a 08:00 (v jednom raidu)",
+  "befcb03860765559ce0263ae": "Ukrýt bednu z uhlíkových vláken na balkoně restaurace ve 3. patře hotelu Pinewood na Streets of Tarkov (v jednom raidu)",
+  "512a0cfeadf04665648d276a": "Vystřelit žlutou signální světlici u tramvaje propadlé do kanalizace na Streets of Tarkov (v jednom raidu)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "Chceš vidět celý obraz, ale zapomínáš, že jsi pořád jen nástroj. Aby ses dozvěděl víc, musíš se povznést nad situaci a zapomenout na strany konfliktu, které znáš. Jsi si jistý, že jsi na to připravený? Pak pozorně poslouchej svůj další úkol. Pokyny musíš dodržet přesně. Nejdřív vyzvedni předmět z kontejneru 14 v parkovacích garážích Ultra. K tomu musíš obnovit dodávku proudu v elektrárně, pak vyjít nahoru do Burger Spotu a najít na toaletách skrytý panel. Použij na panelu kartu s označením #11SR a sejdi do zabezpečené místnosti TerraGroup v garážích. Je vedle eskalátoru z OLI a průrazu ve zdi garáží. Uvnitř je páka, která otevře kontejner 14. Samotný kontejner stojí v garážích pod IDEA, u výjezdu směrem k elektrárně. Hledej zelený kontejner s označením TerraGroup. Až budeš mít kufr, vydej se do centra. Dostaň se do restaurace ve třetím patře hotelu Pinewood. Kufr nech na balkoně. Potom vystřel žlutou signální světlici poblíž tramvaje, která se propadla do podzemí. A pamatuj: nesmí být žádní svědci. Operaci proveď v noci a nenechávej naživu nikoho, kdo tě mohl vidět. Až bude vše hotovo, vrať se ke mně.",
+  "6a8d4ea68a0ba8e3c5036b95 finishMessage": "Kdybych ti řekl, co je uvnitř, na tuhle práci bys nekývl. Ale neboj se, není tam virus ani radiace.\n\nV jedné věci jsi měl pravdu. Black Division má i jiné úkoly než čištění zařízení. V Tarkově jsou stále vzorky, na jejichž získání by nejbližší konkurenti TerraGroup potřebovali nejméně deset let. Neřeknu ti, co jsou zač ani co dělají.\n\nNěkteré věci mají větší cenu než celé město a všichni, kdo v něm žijí. Lidé mohou zemřít, ale dary musí přežít do nového světa. Po operaci Black Division v Tarkově už plánu nebude nic stát v cestě.",
+  "0638b515eaf091c77466060b": "Hlásit se u Lightkeepera",
+
+  // Historical Prospects (Lightkeeper)
+  "6a4f82e11b7350af050b2e1c description": "To je lepší probrat se Svědky. Jsou ochotni udělat cokoli, aby spatřili nový svět.\n\nVětšina z nich podle nových pravidel nikdy nevystoupá na výsluní. Ale i ty nejmenší činy a události se stanou základem, na který bude lidstvo po přechodu spoléhat.\n\nPodstatu procesu, jehož součástí ses stal už jen tím, že jsi v Tarkově, nejspíš nepochopíš. Black Division má sehrát zvláštní roli, ale ani jim není souzeno znovuzrození.\n\nOni vydláždí cestu, po níž bude dovoleno kráčet jen několika vyvoleným. Pokud se budeš bránit nevyhnutelnému, přijde si Black Division i pro tebe. Moudřejší by bylo přijmout realitu.\n\nSvědci hlásí, že nějaká skupina PMC narušuje noční operace Black Division. Skoncuj s tím a jako důkaz přines psí známky zabitých na rituální místa.",
+  "6a4f82e11b7350af050b2e1c finishMessage": "Snažíš se tu situaci příliš zjednodušit. S Thomasem jsem se osobně nikdy nesetkal, ale chápu, jak vidí svět. Roky služby v SAS udělaly své a po incidentu, kvůli kterému ho stáhli z aktivní služby... Nic mě nepřekvapuje.\n\nV Black Division pracuje na operacích, při kterých se čistí zařízení a likvidují cíle, a lepší uplatnění by pro sebe nejspíš nikde jinde nenašel. Wedge se stal, nebo spíš sám ze sebe udělal nástroj, který se dokonale hodí pro konkrétní úkoly, ale k ničemu jinému už není.\n\nVe znovuzrození ani v nový řád, který přijde po něm, samozřejmě nevěří. Ale dějiny nikdy nezávisely na víře ani názorech lidí, které semlely jejich mlýnské kameny.",
+  "c984ee1ad51886a001e712a5": "Eliminovat na Customs 3 operátory PMC mezi 22:00-08:00",
+  "d6eadd47466a63949ea6910f": "Ukrýt 3 psí známky PMC v označené místnosti na Customs",
+  "7438c8bd06323dcf6965cb2b": "Eliminovat na Woods 3 operátory PMC mezi 22:00-08:00",
+  "164510d8d6dbd6acdd2702f5": "Ukrýt 3 psí známky PMC na označeném kruhu v opuštěné vesnici na Woods",
+  "2184c8dcf015e8ba1b5b283a": "Eliminovat na Streets of Tarkov 3 operátory PMC mezi 22:00-08:00",
+  "acac7fc973280b7042c80363": "Ukrýt 3 psí známky PMC na označeném kruhu v bytě ve druhém patře na Nikitskaya St. 8 na Streets of Tarkov"
+}

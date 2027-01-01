@@ -43,7 +43,7 @@ internal sealed class EditorBar
         var button = UnityEngine.Object.Instantiate(model.gameObject).GetComponent<DefaultUIButton>();
         button.name = $"SeasonalCharacter{text}";
         Place(button.GetComponent<RectTransform>(), bar, x, 170);
-        button.SetRawText(text, 28);
+        button.SetRawText(Words.Say(text), 28);
         button.OnClick.RemoveAllListeners();
         button.OnClick.AddListener(click);
         return button;
@@ -70,7 +70,7 @@ internal sealed class EditorBar
     {
         Show(viewing: false, editing: true);
         var color = points < 0 ? "<color=#c40000>" : "";
-        _points.text = $"POINTS LEFT: {color}{points:+0;-0;0}";
+        _points.text = Words.Say("POINTS LEFT: {0}", $"{color}{points:+0;-0;0}");
         _save.Interactable = canSave;
     }
 

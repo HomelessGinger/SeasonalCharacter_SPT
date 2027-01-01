@@ -16,7 +16,7 @@ There are two kinds of files:
 - `"enabled": false` hides a modifier. At the top of the file it hides all of them. Characters that have a hidden modifier keep it, but its effect stops until it's back.
 - Both seasons have a cheat that's off: `Free Points`, the last modifier in each file. It gives 10000 points and does nothing else, so you can take every positive modifier without any negative ones. Set `"enabled": true` at it in the seasons you want it for. For a season of your own, copy its block.
 - Conflicts are written at both modifiers. To remove one, delete the name from both.
-- If you change what a modifier does, change its `description` too. Text you leave as it is stays translated in other languages.
+- If you change what a modifier does, change its `description` too. Text you leave as it is stays translated in other languages, its letter included, and what you change is shown to everyone the way you wrote it.
 - To get the original back, delete the file and restart the server. The two examples don't come back by themselves: copy them from the `defaults` folder next to this one.
 - Keep backups in another folder. A copy of `Kord Breach.json` in this one is only used while the original can't be read, and the server window says so.
 - If the file has a mistake in it and can't be read, the modifiers of Kord Breach go back to how the game has them, including the ones that do nothing. For `UNTAR Control.json`, the season is gone until you fix it, because this version of the game doesn't have it. Neither file is updated in the meantime.
@@ -34,7 +34,7 @@ Copy `Example Season.json`, rename the copy, set `"enabled": true` and give it a
 | `tag` | The short name on modifiers when seasons are mixed. Keep it to a few letters. |
 | `number` | For the game's own seasons. The highest one is ticked when somebody creates a character. |
 
-`common`, `personal`, `achievements` and `codeEffects` work like in any other file. In a season, `addToExisting` only reaches characters of that season.
+`common`, `personal`, `achievements`, `tasks` and `codeEffects` work like in any other file. In a season, `addToExisting` only reaches characters of that season.
 
 ### When a modifier is in more than one season
 
@@ -70,6 +70,7 @@ If the new season has an effect this version of the game doesn't know, modifiers
 | `canUndo` | Whether a player who turned on `Allow editing` can remove it from a character again. `false` makes it permanent. If you leave it out, a modifier can be removed unless it sends one-time mail or its add-on can't undo it. |
 | `addToExisting` | Common ones only. `true` gives it, once, to characters that have modifiers but were made before this one was there. `false` takes it off those again, and they won't get it a second time. |
 | `required` | Common ones only. `true` means it's always on: players can't switch it off while creating a character, or remove it later. If they mix seasons and another one has the same modifier, they can still pick that version while creating the character. Characters that already exist only get it if you also set `addToExisting`, and not if they were made with it switched off. Needs Seasonal Character 1.3.0. |
+| `needs` | Common ones only. The name or ID of another common modifier it can't be on without. Switching that one off switches this one off too, and switching either on brings the other along, though this one can be switched off again. If the other one has `"enabled": false`, this one is off as well. It doesn't go together with `required`. With `addToExisting`, only characters that have the other one get it. Needs Seasonal Character 1.5.0. |
 | `conflictsWith` | Names or IDs of modifiers that can't be picked together with it. |
 | `image` | File name in `images`. Existing ones are 272×272 white on transparent PNGs. |
 | `seasonImage` | Optional: the address of a picture from another server mod, such as SPT's Season Backport. It's used while that mod is there, and `image` otherwise. To use your own picture either way, delete this part. |
@@ -128,6 +129,7 @@ For a multiplier, 1 is normal, 1.25 is 25% more and 0.8 is 20% less. The game ig
 | `trader_insurance` | `traderId`, `currency` (the item ID of roubles, dollars or euros), `percent` (a list with a number for each loyalty level). For a trader who doesn't insure gear normally. Also works with `insurance_disabled`. Optional: `storageHours` (how long he keeps what came back), `returnChance` (0 to 100, SPT's setting or 85 if you leave it out) and `excluded` (a list of item categories). The first three of these, and `percent`, are the same for all characters who can insure there |
 | `trader_barter_extra` | `traderIds`, `count`: how many more of each item these traders want in a trade that isn't for money, at the trader and on the flea market |
 | `flea_market_event` | `days`. The flea market is closed until then, see [below](#a-flea-market-that-opens-later) |
+| `season_tasks` | nothing. For common or personal modifiers: only characters with it get the `tasks` of the same file, see [below](#tasks) |
 | `stub` | nothing, and does nothing |
 
 For the longer ones (`itemFilter`, `subEffects`), copy from a modifier in `Kord Breach.json`.
@@ -209,9 +211,73 @@ A season file can also give achievements the game has but never awards in SPT. T
 | `positiveAtMost`, `negativeAtLeast` | How many chosen benefits it may have, and how many drawbacks it needs. |
 | `notCounting` | Modifiers that don't count for those two. |
 | `modifiers` | Modifiers the character needs to have, all of them. |
+| `tasks` | Tasks by their IDs. Finishing one of them earns it, with or without modifiers, and the settings above except `level` don't count then. |
 | `enabled` | `false` turns it off. |
 
-Only characters with at least one modifier can earn them. They're given at the main menu: when the game starts, after a raid, or within a minute.
+Apart from the ones for `tasks`, only characters with at least one modifier can earn them. They're given at the main menu: when the game starts, after a raid, or within a minute.
+
+## Tasks
+
+A season file can add tasks for its characters, in a list called `"tasks"`. If the file isn't a season, every character gets them. To let players switch them off, add a modifier with the effect `season_tasks` to the file, like Kord Breach Tasks: then only characters with it get them. If a character loses it, it can still finish the tasks it has started, but gets no new ones. The ones in `Kord Breach.json` are good examples to copy. A mistake in a task leaves out only that task, and the server window says what's wrong.
+
+| Part | Meaning |
+|---|---|
+| `id` | 24 characters from 0 to 9 and a to f, different from every other task's. Don't change it later. |
+| `name`, `description` | What the task list shows. |
+| `startMessage`, `finishMessage` | The trader's messages. Both optional. |
+| `descriptionLine`, `finishLine` | The ID of a line in the game's dialogues, to use as the description or the finish message in all languages. |
+| `traderId` | Who gives it. |
+| `type` | The icon: `PickUp`, `Exploration`, `Elimination` or `Completion`. |
+| `location` | The map's ID, or `any`. |
+| `image` | A picture the game has, like `/files/quest/icon/596a108786f7741ddc2d31b1.jpg`. |
+| `startReputation` | The reputation it takes, by trader: `{ "54cb50c76803fa8b248b4571": 0.2 }`. |
+| `startTasks` | How far other tasks have to be: `{ "task ID": "finished" }`. `started` also counts when it's finished, `running` only until then, and `ended` is finished or failed. |
+| `waitMinutes` | How long it takes after `startTasks` until it's offered. |
+| `startsItself` | `true` starts it without asking, at the end of the first raid after which `startTasks` fits. `waitMinutes` doesn't count for these. |
+| `startsWithItem` | The task isn't offered. It starts by itself the first time a character gets out of a raid with this item. |
+| `given` | Items the trader hands out at the start: `{ "item ID": 6 }`. |
+| `rewards` | The same, and `"experience": 6000`. Weapons come fully built and ammo packs full. |
+| `unlocks` | Trader offers it opens, see below. |
+| `crafts` | IDs of crafts it opens. They have to be crafts of the game that wait for a task. |
+| `failsWith` | Tasks that make this one fail when they're finished: `["task ID"]`. |
+| `dialogueId`, `inBufferZoneOnly` | For a dialogue the game has, like the BTR Driver's or Lightkeeper's. |
+| `instantComplete` | `true` finishes the task without going back to the trader. |
+| `enabled` | `false` leaves it out. |
+
+`"objectives"` is a list. Each needs its own `id`, a `text` and one of these:
+
+| Part | Meaning |
+|---|---|
+| `visit` | A zone to go to. |
+| `find` | A task item to find. |
+| `handOver` | An item to hand in. `count` is how many, and `"foundInRaid": true` only takes those found in raid. |
+| `plant` | An item to leave at a `zone`. `seconds` is how long it takes, 10 if you leave it out, and `count` how many. |
+| `destroy` | Something to shoot, by its zone. |
+| `kill` | `any`, `pmc`, `scav`, `blackDivision` or `anyButBlackDivision`. `count` is how many, `"map": ["bigmap"]` where, `"hours": [22, 8]` between which hours of the raid, and `wearing` a list of items of which you need to wear one. |
+| `extract` | An exit to get out by, or a list of which any will do. `map` works here too. |
+| `transit` | A transit to another map to use. |
+| `flare` | A zone to fire a flare at. |
+| `read` | An item to read. |
+| `variable` | Something a dialogue of the game sets, by its ID. |
+| `finishTask` | Another task to finish. |
+
+`find`, `handOver` and `plant` also take a list of items of which any will do, or `"pmcDogtags"` for the dogtags of all PMCs. These work with all of them:
+
+- `optionalFor` makes it an optional part of another objective, by that one's `id`.
+- `after` is a list of objectives that have to be done before this one shows up.
+- `"oneRaid": true` starts it over if the raid ends before the whole task's one-raid objectives are done. A transit doesn't end a raid.
+
+Zones, exits and transits have to be on the game's maps already.
+
+**Offers.** `"unlocks": [ { "traderId": "5935c25fb3acc3127c3d8cd9", "item": "689b3fffa1295e322207a677", "level": 1 } ]` keeps an offer the trader already has closed until the task is finished. With a `cost` it's a new offer, written like the ones in `trader_offers`, and `limit` is how many you can buy until he restocks. Only characters who can get the task are affected.
+
+**Lightkeeper and the BTR Driver** give their rewards in the raid, straight into the backpack, and a task can't be finished without room for them. If one of their tasks has `instantComplete` and is only finished after the raid, the character gets the experience but not the items, so give those only experience.
+
+**Texts and translations.** The texts of a season can also be in `translations/name of the season file/language.json`, like `translations/Kord Breach/en.json`. They're used before the ones in the season file, an empty one counts as missing, and what a language doesn't have is shown in English. The game's two seasons have a file for each of its languages, and the names of the languages are at the top of `Kord Breach/en.json`. A line is the ID of a task or modifier with what it is, or only the ID for an objective. `"ID mail"` is a modifier's letter, and `"season description"` the line on the season's tile:
+
+`{ "6a4f5b7a5bf30a99be02698c description": "...", "6a4f5b7a5bf30a99be02698c finishMessage": "...", "6a4f536ffbc8e969860a978a": "..." }`
+
+`translations/Seasonal Character` has the mod's own buttons, messages and letters, by their English text. For other words in English, make an `en.json` there with the lines you want to change.
 
 ## Effects that need code
 

@@ -70,7 +70,7 @@ internal static class Lockpicking
             }
             _giveUpAt = Time.time + _seconds + 1;
             AssemblyCSharpArgumentExtensions.Plant(player.CurrentManagedState, true, true, _seconds, End);
-            owner.ShowObjectivesPanel("Lockpicking {0:F1}", _seconds);
+            owner.ShowObjectivesPanel(Words.Say("Lockpicking {0:F1}"), _seconds);
         });
     }
 
@@ -144,7 +144,7 @@ internal static class LockpickPatch
             __result.Actions ??= new Il2CppSystem.Collections.Generic.List<InteractionAction>();
             __result.Actions.Insert(0, new InteractionAction
             {
-                Name = "Pick the lock",
+                Name = Words.Say("Pick the lock"),
                 Action = (Action)(() => Lockpicking.Start(owner, door, MoreEffects.Number(settings, "seconds", 2))),
             });
             __result.Error = null;

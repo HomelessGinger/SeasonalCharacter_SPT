@@ -16,6 +16,10 @@ public sealed class SeasonFile(string name, JsonObject root)
     public string Season => root["season"]?.GetValue<string>() ?? Path.GetFileNameWithoutExtension(name);
     public string SeasonId => SeasonChoice.IdOf(Season);
 
+    /// <summary>What it says about the season, if that's text.</summary>
+    public string? Description => root["description"] is JsonValue value && value.TryGetValue<string>(out var text) ? text : null;
+    public string DescriptionKey => $"{SeasonId} description";
+
     /// <summary>Whether it holds one of the game's own seasons.</summary>
     public bool IsBuiltIn => Flag("builtIn") == true;
 

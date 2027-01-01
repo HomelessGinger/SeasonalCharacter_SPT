@@ -26,6 +26,7 @@ internal sealed class SeasonSwitch(HashSet<string> had, HashSet<string> hadSeaso
             var isOff = IsIn(versions, others) || (IsIn(versions, hadSeasons) && !had.Overlaps(versions));
             if (!isOff || Choice.Now.Requires(id)) Pick(id);
         }
+        Links.Clean(picked);
     }
 
     /// <summary>The season's modifiers go, or change to the version of a season that stays.</summary>
@@ -42,6 +43,7 @@ internal sealed class SeasonSwitch(HashSet<string> had, HashSet<string> hadSeaso
             var other = Choice.Now.Current(id);
             if (other != id && (had.Contains(other) || !ServerInfo.AtStartOnly.Contains(other))) Pick(other);
         }
+        Links.Clean(picked);
         return null;
     }
 

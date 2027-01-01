@@ -12,11 +12,12 @@ namespace SeasonalCharacter.Server;
 /// </summary>
 [Injectable(InjectionType.Singleton)]
 public sealed class SeasonFiles(
-    SeasonData data, SeasonFolder folder, ModifierIds ids, SeasonReader reader, SeasonLinks links, SeasonMail mail, SeasonTexts texts)
+    SeasonData data, SeasonFolder folder, ModifierIds ids, SeasonReader reader, SeasonLinks links, SeasonMail mail, SeasonTexts texts,
+    ModTexts modTexts)
 {
     /// <summary>Effects done by this mod's own code. They don't need to be listed under "codeEffects".</summary>
     public static readonly string[] Own =
-        [MapSpawns.Extra, MapSpawns.Set, MapSpawns.Swap, Shortage.Id, Trades.Id, BotLoot.Id, Market.Id, .. MoreEffects.All];
+        [MapSpawns.Extra, MapSpawns.Set, MapSpawns.Swap, Shortage.Id, Trades.Id, BotLoot.Id, Market.Id, SeasonTasks.Switch, .. MoreEffects.All];
 
     /// <summary>One kind of effect, straight from the files, for what has to happen before Load. Mistakes are skipped here, since Load reports them.</summary>
     public List<(string Modifier, JsonObject Effect)> Early(string effectId)
@@ -60,6 +61,7 @@ public sealed class SeasonFiles(
             catch (Exception e) { folder.ReportSkipped(file.Name, e); }
         }
         links.Connect(english);
+        modTexts.Load();
         texts.AddToGame(english);
     }
 

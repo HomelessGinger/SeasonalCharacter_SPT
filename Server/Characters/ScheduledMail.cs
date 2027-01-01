@@ -12,7 +12,8 @@ namespace SeasonalCharacter.Server;
 
 /// <summary>scheduled_mail: letters with items, once or again and again.</summary>
 [Injectable(InjectionType.Singleton)]
-public sealed class ScheduledMail(SeasonData data, SaveServer saves, TemplateTable templates, MailSendService mail, TimeUtil time, WholeItems whole)
+public sealed class ScheduledMail(SeasonData data, SaveServer saves, TemplateTable templates, MailSendService mail, TimeUtil time, WholeItems whole,
+    ModTexts texts)
 {
     public const string Id = "scheduled_mail";
 
@@ -49,7 +50,8 @@ public sealed class ScheduledMail(SeasonData data, SaveServer saves, TemplateTab
             if (lastSent > 0 && (letter.Once || now - lastSent < period)) continue;
 
             notes[key] = now;
-            mail.SendSystemMessageToPlayer(sessionId, letter.Text, Attachments(letter), letter.Once ? 12 * Month : Month);
+            var text = letter.TextKey is { } textKey ? texts.For(sessionId).Find(textKey) : null;
+            mail.SendSystemMessageToPlayer(sessionId, text ?? letter.Text, Attachments(letter), letter.Once ? 12 * Month : Month);
         }
     }
 

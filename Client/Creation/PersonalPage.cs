@@ -56,7 +56,7 @@ internal static class PersonalPagePatch
             if (!empty) return;
             text = AddEmptyText(page);
         }
-        text.text = "There are no modifiers to choose from. Continue without any, or go back and choose a season.";
+        text.text = Words.Say("There are no modifiers to choose from. Continue without any, or go back and choose a season.");
         text.gameObject.SetActive(empty);
     }
 

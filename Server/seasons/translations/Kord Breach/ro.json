@@ -1,0 +1,294 @@
+{
+  // The tasks and modifiers of Kord Breach in Romanian. Machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Fără asigurare",
+  "69c41a19cd28c936320a7523 description": "• Nu poți asigura obiecte înainte de raid",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Meșter",
+  "69c41a86383fc5c9ad03f3d5 description": "• Timpul de producere a obiectelor scade cu 50%\n• Abilitatea Artizanat începe de la nivelul 51",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "PMC-uri experimentate",
+  "69c41adf883efd5e3b09ccae description": "• Personajul tău câștigă cu 25% mai multă experiență",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Criză de armuri",
+  "69ce5d9296f3b267fa08f137 description": "• Comercianții din tot Tarkovul se confruntă cu o criză de armuri",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• În anumite locații poți întâlni agenți Black Division",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Misiunile Kord Breach",
+  "3341473f14047c8323e617a0 description": "• Misiunile sezonului sunt disponibile, începând cu Uninvited Guests - Part 1 de la Prapor\n• Necesită Black Division",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Refugiu fără FiR",
+  "69ce5eb3e4b79de94a0d78c8 description": "• Zonele refugiului nu necesită statutul Găsit în raid",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofilie",
+  "69c3cd003ffdba4e68086bd7 description": "• Șansa de sângerare crește cu 25%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporoză",
+  "69c3cddcfb79911cf20022d6 description": "• Șansa de fracturare a membrelor crește cu 25%\n• Căderile de la înălțime provoacă daune cu 20% mai mari",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Asta a durut!",
+  "69c3d036042c81ad9209eeae description": "• Trusele medicale consumă cu 25% mai multe resurse",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Incompetent",
+  "69c3d21749d7d7c520026425 description": "• Toate abilitățile personajului cresc cu 25% mai lent (cu excepția abilității Puști cu zăvor)\n• Toate abilitățile personajului pot fi crescute doar până la nivelul 30 (cu excepția abilității Artizanat)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipsie",
+  "69c3d2acfe3c5632e4045fe8 description": "• Hidratarea se consumă cu 15% mai repede",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Sindromul oboselii cronice",
+  "69c3d35feaf97663fb0bb367 description": "• Energia se consumă cu 20% mai repede",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Lipsă de personalitate",
+  "69c3d43030f896ebef0ed357 description": "• Abilitatea Carismă nu poate fi crescută\n• Toate obiectele comercianților costă cu 20% mai mult",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• După ce primești efectul Rană Tratată, acesta nu mai poate fi înlăturat până la sfârșitul raidului",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alergic",
+  "69c3d6a9af28f094100fe128 description": "• Devii alergic la 3 obiecte aleatorii din categoria Provizii sau Medicamente",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Fără Piață",
+  "69c3da8fc0e4deb02605f3c9 description": "• Comerțul cu alți jucători în Piață este dezactivat",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maratonist",
+  "69c3e8d8af28f094100fe130 description": "• Rezistența brațelor și a picioarelor se consumă cu 20% mai lent",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Crescut în tufișuri",
+  "69c405a9d7a7b2ca660e0c56 description": "• La mersul prin vegetație, zgomotul și încetinirea sunt cu 75% mai mici",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Ora de suc",
+  "69c406731d8aec4a2b0551bd description": "• Dacă bei un suc, primești efectul Analgezic timp de 60 de secunde",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Taxă de protecție",
+  "69c40cb782362c4aff041510 description": "• O dată pe săptămână, unii Scavi îți plătesc bani de protecție",
+  "69c40cb782362c4aff041510 mail": "Niște Scavi din zonă au lăsat asta pentru tine. Zic că e pentru menținerea păcii.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Trăgătorul din Tarkov",
+  "69c40e131f8903ce7a06984c description": "• Viteza de progres a abilității Puști cu zăvor crește cu 100%\n• Abilitatea Puști cu zăvor începe de la nivelul 25",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Dietă",
+  "69c40f9f9b5263783d0fe51d description": "• Toate proviziile consumă cu 50% mai puține resurse",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofilie",
+  "69c4116a383fc5c9ad03f3d1 description": "• Șansa de sângerare scade cu 25%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hipodipsie",
+  "69c411d8883efd5e3b09ccab description": "• Hidratarea se consumă cu 20% mai lent",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifagie",
+  "69c412519b5263783d0fe520 description": "• Energia se consumă cu 20% mai lent",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Oase tari",
+  "69c41632d7a7b2ca660e0c59 description": "• Șansa de fracturare a membrelor scade cu 25%\n• Căderile de la înălțime provoacă daune cu 20% mai mici",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Al treilea picior",
+  "69ce62886e199f4bbe0ab19b description": "• Viteza de mișcare scade cu 1%\n• Cumpărăturile de la Therapist sunt cu 5% mai ieftine",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protocolul Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Primești imediat Caseta de valori Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protocolul Kappa: caseta ta de valori este atașată. N-o pierde.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Copil-minune",
+  "6a578102e7737aa469066518 description": "• Experiența câștigată pentru abilități crește cu 30%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Norocos",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Ghinionist",
+  "6a578ac032cea863f505beed description": "• Ghinionul tău poate avea uneori consecințe grave",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Epuizare",
+  "69c3ce913ffdba4e68086bdb description": "• Rezistența brațelor și a picioarelor se recuperează cu 20% mai lent\n• Rezistența brațelor și a picioarelor scade cu 10",
+  // Safecracker
+  "69c405332f253132020be099 name": "Spărgător de seifuri",
+  "69c405332f253132020be099 description": "• Cheile mecanice au o șansă de 25% să nu piardă din durabilitate la folosire",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Nostalgia marinarului",
+  "69c40ae21d8aec4a2b0551c2 description": "• Dacă mănânci pește la conservă, primești efectul Regenerarea sănătății (+2) timp de 30 de secunde",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Tinerețe",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Energia se consumă cu 20% mai lent\n• Rezistența brațelor și a picioarelor crește cu 10",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Hercule",
+  "69c410831f8903ce7a06984f description": "• Abilitățile Putere și Anduranță încep de la nivelul 15",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Sprinter",
+  "69c41111cd28c936320a7520 description": "• Viteza de alergare crește cu 5%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Mediocru",
+  "69ce64064e0a1c7ca20781d3 description": "• Toate abilitățile personajului sunt setate la nivelul 25, dar nu mai pot fi crescute (cu excepția abilității Artizanat)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Outsider",
+  "6a578b8c5372fb646802e5fa description": "• Ai început sezonul mai târziu decât toți ceilalți, dar e prea devreme să fii scos din calcul.\n• +4 puncte suplimentare pentru modificatori.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Casetă de valori stricată",
+  "69c3da13eaf97663fb0bb36d description": "• În caseta de valori poți pune doar bani, chei, plăcuțe de identificare, echipament special, anumite containere și documente Battle Pass",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Puncte gratuite",
+  "8ed9fdc437c1844129fcff30 description": "• Trișare: oferă 10000 de puncte și nimic altceva",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "A, tu ești. Mă bucur să văd că mai trăiești... Cineva îmi omoară oamenii, echipe întregi odată, înțelegi? Dispar pur și simplu de pe radar. Și nimeni n-a cerut nimic în schimb! O să-i găsesc eu pe nenorociții vinovați, nu încape îndoială. Dar acum am afaceri care nu suportă amânare. Mă poți ajuta? Cel mai urgent e un echipament tehnic care trebuia să ajungă de pe coastă la un client din nord. Planul era ca băieții mei să-l ia de la un om de legătură din port și să-l predea șoferului BTR-ului. Dar n-am mai auzit nimic de ei! Poți să-mi cauți oamenii sau măcar pachetul? Bănuiesc că au fost loviți undeva de-a lungul țărmului, așa că de acolo ar trebui să începi căutările.",
+  "6a4f528221e50974ab006f6f finishMessage": "Mersi că ai dus treaba la capăt. Clientul tot aștepta echipamentul ăla. Acum putem trece la partea a doua a acestei încurcături, să aflăm cine îmi vânează băieții.",
+  "6a4f536ffbc8e969860a978a": "Găsește Case with military equipment pe Litoral",
+  "43384ffe92152c7b498be62e": "Verifică baraca de lângă turnul Sordi de pe Litoral",
+  "807bed5ed66e720e558e2701": "Verifică al doilea nivel al stației meteo de pe Litoral",
+  "d700eb38581b05048f9afceb": "Verifică hidrocentrala de pe Litoral",
+  "b15d5ea68b9bec9b2a795ef6": "Du Case with military equipment la BTR Driver",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Tinere. Sunt sigură că ai auzit că o echipă de specialiști dintr-un PMC necunoscut a început să opereze în Tarkov. Conform informațiilor mele, nu sunt afiliați niciunei facțiuni locale, ceea ce îi face potențial utili. Aș dori să iau legătura cu ei într-o anumită chestiune. Nu pot dezvălui detaliile și nici nu-ți voi cere să negociezi. Tot ce am nevoie este să livrezi o scrisoare cu propunerea mea. Lasă scrisoarea la recepția de la nivelul al doilea al sediului TerraGroup. Încearcă să nu atragi atenția. Sub nicio formă să nu folosești rachete de semnalizare și să nu te intersectezi cu șoferul lui Bișnițar! Cel mai bine ar fi să pleci prin pasajul subteran de sub clădirea înaltă din apropiere sau prin fostul punct de control Emercom. Și, firește, conținutul scrisorii este confidențial. Voi ști dacă încerci s-o deschizi.",
+  "6a4f83001b7350af050b2e1f finishMessage": "Ai lăsat scrisoarea la locul potrivit, corect? Încă nu m-a contactat nimeni... Dar asta nu mai e grija ta. Iată-ți recompensa.",
+  "e11c872b9d943ead62ce13d4": "Ascunde scrisoarea Doctoriței la recepția de la nivelul al doilea al biroului TerraGroup din Ground Zero (într-un singur raid)",
+  "33b5da213c796b5334f98eab": "Extrage-te din locație prin ieșirea Scări Subsol Nakatani sau Punct de control Emercom (într-un singur raid)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "Prapor te-a pus deja la curent. S-au auzit multe focuri de armă dinspre țărm, așa că nu mi-aș face speranțe că băieții lui au scăpat. Te aștept cu lada aia. E o livrare importantă!",
+  "6a4f53f6be2cd3a87c0b708d finishMessage": "Mersi pentru ajutor. Dacă nu erai tu, și acum aș fi încercat s-o dreg cu clientul...",
+  "6a4f54977f8bf26ebdf5efd0": "Obține și predă Case with military equipment",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Bun, e timpul să strângem niște informații despre muiștii ăștia. Tu nu te-ai lovit de ei pe teren, nu? Ah, las-o baltă. Oricum n-ai avea mare lucru să-mi spui. Ce știu e că nu sunt nici BEAR, nici USEC, și că îi interesează mai ales obiectivele TerraGroup. Dar trebuie să verific totul. Poți să pui sub supraveghere rutele pe care le folosesc probabil tipii ăștia? Din câte am auzit, evită zonele deschise, așa că du-te mai întâi în oraș. Acolo ai mai multe șanse să găsești ceva. Și verifică și țărmul. Nenorociții ăia au reușit cumva să-mi prindă echipa într-o ambuscadă acolo...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "Ai ales locuri bune? Ei, să sperăm că mușcă cineva momeala. Încă o echipă de-a mea din oraș tocmai a amuțit, așa că le-am ordonat tuturor celorlalți să stea la cutie deocamdată. Acum nu putem decât să așteptăm și să vedem ce prind camerele tale.",
+  "9701faf1cae457c0831ac231": "Instalează o cameră WI-FI în Uralul de lângă hidrocentrala de pe Litoral",
+  "3f957c309e835aced460c597": "Instalează o cameră WI-FI în excavatorul de la pârâul de lângă baza contrabandiștilor de pe Litoral",
+  "bcee43762846c3c9313c161a": "Instalează o cameră WI-FI în cabina camionului de marfă de lângă calea Mira din Ground Zero",
+  "2e9c4cbd357ef2a577373b10": "Instalează o cameră WI-FI în autobuzul galben din tunelul subteran din Ground Zero",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "În sfârșit, o veste bună, futu-i! Labagiii ăia au apărut pe vreo două camere din oraș. Toată echipa îmbrăcată în negru, echipament care sigur nu e rusesc, dar nici a dotare USEC nu arată. Asta înseamnă că cineva i-a trecut granița, și în mod sigur n-au venit aici cu intenții prietenoase, la dracu'. Trebuie să ripostăm înainte să ne taie toate rutele. Poți să-mi aduci ceva din echipamentul lor? Am un amic care se pricepe la chestii de-astea. Poate ne spune el cu cine urmează să intrăm în război. Am nevoie de vestele lor antiglonț sau de vestele tactice.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Excelentă treabă. Nu cred că altcineva în afară de tine ar fi putut doborî acum asemenea luptători. Cu cât aflăm mai repede unde sunt antrenați soldați ca ăștia și ce nenorocit s-a hotărât să-i trimită în Tarkov, cu atât mai bine... Oricine s-ar afla în spatele poveștii ăsteia are resurse din plin și ambiții și mai mari.",
+  "2d440023af8086eaf7206d6e": "Predă orice veste port-plăci Black Division",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "N-ai mai umblat după alți tipi de-ăia în negru, nu? Suntem în căcat până-n gât... Imediat ce le-am predat echipamentul, am primit un telefon. De la cei mai de sus. Mi-au zis să nu mă bag, să nu intru în luptă cu unitatea aia și să desființez toate punctele de observație. Și pentru oamenii pe care i-am pierdut cine răspunde, ai? Ia zi-mi tu, șobolanii ăia din spatele frontului o să vină să le ia locul morților? Dar n-am ce pula mea să fac. Dacă mai săpăm, o să fie consecințe. Mi-au dat-o de înțeles cât se poate de clar. Pot să mă radă de pe fața pământului cu tot ce am construit, iar pe tine te mestecă așa, în treacăt. Să nu te îndoiești nicio clipă de asta. Deci camerele trebuie date jos. Te descurci?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "A ieșit un mare rahat din asta, dar asta e. Stai la cutie și rămâi în viață. Cu musafirii ăștia prin preajmă, Tarkovul tocmai a devenit mult mai periculos.",
+  "2cc00f0e2608d1376c4da18c": "Recuperează camera WI-FI din Uralul de lângă hidrocentrala de pe Litoral",
+  "41a3c9245c20c115c5f97930": "Predă camera",
+  "597820c48cd85c65eb5801d8": "Recuperează camera WI-FI din excavatorul de la pârâul de lângă baza contrabandiștilor de pe Litoral",
+  "a941ca3d691f19b368fe1ff7": "Predă camera",
+  "e6e92d21587a2029cfae1e2c": "Recuperează camera WI-FI din cabina camionului de marfă de lângă calea Mira din Ground Zero",
+  "a26b040febcd3dbb08a2fbb2": "Predă camera",
+  "0970c1d42ad446ba3262f52d": "Recuperează camera WI-FI din autobuzul galben din tunelul subteran din Ground Zero",
+  "73ed6fc3ac62ebf0e60bd1ba": "Predă camera",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "Salutare, frate! Nici nu te mai întreb dacă ai dat peste „musafirii” ăia în uniforme negre. M-am gândit eu că n-ai venit aici din întâmplare. Știai că o să am ceva de lucru pentru tine în privința asta, nu? După fiecare mostră care a ajuns la mine, e clar că tipii ăștia sunt profesioniști adevărați. Așa că nu mă mir că m-au năpădit cererile de echipament cu aceleași caracteristici sau măcar cu același camuflaj... Aș fi prost să las să-mi scape o asemenea ocazie. Îmi trebuie un inventar complet cu tot ce poartă. Odată ce-l am, pot să-mi fac propriile variante sau poate chiar o copie exactă a întregului lor echipament. Și nu-ți face griji, tu o să fii primul care pune mâna pe el! Doar să nu mă dezamăgești, bine?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "Ei, așa da! E cam ciudat totuși că lipsesc plăcile de blindaj... dar ăsta-i doar un detaliu. Important e că mi-ai adus tot ce aveam nevoie. Mersi! Acum e rândul meu să mă apuc de treabă. Mai treci pe aici mai târziu și o să am ceva nou pentru tine.",
+  "e534660821534451853aebb2": "Predă articol găsit în raid: First Spear Siege-R Optimized M.A.S.S. Plate Carrier (Black Division)",
+  "ce00911289ec8df9089e8ca4": "Predă articol găsit în raid: Spiritus Systems LV-119 Plate Carrier (Black Division V2)",
+  "746a15b17a648b33b001fd52": "Predă articol găsit în raid: Ferro Concepts FCPC V5 Plate Carrier (Black Division)",
+  "6aa3298a1eb459458d3a6146": "Predă articol găsit în raid: Spiritus Systems LV-119 Plate Carrier (Black Division V1)",
+  "bc4c612bb38b06f356062ea4": "Predă articol găsit în raid: Tasmanian Tiger Modular Pack 45 Plus (MultiCam Black)",
+  "0d6a133957c64933c0a37b02": "Predă articol găsit în raid: Mystery Ranch 2 Day Assault Pack (Black)",
+  "bcd585f6a4836f5fb909cf38": "Predă articol găsit în raid: Mystery Ranch NICE Frame Load Sling",
+  "e60d28d93dbdd9295d743ffc": "Predă articol găsit în raid: Avon M53A1 gas mask",
+  "36d35905b8ff8bbda1fffd41": "Predă articol găsit în raid: Gentex Ops-Core SOTR respirator",
+  "383f1df1b09f18b7f2e9e68e": "Predă articol găsit în raid: Gatorz Specter MILSPEC ballistic glasses",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Sunt sigur că ai auzit deja de noul jucător din micul conflict din Tarkov. N-aș oferi o asemenea treabă oricui, dar unitatea asta mi-a atras atenția și vreau informații direct de la sursă. Aici intervii tu. Până acum, oamenii mei n-au reușit să intercepteze niciunul dintre luptătorii ăștia. Parcă sunt mereu în poziția mai bună și nu-i poți lua niciodată prin surprindere... Ceea ce înseamnă că riscurile vor fi pentru tine mai mari ca de obicei. Dar vreau să știu mai multe despre obiectivele și planurile lor și, spre deosebire de Prapor, mie nu-mi poate spune nimeni să mă dau la o parte. Primul lucru de care avem nevoie e să le ascultăm comunicațiile. Pentru asta îmi trebuie chei de criptare proaspete, pe care liderii de echipă le poartă la ei. Crezi că poți să faci rost de ele?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "De când le cari după tine? Expiră în curând. Dă-le încoace. Te chem când mai strâng informații.",
+  "622bbb73975c1f929ffe0461": "Obține Black Division encryption keys",
+  "bf0f91f318d9dfec67f4430e": "Predă articolul găsit",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "Codurile tale s-au dovedit utile, așa că ți-ai câștigat o mică recompensă. Operatorii lor radio au prins destul de repede semnalul neautorizat și au intrat în tăcere radio. Totuși, măcar acum avem de la ce porni. Unitatea aia desfășoară mai multe operațiuni pe zi. Toate cele pe care le-am interceptat aveau legătură cu scoaterea de documente și materiale TerraGroup. Au mai discutat și despre distrugerea a vreo două obiective de care nici nu știam că există. Pe de altă parte, poate că descoperiseră deja interceptarea și ne vindeau căcaturi. Oricum ar fi, acum am nevoie de o mostră din materialele pe care încearcă să le scoată din oraș. Trebuie să ne dăm seama dacă merită măcar să cheltuim resurse pe datele astea. Adu-mi ceva valoros și n-o să fii dezamăgit de recompensă.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Deci în genți de-astea cară ei documentele secrete? Se pare că scot atâta material, încât nici containerele securizate nu mai ajung. Sau poate își zic că gențile astea le dau șanse mai bune să strecoare o parte din date peste graniță. Pula mea dacă știu. Nu dispărea. O să mai fie destulă treabă pentru tine.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Găsește Briefcase with documents într-un raid",
+  "196db518c2a763fcf0be5674": "Predă articolul găsit",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Mi-au plăcut documentele pe care mi le-ai adus. Dar pe mediile de stocare digitale vor fi mult mai multe informații, iar alea sigur sunt evacuate odată cu mapele alea mici. S-ar putea să fie chiar marcate sau sigilate cumva. Deocamdată nu sunt dispus să-mi risc propriii oameni, așa că treaba asta e a ta. Nu cred că ai mari șanse să le găsești taberele, deci planul rămâne același: interceptează-i în zonele pe care le știi deja și speră la o captură bună. Adu-mi fiecare hard disk cu date pe care îl găsești. Întrebări?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "Ajunge pentru moment. Te face să te întrebi dacă mai rămâne ceva în obiectivele alea TerraGroup după ce termină operatorii ăștia de prădat. La atâtea date, e evident că aveau deja informații detaliate despre fiecare obiectiv TerraGroup: locații, coduri de acces și tot restul. Lucruri pe care nici măcar eu nu le am. Iar zvonurile alea despre obiective necunoscute prin regiune? Până la urmă nu-s căcaturi.",
+  "dc0650d0b2509bcdcfbae996": "Obține 14-4 KORD SSD",
+  "acce49e5f6c8740328a5d758": "Predă informațiile găsite",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "E timpul pentru ceva serios. Am reușit să localizez unul dintre obiectivele de care nu știe nimeni în afară de operatorii ăștia. Și, dacă socotesc eu bine, nici ei n-au ajuns încă acolo. Îmi trimit propriii oameni la obiectivul ăla. Doar n-ai crezut că te las să intri în operațiunea mea, nu? Stai liniștit, am totuși o treabă pentru tine. Accept-o și n-o să regreți. Ca băieții mei să intre și să iasă curat, trebuie să le distragem atenția operatorilor și să stârnim puțin haos. Bănuiesc că ai strâns până acum destul din echipamentul lor? Folosește-l ca să le dai operațiunea peste cap.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Exact de asta aveam nevoie. Oamenii mei sunt deja pe drum, dar ți-am pus partea deoparte din timp, așa că du-te și ridic-o. Încă ceva. Băieții mei ar putea avea nevoie de cineva care să le păzească spatele, așa că ai face bine să ții legătura.",
+  "f8e9707d2ac1adeb9fe83707": "Ucide operatori Black Division în timp ce porți o vestă port-plăci Black Division",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "Bine că n-ai dispărut. Chiar și cu ajutorul tău, i-au reperat cumva pe oamenii mei. Au fost uciși până la unul la întoarcere, în timp ce traversau o porțiune din traseu prin centrul orașului. Dar înainte să se întâmple asta, echipa mea a raportat că a găsit un laptop ranforsat, protejat de măsuri de securitate foarte serioase. În caz de atac, băieții mei trebuiau să-l ascundă într-una dintre ascunzătorile de acolo, din centru. N-am niciun motiv să mă îndoiesc de ei, așa că aparatul ar trebui să fie tot acolo. Verifică ascunzătorile, găsește laptopul și adu-mi-l. Orice ar fi stocat într-un obiectiv TerraGroup sigilat ca ăla va valora foarte mult, chiar dacă nu direct.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "N-ai văzut cadavrele oamenilor mei lângă ascunzători? Atunci au reușit să-i atragă pe operatori de acolo înainte să cadă. E bine. Nu sunt vreun șmecheraș de doi bani. Când bat palma, mă țin de cuvânt. Recompensa te așteaptă deja. Du-te și ridic-o.",
+  "6a4f64f1ca96a0831f08433a failMessage": "Bine că nu mă încred în străini. Ai avut o șansă rară să lucrezi cu mine și ai irosit-o pentru niște căcaturi naive cu care te-a îmbrobodit Mecanicul. Trebuia să mă aștept la asta. Dispari, mercenarule.",
+  "b90d51bef00228bca2339d1a": "Găsește laptopul în ascunzătoarea lui Amanet de pe Străzile din Tarkov",
+  "0a8398bd9116a29b5e1e703d": "Predă articolul găsit",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Salut. Știu că în ultima vreme lucrezi cu Amanet. N-am de gând să-ți țin predici despre riscurile de a face afaceri cu el, dar trebuie să-ți spun ceva. Cumva, a reușit să localizeze obiective TerraGroup care n-au fost menționate niciodată nicăieri, iar acum scoate din ele materiale și echipamente. Gândește-te ce poate fi ascuns în asemenea locuri, dacă până și experimentele pe oameni și virușii mortali au fost mai ușor de descoperit decât obiectivele astea secrete. Lui Amanet nu-i mai pasă de mult de lumea de afară și, sincer, nici eu nu prea mai simt că fac parte din ea. Dar asta nu înseamnă că aruncăm bunul-simț pe fereastră. Să pui asemenea materiale în mâinile cuiva care le-ar vinde oricui e dispus să plătească este un risc enorm. Dacă vrei, citește mai întâi tu documentele astea. Îți dau cheile ca să încerci să spargi criptarea. Sper că vei face alegerea corectă și îmi vei aduce mie laptopul.",
+  "6a4f658002d214b87f065c47 finishMessage": "Mă bucur că ești de partea mea. O vreme am crezut că chiar o să-i vinzi datele lui Amanet. Sincer, nu m-ar fi surprins, având în vedere direcția în care merge lumea asta... Dar oameni ca tine îmi dau speranța că poate mai reușim să reparăm ceva din toate astea fără să ne omorâm între noi.",
+  "6a4f658002d214b87f065c47 failMessage": "Nu cred că ai făcut alegerea asta în cunoștință de cauză. Poate te-ai grăbit sau poate ai subestimat consecințele. Acum nu putem decât să sperăm că obiectivul ăla și datele din el au fost secretizate din alte motive decât cât de periculoase sau importante sunt. Deși, sincer să fiu, nici eu nu cred asta...",
+  "229d1a927bbc1d087b6cf9d5": "Decriptează datele de pe laptopul din obiectivul secret",
+  "40c8444efce3b3feaccd4de1": "Citește datele recuperate de pe laptopul lui Amanet",
+  "877b551afd428c25d30b94ba": "Predă laptopul",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Salut. Nu mai pot ignora asta. Am vorbit nu demult despre materialele pe care Black Division le scoate din Tarkov. Atunci ai luat deja o decizie, dar îți cer încă o dată ajutorul. Conform informațiilor mele, operatorii ăștia au alungat toate celelalte forțe din laboratorul TerraGroup, iar acum se întorc acolo în mod regulat. Poate caută ceva sau poate golesc locul cu totul. Oricum ar fi, pentru noi nu e decât un risc. Dacă singurul motiv pentru care orașul n-a fost încă făcut una cu pământul e o banală mapă gri cu o formulă chimică înăuntru? Aș prefera să nu testez teoria asta pe pielea mea. Trebuie să curățăm obiectivul sau măcar să încetinim operațiunea Black Division. O să-ți pun la dispoziție toate resursele pe care le pot obține, dar am nevoie să te implici direct.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Nu știu cât de mult am schimbat raportul general de forțe. În orice caz, nu e momentul să lăsăm garda jos. O să fac tot posibilul să aflu mai multe despre cum le sunt coordonate forțele. Te anunț imediat ce găsesc o pistă promițătoare.",
+  "40180d6f502dd8d90f687a9d": "Ucide operatori Black Division în The Lab",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Hai, ia loc, n-are rost să stai în picioare... Nu te-ai întâlnit în drum încoace cu soldații ăia îmbrăcați în negru, nu? Bine. Partisan a dat nu demult peste ei în timp ce se retrăgea și abia a scăpat cu viață. Trebuie făcut ceva cu ei, altfel o să se termine prost. Și nu vorbesc de jafuri, cum fac Scavii. Asta e o amenințare mult mai serioasă. Soldații ăia sunt mai periculoși decât oricine am avut de-a face până acum. Tocmai de aceea ar fi o greșeală să-i înfruntăm față în față. Nu degeaba vânătorii pun capcane în loc să se arunce la lupi cu cuțitul. Soldații ăștia tot scotocesc în jurul stațiunii noastre balneare. Acolo îi lovim. Vreau să plasezi încărcături de TNT la fiecare intrare pe teren. Partisan va lua poziție în pădurea din apropiere și va termina grupul după ce exploziile își vor fi făcut treaba.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "Cred că am auzit și eu vreo două dintre exploziile alea. Se pare că Partisan și-a încheiat socotelile cu cei care l-au atacat data trecută. Trebuie să-ți cunoști dușmanul și trebuie să-ți cunoști propriile limite. De data asta a mers, dar nu se termină aici. Așa că ai grijă de tine și nu căuta necazul cu lumânarea.",
+  "313fd1ce1f0b5a2f57b83810": "Plasează o cărămidă TNT TP-200 la spărtura din gardul de vest al Stațiunii Balneare de pe Litoral",
+  "e3b1f2de749b1faa0cf54833": "Plasează o cărămidă TNT TP-200 la spărtura din gardul de nord al Stațiunii Balneare de pe Litoral",
+  "e665588f840c29b786b9a306": "Plasează o cărămidă TNT TP-200 la spărtura din gardul de est al Stațiunii Balneare de pe Litoral",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Înapoi la operațiunea noastră. Am localizat sursele transmisiunilor radio. Punctele alea de semnal nu existau înainte, iar amplasarea lor sugerează că cineva a construit o întreagă rețea de stații releu ca să asigure acoperire completă pe o suprafață mare. N-am văzut releele astea cu ochii mei, dar sunt convins că fac parte din infrastructura Black Division. Le folosesc ca să-și coordoneze operațiunile și ca toate echipele lor să aibă mereu imaginea completă a situației. În Tarkov, asta le dă un avantaj uriaș, unul pe care noi li-l putem lua. Mă ajuți? Verifică zonele înalte și acordă o atenție deosebită celor mai înalte structuri: antene, turnuri, coșuri de fum și altele de genul ăsta. Undeva acolo sus, Black Division și-a montat stațiile releu. Ia cu tine o lunetă și caută două stații radio montate împreună ca un singur ansamblu. Când le găsești, distruge-le.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Bună treabă, prietene. Să sperăm că asta îi încetinește, măcar pentru o vreme.",
+  "6a6005143f5f3400df29df08": "Distruge transmițătorul de pe coșul fabricii de lângă șantierul neterminat din Vamă",
+  "6a6005291934f2a1dc8149fe": "Distruge transmițătorul de pe stâlpul de înaltă tensiune din Vamă",
+  "6a600538ae3ecd4fe4cd0dc3": "Distruge transmițătorul de pe vârful muntelui din Pădure",
+  "6a60053cfb7fdb4890ce1cf6": "Distruge transmițătorul de pe turnul de telefonie mobilă din Pădure",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Cred că mi-am dat seama ce caută. Laptopurile pe care Black Division le tot adună din obiectivele TerraGroup conțin fiecare fragmente dintr-un fel de cod de acces... Ar putea fi o cheie universală sau poate o comandă folosită pentru a activa un protocol special. Tiparul devine vizibil abia după o primă decriptare și, chiar și atunci, doar pe unele laptopuri. Pur și simplu n-am timp să procesez singur destule date, așa că nu pot face asta fără ajutorul tău. Dacă vrei să afli ce urmărește de fapt Black Division, caută laptopurile care poartă sigiliul lor. Am nevoie să faci tu decriptarea inițială, adică, practic, să aplici primele câteva „chei”, înainte să preiau eu partea principală a spargerii. Îți dau instrucțiunile. Când termini, transferă datele pe orice mediu de stocare potrivit și adu-mi-l. Te plătesc pentru muncă, indiferent dacă găsim sau nu toate răspunsurile până la urmă.",
+  "6a4f7a63e41198323708563b finishMessage": "Mulțumesc că ai adus unitățile astea de stocare. Am analizat deja datele de pe mai multe laptopuri recuperate și le-am discutat cu Elektronik. M-am înșelat când am zis că e un protocol. Cred că e pur și simplu o bază de date distribuită. Dar, spre deosebire de sistemele comerciale din lumea IT, baza asta de date e construită cu totul altfel. E clar că TerraGroup a sacrificat performanța și accesibilitatea în favoarea securității pe mai multe straturi și a unui sistem extins de control al accesului. Aproape că pare că ar prefera să piardă datele pentru totdeauna decât să le lase să ajungă pe mâinile altcuiva. Așa că mă tem că n-o să am nimic interesant să-ți spun până nu apuc să sap mult mai adânc în laptopurile astea.",
+  "12632684c21f7e8c5d232e9f": "Predă datele de pe un Black Division rugged laptop",
+
+  // Price for Information (Lightkeeper)
+  "6a4f8263880234875007d5fa description": "Desigur. Nu sunt mercenari obișnuiți. Joacă un rol important în ceea ce se întâmplă acum și în ceea ce se va întâmpla mai târziu.\n\nDar nu am de gând să-ți spun mai mult decât trebuie să știi. Drumurile voastre s-au intersectat deja. Evident, vrei să influențezi ceva. Dar în felul acesta nu vei schimba nimic. Vei deveni doar încă una dintre țintele lor.\n\nÎți propun o altă înțelegere. Îndreaptă-ți greșelile cu propriile mâini și poate că îți voi împărtăși informațiile pe care le cauți.\n\nMai întâi, trebuie să curățăm o rută. Urmează drumul de pe coastă până în pădure, prin baza militară, și elimină orice amenințare potențială de pe parcurs. Dar dacă vezi Black Division, nu intra în luptă cu ei sub nicio formă.",
+  "6a4f8263880234875007d5fa finishMessage": "Chiar nu înțelegi încă sau pur și simplu refuzi să crezi ceea ce vezi? USEC a fost o unealtă a TerraGroup încă de la început. Și, ca orice unealtă, și-a pierdut valoarea odată ce și-a îndeplinit scopul. Dar, spre deosebire de ei, Black Division răspunde direct în fața celor care modelează cursul evenimentelor din lume. Și nu vorbesc despre managerii TerraGroup.\n\nObiectivele corporației din Tarkov nu mai au nevoie de protecție. Orașul necesită un instrument mai precis, care să înlăture chirurgical tot ce nu își are locul aici. Și nu te-aș sfătui să te amesteci în operațiune.",
+  "a5b9dd7702fe93d59a6ecdb5": "Folosește scurtătura dintre Litoral și Far (într-un singur raid)",
+  "daa0a73915a25ad6a5107c0b": "Folosește scurtătura dintre Far și Reserve (într-un singur raid)",
+  "d4ac418897df5e5c2ba40bce": "Folosește scurtătura dintre Reserve și Pădure (într-un singur raid)",
+  "3e752f0963c137ebc42dd735": "Elimină oricare 10 ținte, cu excepția Black Division, în timp ce îndeplinești celelalte obiective",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "Vrei să vezi imaginea de ansamblu, dar uiți că ești în continuare doar o unealtă. Ca să afli mai multe, va trebui să te ridici deasupra situației și să uiți de taberele conflictului pe care le cunoști. Ești sigur că ești pregătit pentru asta? Atunci ascultă cu atenție următoarea ta misiune. Trebuie să urmezi instrucțiunile întocmai. Mai întâi, recuperează obiectul din Containerul 14 din parcarea subterană Ultra. Pentru asta, repornește curentul la centrala electrică, apoi urcă la Burger Spot și găsește panoul ascuns din toaletă. Folosește la panou cardul marcat #11SR, apoi coboară în camera securizată TerraGroup din parcare. Se află lângă scara rulantă dinspre OLI și spărtura din peretele parcării. Înăuntru e o manetă care va deschide Containerul 14. Containerul propriu-zis se află în parcare, sub IDEA, lângă ieșirea spre centrala electrică. Caută containerul verde marcat TerraGroup. După ce ai recuperat valiza, îndreaptă-te spre centrul orașului. Mergi la restaurantul de la al treilea nivel al hotelului Pinewood. Lasă valiza pe balcon. După aceea, lansează o rachetă de semnalizare galbenă lângă tramvaiul prăbușit în subteran. Și ține minte: nu trebuie să existe martori. Desfășoară operațiunea noaptea și nu lăsa în viață pe nimeni care te-ar fi putut vedea. Când totul e gata, întoarce-te la mine.",
+  "6a4f82d2c871d92f960543c6 finishMessage": "Dacă ți-aș fi spus ce era înăuntru, n-ai fi acceptat misiunea aceasta. Dar nu-ți face griji, înăuntru nu e nici vreun virus, nici radiații.\n\nÎntr-o privință ai avut dreptate. Black Division are și alte misiuni în afară de curățarea obiectivelor. În Tarkov încă există mostre pe care cei mai apropiați concurenți ai TerraGroup ar avea nevoie de cel puțin zece ani ca să le obțină. Nu îți voi spune ce sunt sau ce fac.\n\nUnele lucruri valorează mai mult decât întregul oraș și toți cei care trăiesc în el. Oamenii pot muri, dar darurile trebuie să supraviețuiască în lumea nouă. După operațiunea Black Division din Tarkov, nu va mai rămâne nimic care să stea în calea planului.",
+  "77290e11928c2ae37676e2a9": "Ucide orice ținte între orele 20:00 și 08:00 în Intersecție (într-un singur raid)",
+  "866bf719f6365b5196afb0b3": "Găsește panoul ascuns pentru cardul de acces din toaleta Burger Spot din Intersecție (într-un singur raid)",
+  "bb79b288bb6be0e773534022": "Găsește camera securizată ascunsă a TerraGroup din Intersecție (într-un singur raid)",
+  "54bd37365a37aa668bf6ad49": "Găsește și accesează Containerul 14 din Intersecție (într-un singur raid)",
+  "08ef80dd2e1fe09de81d30db": "Ia Carbon fiber case din Containerul 14 (într-un singur raid)",
+  "14b2e6fd6c15ae04b0ecd15e": "Folosește scurtătura dintre Intersecție și Străzile din Tarkov (într-un singur raid)",
+  "7002d9c7e7322c1851882c6d": "Ucide orice ținte între orele 20:00 și 08:00 pe Străzile din Tarkov (într-un singur raid)",
+  "befcb03860765559ce0263ae": "Ascunde Carbon fiber case pe balconul restaurantului de la nivelul 3 al hotelului Pinewood de pe Străzile din Tarkov (într-un singur raid)",
+  "512a0cfeadf04665648d276a": "Lansează o rachetă de semnalizare galbenă la tramvaiul prăbușit în canalizare de pe Străzile din Tarkov (într-un singur raid)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "Vrei să vezi imaginea de ansamblu, dar uiți că ești în continuare doar o unealtă. Ca să afli mai multe, va trebui să te ridici deasupra situației și să uiți de taberele conflictului pe care le cunoști. Ești sigur că ești pregătit pentru asta? Atunci ascultă cu atenție următoarea ta misiune. Trebuie să urmezi instrucțiunile întocmai. Mai întâi, recuperează obiectul din Containerul 14 din parcarea subterană Ultra. Pentru asta, repornește curentul la centrala electrică, apoi urcă la Burger Spot și găsește panoul ascuns din toaletă. Folosește la panou cardul marcat #11SR, apoi coboară în camera securizată TerraGroup din parcare. Se află lângă scara rulantă dinspre OLI și spărtura din peretele parcării. Înăuntru e o manetă care va deschide Containerul 14. Containerul propriu-zis se află în parcare, sub IDEA, lângă ieșirea spre centrala electrică. Caută containerul verde marcat TerraGroup. După ce ai recuperat valiza, îndreaptă-te spre centrul orașului. Mergi la restaurantul de la al treilea nivel al hotelului Pinewood. Lasă valiza pe balcon. După aceea, lansează o rachetă de semnalizare galbenă lângă tramvaiul prăbușit în subteran. Și ține minte: nu trebuie să existe martori. Desfășoară operațiunea noaptea și nu lăsa în viață pe nimeni care te-ar fi putut vedea. Când totul e gata, întoarce-te la mine.",
+  "6a8d4ea68a0ba8e3c5036b95 finishMessage": "Dacă ți-aș fi spus ce era înăuntru, n-ai fi acceptat misiunea aceasta. Dar nu-ți face griji, înăuntru nu e nici vreun virus, nici radiații.\n\nÎntr-o privință ai avut dreptate. Black Division are și alte misiuni în afară de curățarea obiectivelor. În Tarkov încă există mostre pe care cei mai apropiați concurenți ai TerraGroup ar avea nevoie de cel puțin zece ani ca să le obțină. Nu îți voi spune ce sunt sau ce fac.\n\nUnele lucruri valorează mai mult decât întregul oraș și toți cei care trăiesc în el. Oamenii pot muri, dar darurile trebuie să supraviețuiască în lumea nouă. După operațiunea Black Division din Tarkov, nu va mai rămâne nimic care să stea în calea planului.",
+  "0638b515eaf091c77466060b": "Prezintă-te la Paznicul de Far",
+
+  // Historical Prospects (Lightkeeper)
+  "6a4f82e11b7350af050b2e1c description": "Ar fi mai bine să discuți asta cu Martorii. Ei sunt dispuși să facă orice ca să vadă lumea nouă.\n\nCei mai mulți nu se vor ridica niciodată sub noile reguli. Dar chiar și cele mai mici fapte și evenimente vor deveni temelia pe care se va sprijini omenirea după tranziție.\n\nProbabil că nu vei înțelege esența procesului din care ai devenit deja parte prin simplul fapt că te afli în Tarkov. Black Division are de jucat un rol special, dar nici măcar lor nu le este menită renașterea.\n\nEi vor netezi drumul, o cale pe care doar câtorva aleși le va fi îngăduit să pășească. Dacă te împotrivești inevitabilului, Black Division va veni și după tine. Ar fi mai înțelept să accepți realitatea.\n\nMartorii raportează că un grup PMC interferează cu operațiunile de noapte ale Black Division. Pune capăt acestui lucru și, ca dovadă, adu plăcuțele celor uciși la locurile de ritual.",
+  "6a4f82e11b7350af050b2e1c finishMessage": "Încerci să simplifici prea mult situația. Nu l-am cunoscut niciodată personal pe Thomas, dar înțeleg cum vede lumea. Anii de serviciu în SAS și-au spus cuvântul, iar după incidentul din cauza căruia a fost scos din serviciul activ... Nimic nu mă surprinde.\n\nÎn Black Division se ocupă de operațiuni de curățare a obiectivelor și de eliminare a țintelor și, probabil, nu și-ar găsi un rost mai bun nicăieri altundeva. Wedge a devenit, sau mai degrabă a făcut el însuși din sine, o unealtă perfect potrivită pentru sarcini anume, dar care nu mai e bună la nimic altceva.\n\nDesigur, el nu crede în renaștere sau în noua ordine care va veni după aceea. Dar istoria nu a depins niciodată de credința sau de părerile oamenilor prinși între pietrele ei de moară.",
+  "c984ee1ad51886a001e712a5": "Elimină 3 operatori PMC între orele 22:00 și 08:00 în Vamă",
+  "d6eadd47466a63949ea6910f": "Ascunde 3 plăcuțe PMC în camera marcată din Vamă",
+  "7438c8bd06323dcf6965cb2b": "Elimină 3 operatori PMC între orele 22:00 și 08:00 în Pădure",
+  "164510d8d6dbd6acdd2702f5": "Ascunde 3 plăcuțe PMC în cercul marcat din satul abandonat din Pădure",
+  "2184c8dcf015e8ba1b5b283a": "Elimină 3 operatori PMC între orele 22:00 și 08:00 pe Străzile din Tarkov",
+  "acac7fc973280b7042c80363": "Ascunde 3 plăcuțe PMC în cercul marcat din apartamentul de la nivelul al doilea din strada Nikitskaya nr. 8 de pe Străzile din Tarkov"
+}

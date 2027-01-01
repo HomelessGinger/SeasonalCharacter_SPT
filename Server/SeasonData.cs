@@ -12,6 +12,9 @@ public sealed record Mail(string Text, Dictionary<string, int> Items, bool Once)
 {
     /// <summary>The ID under which a character notes when it was sent, if that's another one. The versions of a modifier share it.</summary>
     public string? Note { get; init; }
+
+    /// <summary>Where the game has the text, which can be translated. Null for the two that don't come from a season file.</summary>
+    public string? TextKey { get; init; }
 }
 
 /// <summary>The modifiers and what the season files say about them.</summary>
@@ -55,6 +58,9 @@ public sealed class SeasonData(SeasonTable season)
     /// <summary>IDs of common modifiers with "required" in their season file: they can't be switched off.</summary>
     public HashSet<string> Required { get; } = [];
 
+    /// <summary>By ID of a common modifier: the one it can't be on without.</summary>
+    public Dictionary<string, string> Needs { get; } = [];
+
     public SeasonChoice Seasons { get; } = new();
 
     public List<SeasonalPerk> Common => season.Perks.Common ?? [];
@@ -64,6 +70,10 @@ public sealed class SeasonData(SeasonTable season)
     public string NameOf(SeasonalPerk p) => Names.GetValueOrDefault(p.Id.ToString(), p.Id.ToString());
 
     internal SeasonalPerk? Find(string? id) => All.FirstOrDefault(p => p.Id.ToString() == id);
+
+    /// <summary>Whether what this modifier needs is among these, in any season's version. Also true if it doesn't need any.</summary>
+    internal bool HasNeeded(SeasonalPerk perk, IEnumerable<SeasonalPerk> others) =>
+        Find(Needs.GetValueOrDefault(perk.Id.ToString())) is not { } needed || others.Any(other => Seasons.Same(other, needed));
 
     /// <summary>The game's effects of one kind that the character has.</summary>
     public IEnumerable<SeasonalPerkEffect> Effects(PmcData? pmc, string effectId)

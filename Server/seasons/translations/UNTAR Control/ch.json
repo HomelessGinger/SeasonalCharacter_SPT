@@ -1,0 +1,188 @@
+{
+  // The modifiers of UNTAR Control in Chinese. Some have the game's own texts. The rest is machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of "../Kord Breach/en.json".
+
+  // The season
+  "season description": "联合国进驻塔科夫，物资即将耗尽",
+
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "告别保险",
+  "69c41a19cd28c936320a7523 description": "• 无法使用保险服务",
+  // Supply Shortage
+  "6acc9ac83e6ce6f2e705a42d name": "物资短缺",
+  "6acc9ac83e6ce6f2e705a42d description": "• 塔科夫正面临食品、医疗用品、大型背包和爆炸物短缺",
+  // Smart PMCs
+  "6acc9d81bd0cb72e350ce7ac name": "聪明 PMC",
+  "6acc9d81bd0cb72e350ce7ac description": "• 技能升级速度提升 25%",
+  // Peace Market
+  "6acc9c0bab6ccf4ead084fb9 name": "和平市场",
+  "6acc9c0bab6ccf4ead084fb9 description": "• 向 Peacekeeper 上交 15 升燃料后，或获得该修正 7 天后，跳蚤市场将会开放\n• 以欧元交易，手续费为 7%，且没有等级要求",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "血友病",
+  "69c3cd003ffdba4e68086bd7 description": "• 触发出血的几率增加 70%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "骨质疏松",
+  "69c3cddcfb79911cf20022d6 description": "• 肢体骨折概率增加 50%\n• 高处坠落造成的伤害增加 50%",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "太痛了！",
+  "69c3d036042c81ad9209eeae description": "• 使用所有类型医疗包进行治疗消耗的资源耐久增加 33%",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "黔驴技穷",
+  "69c3d21749d7d7c520026425 description": "• 技能升级速度降低 100%",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "渴死鬼",
+  "69c3d2acfe3c5632e4045fe8 description": "• 水份消耗速度加快 25%",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "慢性疲劳综合征",
+  "69c3d35feaf97663fb0bb367 description": "• 能量消耗速度加快 20%",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "我很下头",
+  "69c3d43030f896ebef0ed357 description": "• 无法提升“魅力”技能\n• 所有商人处商品与服务售价提升 50%",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "化身博士",
+  "69c3d4e949d7d7c52002642a description": "• 受伤获得的“新伤口”效果直至战局结束前将无法解除",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "过敏体质",
+  "69c3d6a9af28f094100fe128 description": "• 对“饮食”或“医疗物品”类别下的随机 4 件物品过敏",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "与市隔绝",
+  "69c3da8fc0e4deb02605f3c9 description": "• 无法在跳蚤市场与其他玩家交易",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "拖油瓶",
+  "69ce62886e199f4bbe0ab19b description": "• 移动速度降低 2%\n• Therapist 处道具购买价格降低 5%",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "不幸之人",
+  "6a578ac032cea863f505beed description": "• 霉运缠身，可能会导致严重后果",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "筋疲力尽",
+  "69c3ce913ffdba4e68086bdb description": "• 手臂与腿部耐力值降低 20 点",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "破烂安全箱",
+  "69c3da13eaf97663fb0bb36d description": "• 安全箱只能容纳现金、钥匙、狗牌、注射器、特殊装备、特定容器与战斗通行证文件",
+  // Coagulopathy
+  "6abe354ab9c8e746a10e3816 name": "凝血功能障碍",
+  "6abe354ab9c8e746a10e3816 description": "• 任何出血都会立即变为大出血",
+  // Three-Fingered
+  "6abff35e2fbf92ee0b0e5da0 name": "三指侠",
+  "6abff35e2fbf92ee0b0e5da0 description": "• 换弹时有 15% 的几率掉落弹匣",
+  // Shaky Aim
+  "6ac032680362b792d409e34d name": "手抖",
+  "6ac032680362b792d409e34d description": "• 瞄准超过 3 秒会引发手部颤栗、疼痛和管视效应",
+  // Extrovert
+  "6accbd15b225cf16f80033c1 name": "外向者",
+  "6accbd15b225cf16f80033c1 description": "• 单人进行战局时，技能升级速度降低 30%",
+  // Schizo
+  "6ace3ece69ee666558048e51 name": "精神分裂",
+  "6ace3ece69ee666558048e51 description": "• 角色偶尔会出现幻听",
+  // Loose Tongue
+  "6ace43460ccbdf9a30010857 name": "大嘴巴",
+  "6ace43460ccbdf9a30010857 description": "• 角色在执行任意动作后，偶尔会脱口说出一句语音",
+  // No Scav Runs
+  "6acf704f83a32465a9090a80 name": "告别 Scav",
+  "6acf704f83a32465a9090a80 description": "• 无法以 Scav 身份进行游戏",
+  // No Repairs
+  "6ae1c34d13281a98c807284a name": "告别维修",
+  "6ae1c34d13281a98c807284a description": "• 无法通过商人维修物品",
+  // Deadline
+  "6b0703efba7b3c1bd50f023f name": "最后期限",
+  "6b0703efba7b3c1bd50f023f description": "• 必须在 30 天内达成任意结局，逾期未达成将重置赛季角色",
+  // Zero to Hero
+  "6b086468822b55e1e9020c30 name": "白手起家",
+  "6b086468822b55e1e9020c30 description": "• 初始角色一无所有，没有任何奖励物品",
+  // No Love from Fence
+  "6aec881f81ace8c719023dd6 name": "Fence 不待见你",
+  "6aec881f81ace8c719023dd6 description": "• Fence 初始声望为 -7.0",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "马拉松跑者",
+  "69c3e8d8af28f094100fe130 description": "• 手臂与腿部耐力消耗速度降低 25%",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "潜行杀手",
+  "69c405a9d7a7b2ca660e0c56 description": "• 在植被中行动时发出的噪音减少 75%，且不会受到移速惩罚",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "好果汁",
+  "69c406731d8aec4a2b0551bd description": "• 消耗俄罗斯军用菠萝汁可获得止痛效果，持续时间 240 秒",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "保护费",
+  "69c40cb782362c4aff041510 description": "• 部分 Scav 将定期向你缴纳大笔保护费，每周一次",
+  "69c40cb782362c4aff041510 mail": "一些本地 Scav 给你留下了这些。他们说这是用来保平安的。",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "塔科夫射手",
+  "69c40e131f8903ce7a06984c description": "• “栓动式步枪”技能初始等级提升至 51 级",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "节食",
+  "69c40f9f9b5263783d0fe51d description": "• 所有饮食的资源消耗量减少 50%",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "凝血圣体",
+  "69c4116a383fc5c9ad03f3d1 description": "• 触发出血的几率降低 100%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "水之子",
+  "69c411d8883efd5e3b09ccab description": "• 水份消耗速度降低 50%",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "饱腹感溢出",
+  "69c412519b5263783d0fe520 description": "• 能量消耗速度降低 45%",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "硬骨头",
+  "69c41632d7a7b2ca660e0c59 description": "• 肢体骨折概率降低 50%\n• 高处坠落造成的伤害减少 30%",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Kappa 协议",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• 初始即拥有 Kappa 安全箱",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Kappa 协议：你的安全箱已随信附上。别弄丢了。",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "天才",
+  "6a578102e7737aa469066518 description": "• 技能升级速度提升 20%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "幸运之人",
+  "6a5789f713792e2c7c0d2a5b description": "• 命运会眷顾勇敢之人！",
+  // Safecracker
+  "69c405332f253132020be099 name": "开锁大师",
+  "69c405332f253132020be099 description": "• 使用机械钥匙和钥匙卡时有 40% 的几率不会消耗耐久",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "水手情怀",
+  "69c40ae21d8aec4a2b0551c2 description": "• 消耗鱼类罐头可获得生命恢复 (+1) 效果，持续时间 600 秒",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "年轻就是好",
+  "69c40c0f5e9ce5a8970f6be9 description": "• 能量消耗速度降低 20%\n• 手臂与腿部耐力值增加 25 点",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "大力士",
+  "69c410831f8903ce7a06984f description": "• “力量”与“耐力”技能初始等级提升至 20 级",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "短跑健将",
+  "69c41111cd28c936320a7520 description": "• 奔跑速度增加 15%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "平均主义",
+  "69ce64064e0a1c7ca20781d3 description": "• 角色所有技能固定为 30 级，无法进一步提升",
+  // Heavyweight
+  "6abe333493a068fa5608a316 name": "重量级",
+  "6abe333493a068fa5608a316 description": "• 移动速度降低 5%\n• 最大负重增加 30 千克（超重阈值提高 5 千克）",
+  // Tap, Rack, Roll
+  "6ac02be7be64ac9f53035556 name": "排障老手",
+  "6ac02be7be64ac9f53035556 description": "• “故障排除”技能初始等级提升至 40 级\n• 排除武器故障前无需先进行检查",
+  // Friend's Extract
+  "6ac2ca8562fbcb5a1f060a7c name": "朋友的撤离点",
+  "6ac2ca8562fbcb5a1f060a7c description": "• 每场 PMC 战局中额外开放一个 Scav 撤离点（若该地点设有此类撤离点）",
+  // Introvert
+  "6accc062173abe0c9d02ee0a name": "内向者",
+  "6accc062173abe0c9d02ee0a description": "• 单人进行战局时，技能升级速度提升 30%",
+  // Kleptomaniac
+  "6acf72a083a32465a9090a83 name": "盗窃癖",
+  "6acf72a083a32465a9090a83 description": "• “搜索”技能初始等级提升至 40 级\n• 该技能升级速度提升 100%",
+  // Lockpicker
+  "6ad9c731ed908ed04708dddd name": "撬锁匠",
+  "6ad9c731ed908ed04708dddd description": "• 可以使用多功能工具钳撬开门和容器上的挂锁",
+  // Peacekeeper's Insurance
+  "6ae1c2eb0fc988b86c0100b0 name": "Peacekeeper 的保险",
+  "6ae1c2eb0fc988b86c0100b0 description": "• Peacekeeper 提供以欧元支付的装备保险服务",
+  // Advanced Hideout
+  "6aec8d6ec7db33989c01d221 name": "高级藏身处",
+  "6aec8d6ec7db33989c01d221 description": "• 初始即建有多项藏身处设施：比特币矿场、健身区、Scav宝箱等",
+  // Fast Crafting
+  "6acf71e39f88b4fdb903ca3c name": "快速制造",
+  "6acf71e39f88b4fdb903ca3c description": "• “工艺”技能初始等级提升至 40 级\n• 该技能升级速度提升 100%",
+  // Enhanced Secure Container
+  "6b08665f822b55e1e9020c39 name": "强化安全箱",
+  "6b08665f822b55e1e9020c39 description": "• 初始即拥有 Epsilon 安全箱，箱内物品即使在死亡后也会保留“战局内找到”状态",
+  "6b08665f822b55e1e9020c39 mail": "强化安全箱：你的 Epsilon 已随信附上。箱内物品即使在你死亡后也会保留“战局内找到”状态。",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "免费点数",
+  "8ed9fdc437c1844129fcff30 description": "• 作弊：获得 10000 点数，除此之外没有任何效果"
+}

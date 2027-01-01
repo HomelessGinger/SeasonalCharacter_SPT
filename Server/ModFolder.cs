@@ -13,6 +13,9 @@ internal static class ModFolder
     /// <summary>The season files as they came with the mod or an add-on. An update replaces them.</summary>
     public static readonly string Defaults = Path.Combine(Root, "defaults");
 
+    public const string TranslationsName = "translations";
+    public static readonly string Translations = Path.Combine(Seasons, TranslationsName);
+
     public static readonly string Images = Path.Combine(Seasons, "images");
 
     /// <summary>Season files are written by hand, so comments and trailing commas are fine.</summary>

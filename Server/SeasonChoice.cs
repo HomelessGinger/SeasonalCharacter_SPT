@@ -122,6 +122,7 @@ public sealed class SeasonChoice
         info["seasons"] = new JsonArray([.. All.Select(DescribeSeason)]);
         info["commonIds"] = new JsonArray([.. data.Common.Select(p => (JsonNode)p.Id.ToString())]);
         info["required"] = new JsonArray([.. data.Required.Select(id => (JsonNode)id)]);
+        info["needs"] = new JsonObject(data.Needs.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value)));
         info["seasonOf"] = new JsonObject(SeasonOf.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value)));
         info["versions"] = new JsonArray([.. Versions.Values.Distinct().Select(DescribeVersions)]);
         info["addOns"] = new JsonArray([.. AddOns.Select(a => new JsonObject { ["name"] = a.Name, ["count"] = a.Count })]);

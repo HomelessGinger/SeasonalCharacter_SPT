@@ -22,7 +22,7 @@ namespace SeasonalCharacter.Server;
 /// </summary>
 [Injectable(InjectionType.Singleton)]
 public sealed class Deadline(SeasonData data, SaveServer saves, TemplateTable templates, MailSendService mail, TimeUtil time,
-    ISptLogger<Deadline> logger)
+    ModTexts texts, ISptLogger<Deadline> logger)
 {
     public const string Id = "deadline";
 
@@ -35,7 +35,7 @@ public sealed class Deadline(SeasonData data, SaveServer saves, TemplateTable te
     /// <summary>How a deadline stands. The client half knows these words, and "missed" is also what the character notes.</summary>
     private const string Running = "running", Over = "over", Reached = "reached", Missed = "missed";
 
-    /// <summary>On the account, since the character is gone: what to tell the player.</summary>
+    /// <summary>On the account, since the character is gone: its name and where the backup is. Before 1.5.0 it was the whole text.</summary>
     private const string WipedKey = "seasonalCharacterWiped";
     private const string Profiles = "user/profiles", Backups = Profiles + "/SeasonalCharacter-deadline";
 
@@ -54,7 +54,7 @@ public sealed class Deadline(SeasonData data, SaveServer saves, TemplateTable te
         var profile = saves.GetProfile(sessionId);
         if (profile.ProfileInfo?.IsWiped == true)
         {
-            info["wiped"] = WipedText(profile);
+            info["wiped"] = WipedText(profile, texts.For(sessionId));
             return;
         }
         var deadlines = new JsonObject();
@@ -90,25 +90,30 @@ public sealed class Deadline(SeasonData data, SaveServer saves, TemplateTable te
             return;
         }
 
-        var text = $"{name} didn't reach an ending before the deadline and was wiped. There's a backup. To play {name} again, close the game "
-            + $"and the server and copy the file from {folder} to {Profiles}. The new character will be replaced.";
         account.ExtensionData ??= [];
-        account.ExtensionData[WipedKey] = text;
+        account.ExtensionData[WipedKey] = new JsonObject { ["name"] = name, ["folder"] = folder }.ToJsonString();
         account.IsWiped = true;
         await saves.SaveProfileAsync(sessionId);
-        logger.Warning($"[Seasonal Character] {text}");
+        logger.Warning($"[Seasonal Character] {WipedText(profile, texts.English)}");
     }
 
     /// <summary>The new character gets it as a letter too, since that stays.</summary>
     public void Tell(MongoId sessionId, SptProfile profile)
     {
-        if (WipedText(profile) is not { } text) return;
+        if (WipedText(profile, texts.For(sessionId)) is not { } text) return;
         profile.ProfileInfo!.ExtensionData!.Remove(WipedKey);
         mail.SendSystemMessageToPlayer(sessionId, text, null, 365 * 24 * 3600);
     }
 
-    private static string? WipedText(SptProfile profile) =>
-        profile.ProfileInfo?.ExtensionData?.TryGetValue(WipedKey, out var text) == true ? text?.ToString() : null;
+    private static string? WipedText(SptProfile profile, Words words)
+    {
+        if (profile.ProfileInfo?.ExtensionData?.TryGetValue(WipedKey, out var value) != true || value?.ToString() is not { } note) return null;
+        if (!note.StartsWith('{')) return note;
+        var wiped = JsonNode.Parse(note)!;
+        return words.Say("{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game "
+            + "and the server and copy the file from {1} to {2}. The new character will be replaced.",
+            wiped["name"]!.ToString(), wiped["folder"]!.ToString(), Profiles);
+    }
 
     /// <summary>How each deadline of a character stands. Starts the ones that have no usable start yet.</summary>
     private IEnumerable<(string Modifier, long Ends, string State)> DeadlinesOf(SptProfile profile)

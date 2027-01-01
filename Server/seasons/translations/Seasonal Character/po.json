@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Portuguese. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Regras dos complementos.",
+  "The season's rules.": "As regras da temporada.",
+  "The seasons' rules.": "As regras das temporadas.",
+  "Click one with a checkbox to switch it off for this character.": "Clique em uma que tenha caixa de seleção para desativá-la para este personagem.",
+  "Click one to switch it off for this character.": "Clique em uma para desativá-la para este personagem.",
+  "You can change this later in Character > Skills > Modifiers.": "Você pode mudar isso mais tarde em Personagem > Habilidades > Modificadores.",
+  "This can't be changed later.": "Isso não pode ser mudado mais tarde.",
+  "ADD-ONS": "COMPLEMENTOS",
+  "Deadline missed": "Prazo final perdido",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Não há modificadores para escolher. Continue sem nenhum, ou volte e escolha uma temporada.",
+  "You selected zero seasons.": "Você não selecionou nenhuma temporada.",
+  "You selected {0} as your only season.": "Você selecionou {0} como sua única temporada.",
+  "You selected {0}.": "Você selecionou {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "Só os modificadores dos seus complementos aparecerão na tela de seleção.",
+  "No modifiers will be applied.": "Nenhum modificador será aplicado.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "Só os modificadores desta temporada e dos seus complementos aparecerão na tela de seleção.",
+  "Only modifiers from this season will appear in the selection screen.": "Só os modificadores desta temporada aparecerão na tela de seleção.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Os modificadores de todas estas temporadas e dos seus complementos aparecerão na tela de seleção.",
+  "Modifiers from all these seasons will appear in the selection screen.": "Os modificadores de todas estas temporadas aparecerão na tela de seleção.",
+  "YOUR SEASONS": "SUAS TEMPORADAS",
+  "YOUR SEASON": "SUA TEMPORADA",
+  "CONTINUE": "CONTINUAR",
+  "BACK": "VOLTAR",
+  "CHOOSE A SEASON": "ESCOLHA UMA TEMPORADA",
+  "Pick one to play it as it was, or several to mix them.": "Escolha uma para jogá-la como ela foi, ou várias para combiná-las.",
+  "{0} common and {1} personal modifiers": "{0} modificadores comuns e {1} pessoais",
+  "SEASON {0}": "TEMPORADA {0}",
+  "CUSTOM SEASON": "TEMPORADA PERSONALIZADA",
+  "Always available": "Sempre disponível",
+  "No season selected.": "Nenhuma temporada selecionada.",
+  "{0}, with its own values.": "{0}, com seus próprios valores.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Temporadas combinadas. Quando um modificador muda de uma temporada para outra, você escolhe qual quer.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Seu personagem precisa manter {1}, porque isto não pode ser removido: {0}.",
+  "Season stays": "A temporada fica",
+  "You can't remove this again later: {0}.": "Você não poderá remover isto mais tarde: {0}.",
+  "Save anyway?": "Salvar mesmo assim?",
+  "Permanent modifier": "Modificador permanente",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Algo deu errado. Os detalhes estão em BepInEx/LogOutput.log. Reinicie o jogo antes de continuar jogando.",
+  "Modifiers not saved": "Modificadores não salvos",
+  "POINTS LEFT: {0}": "PONTOS RESTANTES: {0}",
+  "EDIT": "EDITAR",
+  "SAVE": "SALVAR",
+  "CANCEL": "CANCELAR",
+  "SEASONS": "TEMPORADAS",
+  "{0} common, {1} personal": "{0} comuns, {1} pessoais",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Destravando {0:F1}",
+  "Pick the lock": "Destravar cadeado",
+
+  // The Scav side
+  "This character can't play as a Scav": "Este personagem não pode jogar como Scav",
+
+  // On the cards
+  "Always on": "Sempre ativo",
+  "Add-on": "Complemento",
+  "Can't be removed later": "Não pode ser removido mais tarde",
+  "Restart the game to get its tasks": "Reinicie o jogo para receber as tarefas",
+  "Ending reached in time. This character is safe": "Final alcançado a tempo. Este personagem está a salvo",
+  "Missed. This is a backup, so it won't be wiped again": "Prazo final perdido. Este é um backup, então não será resetado de novo",
+  "Time ran out. This character is wiped at the next game start": "O tempo acabou. Este personagem será resetado na próxima vez que o jogo for aberto",
+  "Deadline: {0} ({1})": "Prazo final: {0} ({1})",
+  "The Flea Market is open": "O mercado está aberto",
+  "Stays closed because of another modifier": "Continua fechado por causa de outro modificador",
+  "Opens by {0} ({1})": "Abre no máximo em {0} ({1})",
+  "Restart the game for its task.": "Reinicie o jogo para receber a tarefa.",
+  "{0} of {1} liters.": "{0} de {1} litros.",
+  "MMMM d, yyyy, HH:mm": "dd/MM/yyyy, HH:mm",
+  "{0} days left": "{0} dias restantes",
+  "{0} hours left": "{0} horas restantes",
+  "{0} minutes left": "{0} minutos restantes",
+  "about a minute left": "cerca de um minuto restante",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "O jogo enviou uma solicitação que o servidor não entende. As duas partes do mod são da mesma versão?",
+  "This profile has no character yet.": "Este perfil ainda não tem personagem.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "O servidor não tem mais alguns destes modificadores. Reinicie o jogo.",
+  "{0} can't be removed.": "Não pode ser removido: {0}.",
+  "{0} is always on in {1}.": "\"{0}\" está sempre ativo em \"{1}\".",
+  "{0} is from {1}, so the character has to keep that season.": "\"{0}\" é de \"{1}\", então o personagem precisa manter essa temporada.",
+  "{0} can only be picked for a new character.": "\"{0}\" só pode ser escolhido para um personagem novo.",
+  "{0} is from a season this character doesn't have.": "\"{0}\" é de uma temporada que este personagem não tem.",
+  "{0} needs {1}.": "\"{0}\" requer \"{1}\".",
+  "You can only have one version of {0}.": "Você só pode ter uma versão de \"{0}\".",
+  "The modifiers cost {0} more points than you have.": "Você não tem pontos suficientes para estes modificadores. Pontos que faltam: {0}.",
+  "{0} and {1} can't be combined.": "Não é possível combinar \"{0}\" com \"{1}\".",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} não chegou a nenhum final dentro do prazo e foi resetado. Há um backup. Para jogar com {0} de novo, feche o jogo e o servidor e copie o arquivo de {1} para {2}. Ele substituirá o personagem novo.",
+  "Traders don't repair anything for this character.": "Os comerciantes não reparam nada para este personagem.",
+  "The Flea Market is open to you.": "O mercado está aberto para você.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Os outros trouxeram combustível suficiente. Os caminhões estão na estrada, e o mercado está aberto para você.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} litros",
+  "a day": "um dia",
+  "{0} days": "{0} dias",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Ninguém está negociando no mercado agora. Os caminhões que o abasteciam são nossos e estão parados. Traga-me {0} litros de combustível e eles voltarão a rodar.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Só tanques cheios contam, e você pode combiná-los.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Não é só você que está juntando combustível. Se preferir esperar, os outros terão o suficiente {0} depois da sua chegada.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} litros, em tanques cheios. Vou avisar os motoristas para se prepararem.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "Com isso já são {0} litros. Os caminhões estão na estrada, e o mercado está aberto para você.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Entregue o item: {0} (100% de recurso, {1} litros cada)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Você só pode comprar {0} destes até o comerciante repor o estoque.",
+  "The Flea Market isn't open to this character yet.": "O mercado ainda não está aberto para este personagem.",
+  "The Flea Market doesn't take this currency.": "O mercado não aceita esta moeda.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Estamos procurando seu equipamento segurado de {location}. Você terá notícias minhas.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Aqui está o equipamento segurado que você perdeu em {date} às {time}. Retire-o antes que o prazo de armazenamento acabe.",
+  "None of the gear you insured could be found on {location}.": "Nada do equipamento que você segurou foi encontrado em {location}.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "Ninguém volta de {location} com equipamento segurado. Já era.",
+  "The storage time of your insured gear is over.": "O prazo de armazenamento do seu equipamento segurado acabou.",
+  "The insurance from {date} at {time} is settled.": "O seguro de {date} às {time} está encerrado."
+}

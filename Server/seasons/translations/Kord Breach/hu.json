@@ -1,0 +1,294 @@
+{
+  // The tasks and modifiers of Kord Breach in Hungarian. Machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Nincs biztosítás",
+  "69c41a19cd28c936320a7523 description": "• Raid előtt nem biztosíthatsz tárgyakat",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Ezermester",
+  "69c41a86383fc5c9ad03f3d5 description": "• A tárgyak elkészítési ideje 50%-kal csökken\n• A Tárgykészítés képesség az 51. szintről indul",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "Tapasztalt PMC-k",
+  "69c41adf883efd5e3b09ccae description": "• A karaktered 25%-kal több tapasztalatot szerez",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Páncélhiány",
+  "69ce5d9296f3b267fa08f137 description": "• Tarkov kereskedői páncélhiánnyal küzdenek",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• Bizonyos helyszíneken a Black Division ügynökeivel találkozhatsz",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Kord Breach feladatok",
+  "3341473f14047c8323e617a0 description": "• Elérhetők a szezon feladatai, kezdve Prapor Uninvited Guests - Part 1 feladatával\n• Black Division szükséges hozzá",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Rejtekhely FiR nélkül",
+  "69ce5eb3e4b79de94a0d78c8 description": "• A rejtekhely zónáihoz nem szükséges a Raidben talált státusz",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofília",
+  "69c3cd003ffdba4e68086bd7 description": "• A vérzés esélye 25%-kal nő",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Csontritkulás",
+  "69c3cddcfb79911cf20022d6 description": "• A végtagtörés esélye 25%-kal nő\n• A magasból esés 20%-kal több sebzést okoz",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Na, ez fájt!",
+  "69c3d036042c81ad9209eeae description": "• Az elsősegélykészletek 25%-kal több erőforrást fogyasztanak",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Tehetségtelen",
+  "69c3d21749d7d7c520026425 description": "• A karakter minden képessége 25%-kal lassabban fejlődik (kivéve: Mesterlövész puska)\n• A karakter minden képessége legfeljebb a 30. szintig fejleszthető (kivéve: Tárgykészítés)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipszia",
+  "69c3d2acfe3c5632e4045fe8 description": "• A hidratáció 15%-kal gyorsabban fogy",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Krónikus fáradtság szindróma",
+  "69c3d35feaf97663fb0bb367 description": "• Az energia 20%-kal gyorsabban fogy",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Nulla személyiség",
+  "69c3d43030f896ebef0ed357 description": "• A Karizma képesség nem fejleszthető\n• A kereskedők minden tárgya 20%-kal drágább",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Ha megkapod a Nyílt seb állapotot, az a raid végéig nem szüntethető meg",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Allergiás",
+  "69c3d6a9af28f094100fe128 description": "• Allergiás leszel 3 véletlenszerű tárgyra az Élelmiszerek vagy a Gyógyszerek kategóriából",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Nincs bolhapiac",
+  "69c3da8fc0e4deb02605f3c9 description": "• A bolhapiacon nem kereskedhetsz más játékosokkal",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maratonfutó",
+  "69c3e8d8af28f094100fe130 description": "• A karok és lábak állóképessége 20%-kal lassabban fogy",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Bokorlakó",
+  "69c405a9d7a7b2ca660e0c56 description": "• A növényzetben járva 75%-kal kisebb a zaj és a lassulás",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Gyümölcslé-idő",
+  "69c406731d8aec4a2b0551bd description": "• Egy gyümölcslé elfogyasztása 60 másodpercre Fájdalomcsillapító hatást ad",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Védelmi pénz",
+  "69c40cb782362c4aff041510 description": "• Hetente egyszer néhány Scav védelmi pénzt fizet neked",
+  "69c40cb782362c4aff041510 mail": "Néhány helyi Scav hagyta itt ezt neked. Azt mondják, a béke kedvéért.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "A tarkovi lövész",
+  "69c40e131f8903ce7a06984c description": "• A Mesterlövész puska képesség fejlődési sebessége 100%-kal nő\n• A Mesterlövész puska képesség a 25. szintről indul",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Diéta",
+  "69c40f9f9b5263783d0fe51d description": "• Minden élelmiszer 50%-kal kevesebb erőforrást fogyaszt",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofília",
+  "69c4116a383fc5c9ad03f3d1 description": "• A vérzés esélye 25%-kal csökken",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hipodipszia",
+  "69c411d8883efd5e3b09ccab description": "• A hidratáció 20%-kal lassabban fogy",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifágia",
+  "69c412519b5263783d0fe520 description": "• Az energia 20%-kal lassabban fogy",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Erős csontok",
+  "69c41632d7a7b2ca660e0c59 description": "• A végtagtörés esélye 25%-kal csökken\n• A magasból esés 20%-kal kevesebb sebzést okoz",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Harmadik láb",
+  "69ce62886e199f4bbe0ab19b description": "• A mozgási sebesség 1%-kal csökken\n• A vásárlás Therapistnál 5%-kal olcsóbb",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Kappa protokoll",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Azonnal megkapod a Kappa biztonsági tárolót",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Kappa protokoll: mellékelve találod a biztonsági tárolódat. Ne veszítsd el.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Csodagyerek",
+  "6a578102e7737aa469066518 description": "• A képességekre kapott tapasztalat 30%-kal nő",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Szerencsés",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Peches",
+  "6a578ac032cea863f505beed description": "• A balszerencsédnek néha szörnyű következményei lehetnek",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Kimerültség",
+  "69c3ce913ffdba4e68086bdb description": "• A karok és lábak állóképessége 20%-kal lassabban töltődik vissza\n• A karok és lábak állóképessége 10-zel csökken",
+  // Safecracker
+  "69c405332f253132020be099 name": "Kasszafúró",
+  "69c405332f253132020be099 description": "• A mechanikus kulcsok 25% eséllyel nem veszítenek a tartósságukból használatkor",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Tengerésznosztalgia",
+  "69c40ae21d8aec4a2b0551c2 description": "• Egy halkonzerv elfogyasztása 30 másodpercre Életerő regeneráció (+2) hatást ad",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Fiatalság",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Az energia 20%-kal lassabban fogy\n• A karok és lábak állóképessége 10-zel nő",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Herkules",
+  "69c410831f8903ce7a06984f description": "• Az Erő és a Kitartás képesség a 15. szintről indul",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Sprinter",
+  "69c41111cd28c936320a7520 description": "• A futási sebesség 5%-kal nő",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Átlagos",
+  "69ce64064e0a1c7ca20781d3 description": "• A karakter minden képessége 25-ös szintű, de tovább nem fejleszthető (kivéve: Tárgykészítés)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Esélytelen",
+  "6a578b8c5372fb646802e5fa description": "• Mindenkinél később kezdted a szezont, de még korai lenne leírni téged.\n• +4 további módosítópont.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Törött biztonsági tároló",
+  "69c3da13eaf97663fb0bb36d description": "• A biztonsági tárolóba csak készpénz, kulcsok, dögcédulák, speciális felszerelés, bizonyos tárolók és Battle Pass-dokumentumok tehetők",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Ingyen pontok",
+  "8ed9fdc437c1844129fcff30 description": "• Csalás: ad 10000 pontot, és semmi mást nem csinál",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "Á, te vagy az. Jó látni, hogy még élsz... Valaki kinyírja az embereimet, egész osztagokat egyszerre, érted? Egyszerűen eltűnnek a térképről. És senki nem áll elő semmilyen követeléssel! Megtalálom a rohadékokat, akik ezért felelnek, efelől semmi kétség. De most olyan ügyeim vannak, amik nem várhatnak. Tudsz segíteni? A legsürgősebb egy műszaki berendezés, amit a partról kellett volna eljuttatnom egy északi ügyfélhez. Az volt a terv, hogy a fiaim átveszik egy embertől a kikötőben, aztán átadják a BTR sofőrjének. De semmi hír felőlük! Meg tudnád keresni az embereimet, vagy legalább a csomagot? Szerintem valahol a part mentén csaptak le rájuk, úgyhogy ott kezdd a keresést.",
+  "6a4f528221e50974ab006f6f finishMessage": "Kösz, hogy elvégezted a melót. Az ügyfél már nagyon várta azt a berendezést. Most rátérhetünk ennek a kavarásnak a második részére, és megkereshetjük, ki vadászik a fiaimra.",
+  "6a4f536ffbc8e969860a978a": "Találd meg a Case with military equipment nevű tárgyat a Shoreline területén",
+  "43384ffe92152c7b498be62e": "Nézd át a viskót a Sordi-toronynál a Shoreline területén",
+  "807bed5ed66e720e558e2701": "Nézd át a meteorológiai állomás második szintjét a Shoreline területén",
+  "d700eb38581b05048f9afceb": "Nézd át a vízerőművet a Shoreline területén",
+  "b15d5ea68b9bec9b2a795ef6": "Vidd el a Case with military equipment nevű tárgyat a BTR Drivernek",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Fiatalember! Bizonyára hallottad, hogy egy ismeretlen PMC szakembereinek csapata kezdte meg működését Tarkovban. Az információim szerint egyik helyi frakcióhoz sem tartoznak, így akár hasznosak is lehetnek. Szeretném felvenni velük a kapcsolatot egy bizonyos ügyben. A részleteket nem árulhatom el, és nem is kérem, hogy tárgyalj velük. Mindössze annyi a dolgod, hogy kézbesíts egy levelet, amely az ajánlatomat tartalmazza. Hagyd a levelet a recepciós pultnál, a TerraGroup székházának második szintjén. Igyekezz nem feltűnést kelteni. Semmilyen körülmények között ne használj jelzőrakétát, és ne keresztezd Skier sofőrjének az útját! A legjobb, ha a közeli toronyház alatti föld alatti átjárón vagy az egykori Emercom-ellenőrzőponton át távozol. És természetesen a levél tartalma bizalmas. Tudni fogom, ha megpróbálod felbontani.",
+  "6a4f83001b7350af050b2e1f finishMessage": "A megfelelő helyen hagytad a levelet, ugye? Még senki sem keresett meg... De ez már nem a te gondod. Itt a jutalmad.",
+  "e11c872b9d943ead62ce13d4": "Rejtsd el Therapist levelét a TerraGroup-iroda második szintjén lévő recepciós pultnál a Ground Zero területén (egy raiden belül)",
+  "33b5da213c796b5334f98eab": "Hagyd el a helyszínt a Nakatani Basement Stairs vagy az Emercom Checkpoint kijáraton át (egy raiden belül)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "Prapor már elmondta, mi a helyzet. Rengeteg lövés hallatszott a part felől, úgyhogy nem számítanék rá, hogy az emberei megúszták. Várlak azzal a ládával. Fontos szállítmány!",
+  "6a4f53f6be2cd3a87c0b708d finishMessage": "Kösz a segítséget. Ha te nem vagy, még mindig az ügyfelet próbálnám kiengesztelni...",
+  "6a4f54977f8bf26ebdf5efd0": "Szerezd meg és add át a Case with military equipment nevű tárgyat",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Na jó, ideje kideríteni valamit ezekről a faszszopókról. Te még nem futottál össze velük odakint, ugye? Á, mindegy. Valószínűleg úgyse tudnál sokat mondani. Annyit tudok, hogy nem BEAR-ek és nem USEC-ek, és főleg a TerraGroup létesítményei érdeklik őket. De mindezt ellenőriznem kell. Meg tudod oldani a megfigyelést azokon az útvonalakon, amiket ezek valószínűleg használnak? Úgy hallottam, kerülik a nyílt terepet, úgyhogy először a városba menj. Ott nagyobb az esélyed, hogy találsz valamit. És nézd meg a partot is. Azok a rohadékok ott valahogy rajta tudtak ütni a csapatomon...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "Jó helyeket választottál? Na, reméljük, horogra akad valami. Most némult el egy másik csapatom is a városból, úgyhogy mindenki másnak megparancsoltam, hogy egyelőre húzza meg magát. Most már csak várhatunk, és meglátjuk, mit kapnak el a kameráid.",
+  "9701faf1cae457c0831ac231": "Helyezz el egy WI-FI Camerát a vízerőműnél álló Uralban a Shoreline területén",
+  "3f957c309e835aced460c597": "Helyezz el egy WI-FI Camerát a csempészek bázisához közeli pataknál lévő markolóban a Shoreline területén",
+  "bcee43762846c3c9313c161a": "Helyezz el egy WI-FI Camerát a Mira sugárútnál álló teherautó fülkéjében a Ground Zero területén",
+  "2e9c4cbd357ef2a577373b10": "Helyezz el egy WI-FI Camerát a föld alatti alagútban lévő sárga buszban a Ground Zero területén",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "Végre valami kurva jó hír! Azok a seggfejek felbukkantak pár kamerán a városban. Az egész osztag feketében, a felszerelésük biztosan nem orosz, de nem is USEC-cuccnak néz ki. Vagyis valaki áthozta őket a határon, és kurvára nem baráti szándékkal jöttek ide. Vissza kell vágnunk, mielőtt elvágják az összes útvonalunkat. Tudsz hozni nekem valamennyit a felszerelésükből? Van egy haverom, aki ért az ilyesmihez. Talán meg tudja mondani, kikkel készülünk háborúzni. A golyóálló mellényeik vagy a taktikai mellényeik kellenek.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Kiváló munka. Nem hiszem, hogy rajtad kívül most bárki el tudott volna bánni ilyen harcosokkal. Minél hamarabb kiderítjük, hol képeznek ilyen katonákat, és melyik rohadék döntött úgy, hogy Tarkovba küldi őket, annál jobb... Akárki is áll emögött, rengeteg erőforrása van, és még nagyobb ambíciói.",
+  "2d440023af8086eaf7206d6e": "Adj át bármilyen Black Division lemezhordozó mellényt",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "Ugye nem mentél neki több ilyen fekete ruhásnak? Nyakig ülünk a szarban... Alighogy átadtam a felszerelésüket, kaptam egy hívást. A legfelsőbb körökből. Azt mondták, maradjak ki ebből, ne bocsátkozzunk harcba azzal az egységgel, és számoljak fel minden megfigyelőpontot. És az embereimért, akiket elvesztettem, ki fog felelni, mi? Mondd már meg, azok a hátországi patkányok majd beállnak a halottak helyére? De nem tudok tenni ellene egy kurva dolgot se. Ha tovább szaglászunk, következményei lesznek. Ezt kristálytisztán az értésemre adták. Eltörölhetnek a föld színéről mindennel együtt, amit felépítettem, téged meg csak úgy mellékesen darálnak be. Ebben egy pillanatig se kételkedj. Szóval a kameráknak el kell tűnniük. Meg tudod oldani?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "Baromi nagy kupleráj lett ebből, de ez van. Húzd meg magad, és maradj életben. Ezekkel a látogatókkal a környéken Tarkov sokkal veszélyesebb hely lett.",
+  "2cc00f0e2608d1376c4da18c": "Szerezd vissza a WI-FI Camerát a vízerőműnél álló Uralból a Shoreline területén",
+  "41a3c9245c20c115c5f97930": "Add át a kamerát",
+  "597820c48cd85c65eb5801d8": "Szerezd vissza a WI-FI Camerát a csempészek bázisához közeli pataknál lévő markolóból a Shoreline területén",
+  "a941ca3d691f19b368fe1ff7": "Add át a kamerát",
+  "e6e92d21587a2029cfae1e2c": "Szerezd vissza a WI-FI Camerát a Mira sugárútnál álló teherautó fülkéjéből a Ground Zero területén",
+  "a26b040febcd3dbb08a2fbb2": "Add át a kamerát",
+  "0970c1d42ad446ba3262f52d": "Szerezd vissza a WI-FI Camerát a föld alatti alagútban lévő sárga buszból a Ground Zero területén",
+  "73ed6fc3ac62ebf0e60bd1ba": "Add át a kamerát",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "Szevasz, tesó! Meg se kérdezem, összefutottál-e azokkal a fekete egyenruhás „látogatókkal”. Gondoltam, hogy nem véletlenül jöttél ide. Tudtad, hogy lesz számodra ezzel kapcsolatban egy melóm, mi? Minden mintából, ami eljutott hozzám, világosan látszik, hogy ezek a fickók igazi profik. Nem is csoda, hogy elárasztanak a kérésekkel: mindenki ugyanilyen tulajdonságú vagy legalább ugyanilyen terepmintás felszerelést akar... Bolond lennék elszalasztani egy ilyen lehetőséget. Teljes leltár kell mindenről, amit viselnek. Ha az megvan, össze tudom rakni a saját változataimat, vagy talán az egész szettjüket pontosan le is másolom. És ne aggódj, te leszel az első, aki megkapja! Csak ne hagyj cserben, jó?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "Na, erről beszéltem! Bár egy kicsit fura, hogy hiányoznak a páncéllemezek... de ez csak apró részlet. A lényeg, hogy mindent elhoztál, ami kellett. Kösz! Most rajtam a sor, hogy munkához lássak. Ugorj be később, és lesz számodra valami újdonságom.",
+  "e534660821534451853aebb2": "Add át a raidben talált tárgyat: First Spear Siege-R Optimized M.A.S.S. Plate Carrier (Black Division)",
+  "ce00911289ec8df9089e8ca4": "Add át a raidben talált tárgyat: Spiritus Systems LV-119 Plate Carrier (Black Division V2)",
+  "746a15b17a648b33b001fd52": "Add át a raidben talált tárgyat: Ferro Concepts FCPC V5 Plate Carrier (Black Division)",
+  "6aa3298a1eb459458d3a6146": "Add át a raidben talált tárgyat: Spiritus Systems LV-119 Plate Carrier (Black Division V1)",
+  "bc4c612bb38b06f356062ea4": "Add át a raidben talált tárgyat: Tasmanian Tiger Modular Pack 45 Plus (MultiCam Black)",
+  "0d6a133957c64933c0a37b02": "Add át a raidben talált tárgyat: Mystery Ranch 2 Day Assault Pack (Black)",
+  "bcd585f6a4836f5fb909cf38": "Add át a raidben talált tárgyat: Mystery Ranch NICE Frame Load Sling",
+  "e60d28d93dbdd9295d743ffc": "Add át a raidben talált tárgyat: Avon M53A1 gas mask",
+  "36d35905b8ff8bbda1fffd41": "Add át a raidben talált tárgyat: Gentex Ops-Core SOTR respirator",
+  "383f1df1b09f18b7f2e9e68e": "Add át a raidben talált tárgyat: Gatorz Specter MILSPEC ballistic glasses",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Biztos hallottál már az új játékosról a mi kis tarkovi konfliktusunkban. Ilyen munkát nem ajánlanék akárkinek, de ez az egység felkeltette a figyelmemet, és első kézből akarok információt. Itt jössz a képbe te. Az embereimnek eddig egyetlen ilyen harcost se sikerült elkapniuk. Mintha mindig ők lennének jobb pozícióban, és soha nem lehetne meglepni őket... Vagyis a szokásosnál nagyobb kockázatot vállalsz. De többet akarok tudni a céljaikról és a terveikről, és Praporral ellentétben nekem senki sem mondhatja meg, hogy szálljak ki. Először is le kell hallgatnunk a kommunikációjukat. Ahhoz friss titkosítási kulcsok kellenek, amiket az osztagparancsnokok hordanak maguknál. Szerinted meg tudod szerezni őket?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "Mióta hordod ezeket magadnál? Hamarosan elavulnak. Add ide őket. Hívatlak, ha több infót gyűjtöttem.",
+  "622bbb73975c1f929ffe0461": "Szerezd meg a Black Division encryption keys nevű tárgyat",
+  "bf0f91f318d9dfec67f4430e": "Add át a talált tárgyat",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "A kódjaid hasznosnak bizonyultak, úgyhogy kiérdemeltél egy kis jutalmat. A rádiósaik elég gyorsan kiszúrták az illetéktelen jelet, és rádiócsendet rendeltek el. De legalább most már van min elindulnunk. Az az egység naponta több műveletet is végrehajt. Mindegyik, amit lehallgattunk, a TerraGroup dokumentumainak és anyagainak kimenekítéséről szólt. Arról is beszéltek, hogy megsemmisítenek pár olyan létesítményt, amiről azt se tudtam, hogy létezik. Persze az is lehet, hogy addigra már megtalálták a poloskát, és csak faszságokkal etettek minket. Akárhogy is, most kell nekem egy minta azokból az anyagokból, amiket ki akarnak vinni a városból. Ki kell derítenünk, megéri-e egyáltalán erőforrást pazarolni ezekre az adatokra. Hozz nekem valami értékeset, és nem fogsz csalódni a jutalomban.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Szóval ilyen táskákban viszik a titkos dokumentumokat? Úgy néz ki, annyi anyagot hordanak ki, hogy már a biztonsági konténerek se elegek. Vagy talán úgy gondolják, hogy ezekkel a táskákkal nagyobb eséllyel csempésznek át valamennyi adatot a határon. A faszom tudja. Ne tűnj el. Lesz még bőven munka számodra.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Találj egy Briefcase with documents nevű tárgyat egy raidben",
+  "196db518c2a763fcf0be5674": "Add át a talált tárgyat",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Tetszettek a dokumentumok, amiket hoztál. De a digitális adathordozókon sokkal több infó lesz, és azokat biztosan kimenekítik azokkal a kis mappákkal együtt. Lehet, hogy meg is jelölték vagy le is pecsételték őket valahogy. Egyelőre nem vagyok hajlandó a saját embereimet kockáztatni, szóval ez a munka a tiéd. Nem hiszem, hogy sok esélyed lenne megtalálni a táboraikat, úgyhogy a terv marad: csapj le rájuk azokon a helyeken, amiket már ismersz, és reménykedj a jó fogásban. Hozz el nekem minden meghajtót, amin adatot találsz. Kérdés?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "Egyelőre megteszi. Elgondolkodik az ember, marad-e egyáltalán bármi azokban a TerraGroup-létesítményekben, mire ezek az operátorok végeznek a kifosztásukkal. Ennyi adat alapján nyilvánvaló, hogy már eleve részletes információik voltak a TerraGroup összes létesítményéről: helyszínek, belépőkódok meg minden más. Olyasmik, amik még nekem sincsenek meg. És azok a szóbeszédek a régió ismeretlen létesítményeiről? Mégse faszság az egész.",
+  "dc0650d0b2509bcdcfbae996": "Szerezz 14-4 KORD SSD-ket",
+  "acce49e5f6c8740328a5d758": "Add át a talált információkat",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "Ideje komoly munkába fogni. Sikerült bemérnem az egyik olyan létesítményt, amiről ezeken az operátorokon kívül senki se tud. És ha jól számolok, még ők maguk se jártak ott. A saját embereimet küldöm oda. Csak nem gondoltad komolyan, hogy beengedlek a műveletembe? Ne aggódj, neked is van munkám. Vállald el, nem fogod megbánni. Hogy a fiaim tisztán be- és kijussanak, le kell kötnünk azoknak az operátoroknak a figyelmét, és kell egy kis káosz. Gondolom, mostanra már összegyűjtöttél jó pár darabot a felszerelésükből. Használd arra, hogy összezavard a műveletüket.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Pontosan erre volt szükségem. Az embereim már úton vannak, de a te részedet előre félretettem, úgyhogy menj, és vedd át. Még valami. A fiaimnak jól jöhet valaki, aki fedezi a hátukat, úgyhogy maradj elérhető.",
+  "f8e9707d2ac1adeb9fe83707": "Ölj meg Black Division operátorokat, miközben Black Division lemezhordozó mellényt viselsz",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "Jó, hogy nem tűntél el. Még a te segítségeddel is kiszúrták valahogy az embereimet. Az utolsó szálig megölték őket visszafelé, amikor az útjuk egy szakaszán a belváros közepén vágtak át. De mielőtt ez megtörtént, a csapatom jelentette, hogy találtak egy strapabíró laptopot, amit nagyon komoly biztonsági rendszer véd. Támadás esetén a fiaimnak el kellett rejteniük az egyik ottani, belvárosi rejtekhelyen. Nincs okom kételkedni bennük, úgyhogy a gépnek még ott kell lennie. Nézd át azokat a rejtekhelyeket, találd meg a laptopot, és hozd el nekem. Bármit is tároltak egy ilyen lezárt TerraGroup-létesítményben, sokat fog érni, még ha nem is közvetlenül.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "Nem láttad az embereim holttestét a rejtekhelyeknél? Akkor sikerült elcsalniuk onnan azokat az operátorokat, mielőtt elestek. Az jó. Én nem valami olcsó szélhámos vagyok. Ha megállapodok valamiben, azt be is tartom. A jutalmad már vár. Menj, vedd át.",
+  "6a4f64f1ca96a0831f08433a failMessage": "Még jó, hogy nem bízom kívülállókban. Ritka lehetőséget kaptál, hogy velem dolgozz, és elbasztad valami naiv faszság miatt, amivel Mechanic etetett. Számíthattam volna rá. Tűnj innen, zsoldos.",
+  "b90d51bef00228bca2339d1a": "Találd meg a laptopot Fence rejtekhelyén a Streets of Tarkov területén",
+  "0a8398bd9116a29b5e1e703d": "Add át a talált tárgyat",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Helló. Tudom, hogy mostanában Fence-szel dolgozol. Nem foglak kioktatni arról, milyen kockázatokkal jár üzletelni vele, de valamit el kell mondanom. Valahogy sikerült rábukkannia olyan TerraGroup-létesítményekre, amiket soha sehol nem említettek, és most anyagokat meg felszereléseket hord ki belőlük. Gondold végig, mi rejtőzhet az ilyen helyeken, ha még az emberkísérletekre és a halálos vírusokra is könnyebb volt fényt deríteni, mint ezekre a titkos létesítményekre. Fence-t már rég nem érdekli a külvilág, és őszintén szólva én se nagyon érzem már magam a részének. De ez nem jelenti azt, hogy a józan észt ki kell dobni az ablakon. Hatalmas kockázat ilyen anyagokat olyasvalaki kezébe adni, aki bárkinek eladná őket, aki hajlandó fizetni. Ha akarod, előbb olvasd el te magad ezeket a dokumentumokat. Odaadom a kulcsokat, amikkel megpróbálhatod feltörni a titkosítást. Remélem, jól döntesz, és nekem hozod el azt a laptopot.",
+  "6a4f658002d214b87f065c47 finishMessage": "Örülök, hogy az én oldalamon állsz. Egy darabig azt hittem, tényleg eladod az adatokat Fence-nek. Őszintén szólva nem is lepett volna meg, látva, merre tart ez a világ... De a hozzád hasonlók reményt adnak, hogy ebből valamennyit talán még helyre tudunk hozni anélkül, hogy közben megölnénk egymást.",
+  "6a4f658002d214b87f065c47 failMessage": "Nem hiszem, hogy tudatosan döntöttél így. Talán elkapkodtad, vagy talán alábecsülted a következményeket. Most már csak abban reménykedhetünk, hogy azt a létesítményt és az ott lévő adatokat nem azért titkosították, mert annyira veszélyesek vagy fontosak. Bár az igazat megvallva, ezt magam se hiszem...",
+  "229d1a927bbc1d087b6cf9d5": "Fejtsd vissza a titkos létesítményből származó laptop adatait",
+  "40c8444efce3b3feaccd4de1": "Olvasd el a Fence laptopjáról kinyert adatokat",
+  "877b551afd428c25d30b94ba": "Add át a laptopot",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Helló. Ezt nem hagyhatom tovább figyelmen kívül. Nemrég beszéltünk azokról az anyagokról, amiket a Black Division hord ki Tarkovból. Akkor már meghoztad a döntésedet, de most megint a segítségedet kérem. Az információim szerint ezek az operátorok minden más erőt kiszorítottak a TerraGroup laboratóriumából, és most rendszeresen visszajárnak oda. Talán keresnek valamit, vagy talán teljesen kipakolják a helyet. Akárhogy is, nekünk ez csak kockázat. Mi van, ha a várost csak azért nem tették még a földdel egyenlővé, mert van ott valami egyszerű szürke mappa, benne egy kémiai képlettel? Ezt az elméletet inkább nem próbálnám ki a saját bőrömön. Meg kell tisztítanunk a létesítményt, vagy legalább le kell lassítanunk a Black Division műveletét. Minden erőforrást megadok, amit csak tudok, de szükségem van rá, hogy te személyesen is részt vegyél.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Nem tudom, mennyit változtattunk az általános erőviszonyokon. Mindenesetre most nem szabad lankadnia a figyelmünknek. Megteszek mindent, hogy többet megtudjak arról, hogyan hangolják össze az erőiket. Szólok, amint ígéretes nyomra bukkanok.",
+  "40180d6f502dd8d90f687a9d": "Ölj meg Black Division operátorokat a The Lab területén",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Gyere, ülj le, minek ácsorognál... Nem futottál össze idefelé azokkal a fekete ruhás katonákkal, ugye? Jól van. Partisan nemrég visszavonulás közben összetalálkozott velük, és alig úszta meg élve. Tenni kell velük valamit, különben ennek rossz vége lesz. És nem olyan fosztogatásról beszélek, amit a Scavek művelnek. Ez sokkal komolyabb fenyegetés. Azok a katonák veszélyesebbek mindenkinél, akivel eddig dolgunk volt. És pont ezért lenne hiba szemtől szemben nekik menni. Nem véletlen, hogy a vadász csapdát állít, és nem késsel ront a farkasokra. Ezek a katonák folyton a mi gyógyüdülőnk környékét kutatják át. Ott csapunk le rájuk. Azt akarom, hogy telepíts TNT-tölteteket a terület minden bejáratához. Partisan a közeli erdőben helyezkedik el, és végez a csoporttal, ha a robbanások már megtették a magukét.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "Azt hiszem, pár robbanást magam is hallottam. Úgy hangzik, Partisan rendezte a számlát azokkal, akik a múltkor rátámadtak. Ismerned kell az ellenségedet, és ismerned kell a saját határaidat. Ezúttal bevált, de ezzel még nincs vége. Úgyhogy vigyázz magadra, és ne keresd a bajt.",
+  "313fd1ce1f0b5a2f57b83810": "Helyezz el egy TP-200 TNT-t a Health Resort nyugati kerítésének résénél a Shoreline területén",
+  "e3b1f2de749b1faa0cf54833": "Helyezz el egy TP-200 TNT-t a Health Resort északi kerítésének résénél a Shoreline területén",
+  "e665588f840c29b786b9a306": "Helyezz el egy TP-200 TNT-t a Health Resort keleti kerítésének résénél a Shoreline területén",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Vissza a műveletünkhöz. Bemértem a rádióadások forrásait. Ezek a jelforrások korábban nem voltak ott, és az elhelyezkedésük arra utal, hogy valaki egész hálózatot épített ki átjátszóállomásokból, hogy egy nagy területen teljes lefedettséget biztosítson. A saját szememmel nem láttam ezeket az átjátszókat, de meg vagyok győződve róla, hogy a Black Division infrastruktúrájához tartoznak. Ezekkel hangolják össze a műveleteiket, és így van minden osztaguknak teljes képe a helyzetről. Tarkovban ez hatalmas előny, és ezt az előnyt mi elvehetjük tőlük. Segítesz? Nézd át a magaslatokat, és különösen figyelj a legmagasabb építményekre: antennákra, tornyokra, kéményekre meg hasonlókra. Valahol odafent szerelte fel a Black Division az átjátszóállomásait. Vigyél magaddal távcsövet, és keress két rádiót, amit egyetlen egységként szereltek össze. Ha megtaláltad őket, semmisítsd meg mindet.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Szép munka, barátom. Reméljük, ez lelassítja őket, legalább egy időre.",
+  "6a6005143f5f3400df29df08": "Semmisítsd meg az adót a gyárkéményen, a befejezetlen építkezés közelében a Customs területén",
+  "6a6005291934f2a1dc8149fe": "Semmisítsd meg az adót a villanyvezeték tornyán a Customs területén",
+  "6a600538ae3ecd4fe4cd0dc3": "Semmisítsd meg az adót a hegytetőn a Woods területén",
+  "6a60053cfb7fdb4890ce1cf6": "Semmisítsd meg az adót a mobiltelefon-átjátszó tornyon a Woods területén",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Azt hiszem, rájöttem, mit keresnek. A laptopok, amiket a Black Division a TerraGroup létesítményeiből gyűjt össze, mind valamilyen hozzáférési kód töredékeit tartalmazzák... Lehet ez egy univerzális kulcs, vagy akár egy parancs, amivel valami különleges protokollt lehet aktiválni. A minta csak egy első visszafejtés után válik láthatóvá, és akkor is csak néhány laptopon. Egyszerűen nincs időm egyedül elég adatot feldolgozni, úgyhogy a segítséged nélkül nem megy. Ha tudni akarod, mire megy ki valójában a Black Division játéka, keresd azokat a laptopokat, amiken az ő pecsétjük van. Arra kérlek, hogy végezd el az első visszafejtést, vagyis lényegében alkalmazd az első néhány „kulcsot”, mielőtt átveszem a feltörés nagyobbik részét. Adok hozzá útmutatót. Ha kész vagy, másold át az adatokat bármilyen alkalmas adathordozóra, és hozd el nekem. Megfizetem a munkádat, akár megtaláljuk a végén az összes választ, akár nem.",
+  "6a4f7a63e41198323708563b finishMessage": "Köszönöm, hogy elhoztad ezeket a meghajtókat. Már kielemeztem az adatokat több laptopról, amit megszereztünk, és átbeszéltem Elektronikkal. Tévedtem, amikor protokollra gondoltam. Szerintem ez egyszerűen egy elosztott adatbázis. De az informatikai világ kereskedelmi rendszereivel ellentétben ezt az adatbázist egészen másképp építették fel. A TerraGroup láthatóan feláldozta a teljesítményt és a könnyű elérhetőséget a többrétegű biztonságért és a kiterjedt hozzáférés-szabályozási rendszerért. Szinte úgy tűnik, inkább örökre elveszítenék az adatokat, mint hogy illetéktelen kezekbe kerüljenek. Úgyhogy attól tartok, nem tudok semmi érdekeset mondani, amíg nem lesz időm sokkal mélyebbre ásni ezekben a laptopokban.",
+  "12632684c21f7e8c5d232e9f": "Add át egy Black Division rugged laptop adatait",
+
+  // Price for Information (Lightkeeper)
+  "6a4f8263880234875007d5fa description": "Természetesen. Ők nem közönséges zsoldosok. Fontos szerepet játszanak abban, ami most történik, és abban is, ami később fog történni.\n\nDe nem mondok többet annál, mint amennyit tudnod kell. Az útjaitok már keresztezték egymást. Nyilván befolyásolni akarsz valamit. De így semmin sem fogsz változtatni. Csupán egy újabb célpontjukká válsz.\n\nMás megállapodást javaslok. Hozd helyre a hibáidat a saját kezeddel, és talán megosztom veled az információt, amit keresel.\n\nElőször is meg kell tisztítanunk egy útvonalat. Kövesd az utat a parttól az erdőig a katonai bázison át, és számolj fel minden lehetséges fenyegetést útközben. De ha a Black Divisiont látod, semmilyen körülmények között ne bocsátkozz harcba velük.",
+  "6a4f8263880234875007d5fa finishMessage": "Tényleg még mindig nem érted, vagy egyszerűen nem vagy hajlandó elhinni, amit látsz? A USEC a kezdetektől a TerraGroup eszköze volt. És mint minden eszköz, elvesztette az értékét, amint betöltötte a célját. Velük ellentétben azonban a Black Division közvetlenül azoknak felel, akik a világ eseményeinek menetét alakítják. És nem a TerraGroup menedzsereiről beszélek.\n\nA vállalat tarkovi létesítményei már nem szorulnak védelemre. A városnak egy precízebb műszerre van szüksége, amely sebészi pontossággal eltávolít mindent, aminek itt nincs helye. És nem tanácsolnám, hogy beavatkozz a műveletbe.",
+  "a5b9dd7702fe93d59a6ecdb5": "Használd a Shoreline-ról a Lighthouse-ra vezető átjárót (egy raiden belül)",
+  "daa0a73915a25ad6a5107c0b": "Használd a Lighthouse-ról a Reserve-re vezető átjárót (egy raiden belül)",
+  "d4ac418897df5e5c2ba40bce": "Használd a Reserve-ről a Woodsra vezető átjárót (egy raiden belül)",
+  "3e752f0963c137ebc42dd735": "Iktass ki bármilyen 10 célpontot a Black Division kivételével, miközben a többi célt teljesíted",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "A teljes képet akarod látni, de elfelejted, hogy még mindig csak egy eszköz vagy. Ha többet akarsz megtudni, felül kell emelkedned a helyzeten, és el kell feledkezned a konfliktus általad ismert feleiről. Biztos vagy benne, hogy készen állsz erre? Akkor figyelj jól a következő feladatodra. Pontosan követned kell az utasításokat. Először hozd el a tárgyat a 14-es konténerből az Ultra mélygarázsában. Ehhez állítsd helyre az áramellátást az erőműben, aztán menj fel a Burger Spotba, és keresd meg a rejtett panelt a mosdóban. Használd a panelen a #11SR jelű kártyát, majd menj le a TerraGroup biztonsági szobájába a mélygarázsban. Az OLI felőli mozgólépcső és a mélygarázs falán lévő rés mellett van. Odabent egy kar nyitja a 14-es konténert. Maga a konténer a mélygarázsban, az IDEA alatt található, az erőmű felé vezető kijáratnál. A TerraGroup jelzésű zöld konténert keresd. Ha megszerezted a bőröndöt, indulj a belvárosba. Juss el a Pinewood Hotel harmadik szintjén lévő étterembe. Hagyd a bőröndöt az erkélyen. Ezután lőj fel egy sárga jelzőrakétát a föld alá zuhant villamos közelében. És ne feledd: nem lehetnek szemtanúk. Éjszaka hajtsd végre a műveletet, és senkit se hagyj életben, aki láthatott téged. Ha minden kész, térj vissza hozzám.",
+  "6a4f82d2c871d92f960543c6 finishMessage": "Ha elmondtam volna, mi van benne, nem vállaltad volna el ezt a munkát. De ne aggódj, sem vírus, sem sugárzás nincs benne.\n\nEgy dologban igazad volt. A Black Divisionnek a létesítmények megtisztításán túl is vannak feladatai. Tarkovban még mindig vannak olyan minták, amelyek megszerzéséhez a TerraGroup legközelebbi versenytársainak is legalább tíz évre lenne szükségük. Nem mondom el, mik ezek, és azt sem, mire valók.\n\nBizonyos dolgok többet érnek, mint az egész város és mindenki, aki benne él. Az emberek meghalhatnak, de az ajándékoknak át kell jutniuk az új világba. A Black Division tarkovi művelete után semmi sem marad, ami a terv útjában állhatna.",
+  "77290e11928c2ae37676e2a9": "Ölj meg bármilyen célpontot 20:00 és 08:00 között az Interchange területén (egy raiden belül)",
+  "866bf719f6365b5196afb0b3": "Találd meg a rejtett kártyaolvasó panelt a Burger Spot mosdójában az Interchange területén (egy raiden belül)",
+  "bb79b288bb6be0e773534022": "Találd meg a TerraGroup rejtett biztonsági szobáját az Interchange területén (egy raiden belül)",
+  "54bd37365a37aa668bf6ad49": "Találd meg a 14-es konténert az Interchange területén, és juss be (egy raiden belül)",
+  "08ef80dd2e1fe09de81d30db": "Vedd ki a Carbon fiber case nevű tárgyat a 14-es konténerből (egy raiden belül)",
+  "14b2e6fd6c15ae04b0ecd15e": "Használd az Interchange-ről a Streets of Tarkovra vezető átjárót (egy raiden belül)",
+  "7002d9c7e7322c1851882c6d": "Ölj meg bármilyen célpontot 20:00 és 08:00 között a Streets of Tarkov területén (egy raiden belül)",
+  "befcb03860765559ce0263ae": "Rejtsd el a Carbon fiber case nevű tárgyat a Pinewood Hotel éttermének 3. szinti erkélyén a Streets of Tarkov területén (egy raiden belül)",
+  "512a0cfeadf04665648d276a": "Lőj fel egy sárga jelzőrakétát a csatornába zuhant villamosnál a Streets of Tarkov területén (egy raiden belül)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "A teljes képet akarod látni, de elfelejted, hogy még mindig csak egy eszköz vagy. Ha többet akarsz megtudni, felül kell emelkedned a helyzeten, és el kell feledkezned a konfliktus általad ismert feleiről. Biztos vagy benne, hogy készen állsz erre? Akkor figyelj jól a következő feladatodra. Pontosan követned kell az utasításokat. Először hozd el a tárgyat a 14-es konténerből az Ultra mélygarázsában. Ehhez állítsd helyre az áramellátást az erőműben, aztán menj fel a Burger Spotba, és keresd meg a rejtett panelt a mosdóban. Használd a panelen a #11SR jelű kártyát, majd menj le a TerraGroup biztonsági szobájába a mélygarázsban. Az OLI felőli mozgólépcső és a mélygarázs falán lévő rés mellett van. Odabent egy kar nyitja a 14-es konténert. Maga a konténer a mélygarázsban, az IDEA alatt található, az erőmű felé vezető kijáratnál. A TerraGroup jelzésű zöld konténert keresd. Ha megszerezted a bőröndöt, indulj a belvárosba. Juss el a Pinewood Hotel harmadik szintjén lévő étterembe. Hagyd a bőröndöt az erkélyen. Ezután lőj fel egy sárga jelzőrakétát a föld alá zuhant villamos közelében. És ne feledd: nem lehetnek szemtanúk. Éjszaka hajtsd végre a műveletet, és senkit se hagyj életben, aki láthatott téged. Ha minden kész, térj vissza hozzám.",
+  "6a8d4ea68a0ba8e3c5036b95 finishMessage": "Ha elmondtam volna, mi van benne, nem vállaltad volna el ezt a munkát. De ne aggódj, sem vírus, sem sugárzás nincs benne.\n\nEgy dologban igazad volt. A Black Divisionnek a létesítmények megtisztításán túl is vannak feladatai. Tarkovban még mindig vannak olyan minták, amelyek megszerzéséhez a TerraGroup legközelebbi versenytársainak is legalább tíz évre lenne szükségük. Nem mondom el, mik ezek, és azt sem, mire valók.\n\nBizonyos dolgok többet érnek, mint az egész város és mindenki, aki benne él. Az emberek meghalhatnak, de az ajándékoknak át kell jutniuk az új világba. A Black Division tarkovi művelete után semmi sem marad, ami a terv útjában állhatna.",
+  "0638b515eaf091c77466060b": "Jelentkezz Lightkeepernél",
+
+  // Historical Prospects (Lightkeeper)
+  "6a4f82e11b7350af050b2e1c description": "Ezt jobb, ha a Tanúkkal beszéled meg. Ők bármire hajlandók, hogy megláthassák az új világot.\n\nA legtöbben sosem emelkednek fel az új szabályok szerint. De még a legapróbb tettek és események is alappá válnak, amelyre az emberiség az átmenet után támaszkodni fog.\n\nValószínűleg nem fogod megérteni annak a folyamatnak a lényegét, amelynek pusztán azzal is a részévé váltál, hogy Tarkovban vagy. A Black Divisionnek különleges szerep jutott, de még nekik sem rendeltetett újjászületés.\n\nŐk kövezik ki az utat, az ösvényt, amelyre csak kevés kiválasztott léphet. Ha ellenállsz az elkerülhetetlennek, a Black Division érted is eljön. Bölcsebb lenne elfogadnod a valóságot.\n\nA Tanúk azt jelentik, hogy egy PMC-csoport akadályozza a Black Division éjszakai műveleteit. Vess véget ennek, és bizonyítékul vidd el a megöltek dogtagjait a rituális helyekre.",
+  "6a4f82e11b7350af050b2e1c finishMessage": "Megpróbálod túlságosan leegyszerűsíteni a helyzetet. Thomasszal személyesen sosem találkoztam, de értem, hogyan látja a világot. Az SAS-ben töltött évek megtették a magukét, és az incidens után, ami miatt kivonták az aktív szolgálatból... Semmi sem lep meg.\n\nA Black Divisionnél létesítmények megtisztításán és célpontok likvidálásán dolgozik, és valószínűleg máshol sem találna jobb helyet magának. Wedge olyan eszközzé vált, vagy inkább tette magát azzá, amely tökéletesen alkalmas bizonyos feladatokra, de semmi másra nem használható többé.\n\nPersze ő nem hisz az újjászületésben, sem az új rendben, amely utána jön. De a történelem sosem függött azoknak a hitétől vagy véleményétől, akik a malomkövei közé kerültek.",
+  "c984ee1ad51886a001e712a5": "Iktass ki 3 PMC operátort 22:00-08:00 között a Customs területén",
+  "d6eadd47466a63949ea6910f": "Rejts el 3 PMC dogtagot a megjelölt szobában a Customs területén",
+  "7438c8bd06323dcf6965cb2b": "Iktass ki 3 PMC operátort 22:00-08:00 között a Woods területén",
+  "164510d8d6dbd6acdd2702f5": "Rejts el 3 PMC dogtagot az elhagyatott falu megjelölt körében a Woods területén",
+  "2184c8dcf015e8ba1b5b283a": "Iktass ki 3 PMC operátort 22:00-08:00 között a Streets of Tarkov területén",
+  "acac7fc973280b7042c80363": "Rejts el 3 PMC dogtagot a Nikitskaya utca 8. szám alatti második szinti lakás megjelölt körében a Streets of Tarkov területén"
+}

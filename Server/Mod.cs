@@ -13,7 +13,7 @@ public record ModMetadata : IModMetadata
     public string Name { get; init; } = "SeasonalCharacter";
     public string Author { get; init; } = "homelessginger";
     public List<string>? Contributors { get; init; }
-    public SemanticVersioning.Version Version { get; init; } = new("1.4.1");
+    public SemanticVersioning.Version Version { get; init; } = new("1.5.0");
     public SemanticVersioning.Range SptVersion { get; init; } = new("~5.0.1");
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; }
@@ -39,7 +39,7 @@ public sealed class SeasonalCharacterMod(
         data.Handled.UnionWith(SeasonFiles.Own);
         spawns.FixTasks();
         insurance.Prepare();
-        market.Prepare(english);
+        market.Prepare();
         EnablePatches();
 
         try { market.AddOffers(); }

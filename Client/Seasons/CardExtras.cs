@@ -28,7 +28,7 @@ internal static class CardExtras
 
         var parts = new List<string>();
         if (Choice.Now.Tag(id) is { } source) parts.Add(source);
-        if (Choice.Now.Requires(id)) parts.Add("<color=#b8a878>Always on</color>");
+        if (Choice.Now.Requires(id)) parts.Add($"<color=#b8a878>{Words.Say("Always on")}</color>");
         var tags = string.Join(" · ", parts);
         label.text = tags != "" ? $"{text}{TagStart}{tags}</color></size>" : text;
     }

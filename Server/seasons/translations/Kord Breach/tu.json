@@ -1,0 +1,294 @@
+{
+  // The tasks and modifiers of Kord Breach in Turkish. Machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Sigorta Yok",
+  "69c41a19cd28c936320a7523 description": "• Baskın öncesinde eşyalar sigortalanamaz",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Usta Eller",
+  "69c41a86383fc5c9ad03f3d5 description": "• Eşya üretim süresi %50 azalır\n• Üretim yeteneği 51. seviyede başlar",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "Tecrübeli PMC'ler",
+  "69c41adf883efd5e3b09ccae description": "• Karakteriniz %25 daha fazla deneyim kazanır",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Zırh Kıtlığı",
+  "69ce5d9296f3b267fa08f137 description": "• Tarkov genelindeki tüccarlar zırh kıtlığı yaşıyor",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• Belirli haritalarda Black Division operatörleriyle karşılaşılabilir",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Kord Breach Görevleri",
+  "3341473f14047c8323e617a0 description": "• Prapor'dan alınan Uninvited Guests - Part 1 ile başlayan sezon görevleri kullanılabilir\n• Black Division gerektirir",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Sığınakta FiR Şartı Yok",
+  "69ce5eb3e4b79de94a0d78c8 description": "• Sığınak bölgeleri için \"Baskında bulundu\" durumu gerekmez",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofili",
+  "69c3cd003ffdba4e68086bd7 description": "• Kanama ihtimali %25 artar",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporoz",
+  "69c3cddcfb79911cf20022d6 description": "• Uzuv kırılma ihtimali %25 artar\n• Yüksekten düşmek %20 daha fazla hasar verir",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Of, Bu Acıttı!",
+  "69c3d036042c81ad9209eeae description": "• Tüm ilk yardım çantaları%25 daha fazla kaynak harcar",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Beceriksiz",
+  "69c3d21749d7d7c520026425 description": "• Tüm karakter yetenekleri %25 daha yavaş gelişir (Keskin Nişancı Tüfeği hariç)\n• Tüm karakter yetenekleri en fazla 30. seviyeye çıkarılabilir (Üretim hariç)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipsi",
+  "69c3d2acfe3c5632e4045fe8 description": "• Sıvı desteği %15 daha hızlı tükenir",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Kronik Yorgunluk Sendromu",
+  "69c3d35feaf97663fb0bb367 description": "• Enerji %20 daha hızlı tükenir",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Kişilik Yoksunu",
+  "69c3d43030f896ebef0ed357 description": "• Karizma yeteneği geliştirilemez\n• Tüccarlardaki tüm eşyalar %20 daha pahalıdır",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Taze yara durumu oluştuktan sonra baskın bitene kadar giderilemez",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alerjik",
+  "69c3d6a9af28f094100fe128 description": "• Provisions veya Medication kategorisinden rastgele 3 eşyaya alerjiniz olur",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Bit Pazarı Yok",
+  "69c3da8fc0e4deb02605f3c9 description": "• Bit Pazarı'nda oyuncularla ticaret yapılamaz",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maraton Koşucusu",
+  "69c3e8d8af28f094100fe130 description": "• Kol ve bacak staminası %20 daha yavaş tükenir",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Çalı Çocuğu",
+  "69c405a9d7a7b2ca660e0c56 description": "• Bitki örtüsünde yürürken çıkan gürültü ve yavaşlama %75 azalır",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Meyve Suyu Vakti",
+  "69c406731d8aec4a2b0551bd description": "• Meyve suyu içmek 60 saniye boyunca Ağrı kesici etkisi verir",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Sokak Haracı",
+  "69c40cb782362c4aff041510 description": "• Haftada bir kez bazı Scav'lar size haraç öder",
+  "69c40cb782362c4aff041510 mail": "Buralı birkaç Scav bunu size bıraktı. Huzuru korumak içinmiş.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Tarkov Tetikçisi",
+  "69c40e131f8903ce7a06984c description": "• Keskin Nişancı Tüfeği yeteneğinin gelişim hızı %100 artar\n• Keskin Nişancı Tüfeği yeteneği 25. seviyede başlar",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Diyet",
+  "69c40f9f9b5263783d0fe51d description": "• Tüm yiyecek ve içecekler %50 daha az kaynak harcar",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofili",
+  "69c4116a383fc5c9ad03f3d1 description": "• Kanama ihtimali %25 azalır",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hipodipsi",
+  "69c411d8883efd5e3b09ccab description": "• Sıvı desteği %20 daha yavaş tükenir",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifaji",
+  "69c412519b5263783d0fe520 description": "• Enerji %20 daha yavaş tükenir",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Sağlam Kemikler",
+  "69c41632d7a7b2ca660e0c59 description": "• Uzuv kırılma ihtimali %25 azalır\n• Yüksekten düşmek %20 daha az hasar verir",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Üçüncü Bacak",
+  "69ce62886e199f4bbe0ab19b description": "• Hareket hızı %1 azalır\n• Therapist'ten eşya satın almak %5 daha ucuzdur",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Kappa Protokolü",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Hemen Güvenli Kappa sandığı alırsınız",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Kappa Protokolü: güvenli konteyneriniz ekte. Onu kaybetmeyin.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Dahi",
+  "6a578102e7737aa469066518 description": "• Kazanılan yetenek deneyimi %30 artar",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Şanslı",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Şanssız",
+  "6a578ac032cea863f505beed description": "• Şanssızlığınız bazen vahim sonuçlar doğurabilir",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Bitkinlik",
+  "69c3ce913ffdba4e68086bdb description": "• Kol ve bacak staminası %20 daha yavaş yenilenir\n• Kol ve bacak staminası 10 azalır",
+  // Safecracker
+  "69c405332f253132020be099 name": "Kasa Hırsızı",
+  "69c405332f253132020be099 description": "• Mekanik anahtarlar kullanıldığında %25 ihtimalle yıpranmaz",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Denizci Nostaljisi",
+  "69c40ae21d8aec4a2b0551c2 description": "• Konserve balık yemek 30 saniye boyunca Sağlık yenilenmesi (+2) etkisi verir",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Gençlik",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Enerji %20 daha yavaş tükenir\n• Kol ve bacak staminası 10 artar",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Herkül",
+  "69c410831f8903ce7a06984f description": "• Güç ve Dayanıklılık yetenekleri 15. seviyede başlar",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Depar Ustası",
+  "69c41111cd28c936320a7520 description": "• Koşma hızı %5 artar",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Vasat",
+  "69ce64064e0a1c7ca20781d3 description": "• Tüm karakter yetenekleri 25. seviyeye ayarlanır ancak daha fazla geliştirilemez (Üretim yeteneği hariç)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Geriden Gelen",
+  "6a578b8c5372fb646802e5fa description": "• Sezona herkesten geç başladınız ama sizi gözden çıkarmak için henüz erken.\n• +4 ek Modifier Puanı.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Bozuk Güvenli Konteyner",
+  "69c3da13eaf97663fb0bb36d description": "• Güvenli konteynere yalnızca nakit para, anahtar, künye, özel ekipman, belirli konteynerler ve Battle Pass belgeleri konabilir",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Bedava Puan",
+  "8ed9fdc437c1844129fcff30 description": "• Hile: 10000 puan verir, başka hiçbir etkisi yoktur",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "Ha, sen misin? Hâlâ hayatta olduğunu görmek güzel... Birileri adamlarımı temizliyor, hem de manga manga, anladın mı? Bir anda ortadan kayboluyorlar. Üstelik kimse bir talepte de bulunmadı! Bunu yapan piçleri bulacağım, ona hiç şüphen olmasın. Ama şu an bekletemeyeceğim bir işim var. Bana yardım edebilir misin? En acili, sahilden alıp kuzeydeki bir müşteriye ulaştırmam gereken bir teknik ekipman. Plana göre benimkiler onu limandaki bağlantımızdan alıp BTR sürücüsüne teslim edecekti. Ama onlardan hiç ses çıkmadı! Adamlarımı, en azından paketi arayabilir misin? Bence kıyı boyunda bir yerde saldırıya uğradılar, o yüzden aramaya oradan başla.",
+  "6a4f528221e50974ab006f6f finishMessage": "İşi bitirdiğin için sağ ol. Müşteri o ekipmanı bekleyip duruyordu. Artık bu belanın ikinci kısmına geçip adamlarımı kimin avladığını bulabiliriz.",
+  "6a4f536ffbc8e969860a978a": "Sahil Şeridi'nde Case with military equipment'ı bulun",
+  "43384ffe92152c7b498be62e": "Sahil Şeridi'nde Sordi kulesinin yanındaki kulübeyi kontrol edin",
+  "807bed5ed66e720e558e2701": "Sahil Şeridi'nde meteoroloji istasyonunun ikinci katını kontrol edin",
+  "d700eb38581b05048f9afceb": "Sahil Şeridi'nde hidroelektrik santralini kontrol edin",
+  "b15d5ea68b9bec9b2a795ef6": "Case with military equipment'ı BTR Sürücüsü'ne götürün",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Genç adam. Tarkov'da, bilinmeyen bir PMC'den gelen uzman bir ekibin faaliyete geçtiğini eminim duymuşsundur. Aldığım bilgiye göre yerel grupların hiçbiriyle bağlantıları yok, bu da onları potansiyel olarak faydalı kılıyor. Belli bir mesele için onlarla temas kurmak istiyorum. Ayrıntıları açıklayamam, senden pazarlık yapmanı da istemeyeceğim. Tek yapman gereken, teklifimi içeren bir mektubu ulaştırmak. Mektubu TerraGroup merkezinin ikinci katındaki resepsiyona bırak. Dikkat çekmemeye çalış. Hiçbir koşulda işaret fişeği kullanma ve Skier'in şoförüyle karşılaşma! En iyisi, yakındaki yüksek binanın altındaki yeraltı geçidinden ya da eski Emercom kontrol noktasından çıkman. Ve elbette mektubun içeriği gizlidir. Açmaya kalkarsan haberim olur.",
+  "6a4f83001b7350af050b2e1f finishMessage": "Mektubu doğru yere bıraktın, değil mi? Henüz benimle kimse temasa geçmedi... Ama bu artık seni ilgilendirmiyor. İşte ödülün.",
+  "e11c872b9d943ead62ce13d4": "Therapist'in mektubunu Ground Zero'daki TerraGroup ofisinin ikinci katındaki resepsiyona saklayın (Tek baskında)",
+  "33b5da213c796b5334f98eab": "Bölgeden Nakatani Bodrum Merdiveni veya Emercom Checkpoint çıkışını kullanarak ayrılın (Tek baskında)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "Prapor seni çoktan bilgilendirmiştir. Kıyı tarafından bir sürü silah sesi duydum, yani adamlarının sağ çıktığına pek bel bağlamam. O kasayla gelmeni bekliyorum. Önemli bir teslimat!",
+  "6a4f53f6be2cd3a87c0b708d finishMessage": "Yardımın için sağ ol. Sen olmasan hâlâ müşteriyle arayı düzeltmeye çalışıyor olurdum...",
+  "6a4f54977f8bf26ebdf5efd0": "Case with military equipment'ı ele geçirip teslim edin",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Pekâlâ, bu yarrak kafalılar hakkında istihbarat toplama vakti geldi. Sahada sen onlara hiç rastlamadın, değil mi? Neyse, boş ver. Zaten bana anlatacak pek bir şeyin olmazdı. Bildiğim şu: Ne BEAR'lar ne de USEC'ler, ve en çok TerraGroup tesisleriyle ilgileniyorlar. Ama bunların hepsini doğrulamam lazım. Bu heriflerin kullanıyor olabileceği güzergâhlara gözetleme kurabilir misin? Duyduğuma göre açık alanlardan uzak duruyorlar, o yüzden önce şehre git. Orada bir şey bulma ihtimalin daha yüksek. Kıyıya da bak. O piçler bir şekilde ekibimi orada pusuya düşürmeyi başardı...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "İyi yerler seçtin mi? Eh, umalım da oltaya bir şey takılsın. Şehirdeki bir ekibimden daha ses kesildi, ben de geri kalan herkese şimdilik başlarını eğip beklemelerini emrettim. Artık elimizden gelen tek şey, kameralarının ne yakalayacağını bekleyip görmek.",
+  "9701faf1cae457c0831ac231": "Sahil Şeridi'nde hidroelektrik santralinin yanındaki Ural'a bir WI-FI Camera yerleştirin",
+  "3f957c309e835aced460c597": "Sahil Şeridi'nde kaçakçı üssünün yakınındaki dere kenarında bulunan ekskavatöre bir WI-FI Camera yerleştirin",
+  "bcee43762846c3c9313c161a": "Ground Zero'da Mira Ave yanındaki yük kamyonunun kabinine bir WI-FI Camera yerleştirin",
+  "2e9c4cbd357ef2a577373b10": "Ground Zero'da yer altı tünelindeki sarı otobüse bir WI-FI Camera yerleştirin",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "Sonunda iyi bir haber, amına koyayım! O götler şehirdeki birkaç kameraya yakalandı. Bütün manga siyahlar içinde, teçhizatları kesinlikle Rus malı değil ama USEC ekipmanına da benzemiyor. Demek ki birileri onları sınırdan geçirmiş ve buraya dostça niyetlerle gelmedikleri de kesin. Bütün yollarımızı kesmeden karşılık vermemiz lazım. Bana teçhizatlarından biraz getirebilir misin? Bu işlerden anlayan bir dostum var. Belki kiminle savaşa girmek üzere olduğumuzu o söyleyebilir. Bana vücut zırhları ya da hücum yelekleri lazım.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Mükemmel iş. Şu an böyle savaşçıları senden başka kimse indiremezdi bence. Böyle askerlerin nerede yetiştirildiğini ve onları Tarkov'a hangi piçin gönderdiğini ne kadar erken öğrenirsek o kadar iyi... Bunun arkasında kim varsa kaynağı bol, hırsı daha da büyük.",
+  "2d440023af8086eaf7206d6e": "Herhangi bir Black Division plaka taşıyıcısı teslim edin",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "O siyahlı heriflerin peşine tekrar düşmedin, değil mi? Boğazımıza kadar boka battık... Teçhizatlarını teslim eder etmez bana bir telefon geldi. En tepeden. Bu işe karışmamamı, o birlikle çatışmaya girmememi ve bütün gözetleme noktalarını kaldırmamı söylediler. Peki kaybettiğim adamların hesabını kim verecek, ha? Söyle bana, o cephe gerisi fareleri gelip ölenlerin yerini mi dolduracak? Ama elimden bir sikim gelmiyor. Kurcalamaya devam edersek bunun sonuçları olur. Bunu gayet açık belirttiler. Beni, kurduğum her şeyle birlikte silip atabilirler, seni de arada çiğneyip tükürürler. Bundan bir an bile şüphe etme. Yani kameraların sökülmesi lazım. Halledebilir misin?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "Bu iş tam bir rezalete döndü ama yapacak bir şey yok. Başını eğ ve hayatta kal. Bu misafirler etraftayken Tarkov çok daha tehlikeli bir yer oldu.",
+  "2cc00f0e2608d1376c4da18c": "Sahil Şeridi'nde hidroelektrik santralinin yanındaki Ural'dan WI-FI Camera'yı geri alın",
+  "41a3c9245c20c115c5f97930": "Kamerayı teslim edin",
+  "597820c48cd85c65eb5801d8": "Sahil Şeridi'nde kaçakçı üssünün yakınındaki dere kenarında bulunan ekskavatörden WI-FI Camera'yı geri alın",
+  "a941ca3d691f19b368fe1ff7": "Kamerayı teslim edin",
+  "e6e92d21587a2029cfae1e2c": "Ground Zero'da Mira Ave yanındaki yük kamyonunun kabininden WI-FI Camera'yı geri alın",
+  "a26b040febcd3dbb08a2fbb2": "Kamerayı teslim edin",
+  "0970c1d42ad446ba3262f52d": "Ground Zero'da yer altı tünelindeki sarı otobüsten WI-FI Camera'yı geri alın",
+  "73ed6fc3ac62ebf0e60bd1ba": "Kamerayı teslim edin",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "Selam kardeşim! O siyah üniformalı “misafirlere” rastladın mı diye sormayacağım bile. Buraya tesadüfen gelmediğini tahmin ettim. Bu konuda sana bir işim olacağını biliyordun, değil mi? Elime ulaşan her örnekten belli ki bu herifler işin ehli. Bu yüzden aynı özelliklere, en azından aynı kamuflaja sahip teçhizat isteyenlerin kapıma yığılması hiç şaşırtıcı değil... Böyle bir fırsatı kaçırırsam aptallık etmiş olurum. Giydikleri her şeyin eksiksiz bir dökümüne ihtiyacım var. O elime geçtiğinde kendi versiyonlarımı hazırlayabilirim, hatta belki bütün takımlarının birebir kopyasını bile yaparım. Merak etme, ilk sen sahip olacaksın! Yeter ki beni yarı yolda bırakma, tamam mı?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "İşte bu be! Gerçi zırh plakalarının eksik olması biraz garip... ama bu ufak bir ayrıntı. Önemli olan, ihtiyacım olan her şeyi getirmiş olman. Sağ ol! Şimdi işe koyulma sırası bende. Sonra yine uğra, sana yeni bir şeyim olacak.",
+  "e534660821534451853aebb2": "Baskında bulunan öğeyi teslim edin: First Spear Siege-R Optimized M.A.S.S. Plate Carrier (Black Division)",
+  "ce00911289ec8df9089e8ca4": "Baskında bulunan öğeyi teslim edin: Spiritus Systems LV-119 Plate Carrier (Black Division V2)",
+  "746a15b17a648b33b001fd52": "Baskında bulunan öğeyi teslim edin: Ferro Concepts FCPC V5 Plate Carrier (Black Division)",
+  "6aa3298a1eb459458d3a6146": "Baskında bulunan öğeyi teslim edin: Spiritus Systems LV-119 Plate Carrier (Black Division V1)",
+  "bc4c612bb38b06f356062ea4": "Baskında bulunan öğeyi teslim edin: Tasmanian Tiger Modular Pack 45 Plus (MultiCam Black)",
+  "0d6a133957c64933c0a37b02": "Baskında bulunan öğeyi teslim edin: Mystery Ranch 2 Day Assault Pack (Black)",
+  "bcd585f6a4836f5fb909cf38": "Baskında bulunan öğeyi teslim edin: Mystery Ranch NICE Frame Load Sling",
+  "e60d28d93dbdd9295d743ffc": "Baskında bulunan öğeyi teslim edin: Avon M53A1 gas mask",
+  "36d35905b8ff8bbda1fffd41": "Baskında bulunan öğeyi teslim edin: Gentex Ops-Core SOTR respirator",
+  "383f1df1b09f18b7f2e9e68e": "Baskında bulunan öğeyi teslim edin: Gatorz Specter MILSPEC ballistic glasses",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Tarkov'un küçük çatışmasındaki yeni oyuncuyu eminim çoktan duymuşsundur. Bu tür bir işi herkese teklif etmem ama bu birlik dikkatimi çekti ve bilgiyi doğrudan kaynağından istiyorum. Sen de burada devreye giriyorsun. Adamlarım şimdiye kadar bu savaşçılardan hiçbirini ele geçiremedi. Sanki hep daha güçlü konumdalar ve onları asla gafil avlayamıyorsun... Yani senin için riskler her zamankinden yüksek olacak. Ama hedefleri ve planları hakkında daha fazlasını bilmek istiyorum ve Prapor'un aksine, bana geri çekil diyebilecek kimse yok. İlk ihtiyacımız olan, haberleşmelerini dinlemek. Bunun için de manga liderlerinin üzerinde taşıdığı güncel şifreleme anahtarları lazım. Sence onları alabilir misin?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "Bunları ne zamandır üzerinde taşıyorsun? Yakında geçerlilikleri kalmaz. Ver onları bana. Daha fazla bilgi topladığımda seni çağırırım.",
+  "622bbb73975c1f929ffe0461": "Black Division encryption keys'i ele geçirin",
+  "bf0f91f318d9dfec67f4430e": "Bulunan öğeyi teslim edin",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "Kodların işe yaradı, küçük bir ödülü hak ettin. Telsizcileri izinsiz sinyali epey çabuk fark edip telsiz sessizliğine geçti. Yine de artık elimizde en azından üzerinde çalışacak bir şey var. O birlik günde birkaç operasyon yürütüyor. Dinlediğimiz operasyonların hepsi TerraGroup belgelerinin ve malzemelerinin çıkarılmasıyla ilgiliydi. Varlığından bile haberim olmayan birkaç tesisi yok etmekten de bahsettiler. Gerçi belki de o sırada dinlendiklerini çoktan anlamışlardı ve bize palavra sıkıyorlardı. Her hâlükârda, şimdi şehirden çıkarmaya çalıştıkları malzemelerden bir numuneye ihtiyacım var. Bu veriler için kaynak harcamaya değer mi, onu anlamamız lazım. Bana değerli bir şey getir, ödül seni hayal kırıklığına uğratmaz.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Demek gizli belgeleri taşımak için bu tür çantalar kullanıyorlar? Anlaşılan o kadar çok malzeme çıkarıyorlar ki artık güvenli konteynerler bile yetmiyor. Ya da belki bu çantalarla verilerin bir kısmını sınırdan kaçırma şanslarının daha yüksek olduğunu düşünüyorlar. Ne bileyim amına koyayım. Ortadan kaybolma. Sana daha çok iş çıkacak.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Baskında bir Briefcase with documents bulun",
+  "196db518c2a763fcf0be5674": "Bulunan öğeyi teslim edin",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Getirdiğin belgeler hoşuma gitti. Ama dijital depolama aygıtlarında çok daha fazla bilgi vardır ve onlar da o küçük dosyalarla birlikte kesinlikle tahliye ediliyor. Hatta bir şekilde etiketlenmiş ya da mühürlenmiş bile olabilirler. Şimdilik kendi adamlarımı riske atmaya niyetim yok, o yüzden bu iş senin. Kamplarını bulma şansının pek olduğunu sanmıyorum, yani plan aynı: Onları zaten bildiğin bölgelerde yakala ve iyi bir ganimet çıkmasını um. Bulduğun, içinde veri olan her sabit diski bana getir. Sorun var mı?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "Şimdilik bu kadarı yeter. İnsan merak ediyor, bu operatörler TerraGroup tesislerini yağmalamayı bitirdiğinde oralarda geriye bir şey kalıyor mu acaba. Bu kadar veriye bakınca, her TerraGroup tesisi hakkında önceden ayrıntılı bilgiye sahip oldukları ortada: konumlar, erişim kodları ve diğer her şey. Bende bile olmayan şeyler. Peki ya bölgedeki bilinmeyen tesislerle ilgili o söylentiler? Demek palavra değilmiş.",
+  "dc0650d0b2509bcdcfbae996": "14-4 KORD SSD'leri ele geçirin",
+  "acce49e5f6c8740328a5d758": "Bulunan istihbaratı teslim edin",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "Ciddi bir iş yapma vakti geldi. Bu operatörler dışında kimsenin bilmediği tesislerden birinin yerini tam olarak belirlemeyi başardım. Hesaplarım doğruysa kendileri de henüz oraya gitmedi. O tesise kendi adamlarımı gönderiyorum. Operasyonumun içine girmene izin vereceğimi sanmadın herhalde, değil mi? Merak etme, yine de sana bir işim var. Kabul et, pişman olmazsın. Adamlarımın temiz bir şekilde girip çıkabilmesi için o operatörleri oyalamamız ve biraz ortalığı karıştırmamız lazım. Tahminimce şimdiye kadar teçhizatlarından epeyce toplamışsındır? Onu kullanıp operasyonlarını altüst et.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Tam da ihtiyacım olan buydu. Adamlarım çoktan yola çıktı ama senin payını önceden ayırdım, git al. Bir şey daha var. Adamlarımın arkasını kollayacak birine ihtiyacı olabilir, o yüzden irtibatı koparmasan iyi edersin.",
+  "f8e9707d2ac1adeb9fe83707": "Black Division plaka taşıyıcısı giyerken Black Division operatörlerini öldürün",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "İyi ki ortadan kaybolmamışsın. Senin yardımına rağmen adamlarımı bir şekilde fark etmişler. Dönüş yolunda, güzergâhın şehir merkezinin göbeğinden geçen kısmında hepsi tek tek öldürüldü. Ama bundan önce ekibim, ciddi bir güvenlikle korunan dayanıklı bir dizüstü bilgisayar bulduğunu bildirdi. Saldırı sırasında adamlarımın onu merkezdeki gizli zulalardan birine saklaması gerekiyordu. Onlardan şüphe etmem için bir sebep yok, yani donanım hâlâ orada olmalı. O zulaları kontrol et, dizüstü bilgisayarı bul ve bana getir. Öyle mühürlü bir TerraGroup tesisinde saklanan her ne ise, doğrudan olmasa bile çok değerli olacaktır.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "Zulaların yakınında adamlarımın cesetlerini görmedin mi? O zaman düşmeden önce o operatörleri oradan uzaklaştırmayı başarmışlar. Bu iyi. Ben ucuz bir üçkâğıtçı değilim. Bir anlaşma yaptım mı, sözümü tutarım. Ödülün çoktan hazır. Git al.",
+  "6a4f64f1ca96a0831f08433a failMessage": "İyi ki dışarıdan kimseye güvenmiyorum. Benimle çalışmak için eline nadir bir fırsat geçmişti, sen de Mechanic'in sana yutturduğu saf saf palavralar yüzünden içine sıçtın. Bunu tahmin etmeliydim. Siktir git, paralı asker.",
+  "b90d51bef00228bca2339d1a": "Streets of Tarkov'da Fence'in zulasındaki dizüstü bilgisayarı bulun",
+  "0a8398bd9116a29b5e1e703d": "Bulunan öğeyi teslim edin",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Merhaba. Son zamanlarda Fence'le çalıştığını biliyorum. Onunla iş yapmanın riskleri hakkında sana nutuk çekecek değilim ama söylemem gereken bir şey var. Bir şekilde, hiçbir yerde adı geçmeyen TerraGroup tesislerinin yerini bulmayı başardı ve şimdi oralardan malzeme ve ekipman taşıyor. Düşünsene, insan deneylerini ve ölümcül virüsleri ortaya çıkarmak bile bu gizli tesisleri bulmaktan daha kolay olduysa, öyle yerlerde neler saklanıyor olabilir. Fence dış dünyayı umursamayı uzun zaman önce bıraktı ve dürüst olmak gerekirse, ben de artık kendimi onun bir parçası gibi hissetmiyorum. Ama bu, sağduyuyu bir kenara atacağız demek değil. Bu tür malzemeleri, parasını veren herkese satacak birinin eline bırakmak muazzam bir risk. İstersen önce bu belgeleri kendin oku. Şifreyi kırmayı deneyebilmen için sana anahtarları vereceğim. Umarım doğru seçimi yapar ve o dizüstü bilgisayarı bana getirirsin.",
+  "6a4f658002d214b87f065c47 finishMessage": "Benim tarafımda olmana sevindim. Bir ara verileri gerçekten Fence'e satacağını düşündüm. Açıkçası, bu dünyanın gittiği yöne bakılırsa buna şaşırmazdım da... Ama senin gibi insanlar bana, bu süreçte birbirimizi öldürmeden bir şeyleri hâlâ düzeltebileceğimize dair umut veriyor.",
+  "6a4f658002d214b87f065c47 failMessage": "Bu seçimi bilerek yaptığına inanmıyorum. Belki acele ettin, belki de sonuçlarını hafife aldın. Artık tek yapabileceğimiz, o tesisin ve içindeki verilerin tehlikeli ya da önemli oldukları için değil, başka sebeplerle gizli tutulduğunu ummak. Gerçi doğruyu söylemek gerekirse, buna ben de inanmıyorum...",
+  "229d1a927bbc1d087b6cf9d5": "Gizli tesisten çıkan dizüstü bilgisayardaki verilerin şifresini çözün",
+  "40c8444efce3b3feaccd4de1": "Fence'in dizüstü bilgisayarından kurtarılan verileri okuyun",
+  "877b551afd428c25d30b94ba": "Dizüstü bilgisayarı teslim edin",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Merhaba. Bunu artık görmezden gelemem. Kısa süre önce Black Division'ın Tarkov'dan çıkardığı malzemeler hakkında konuşmuştuk. O zaman kararını zaten vermiştin ama senden bir kez daha yardım istiyorum. Aldığım bilgiye göre bu operatörler diğer bütün güçleri TerraGroup laboratuvarından sürüp atmış ve şimdi oraya düzenli olarak geri dönüyorlar. Belki bir şey arıyorlar, belki de orayı tamamen boşaltıyorlar. Her iki durumda da bu bizim için riskten başka bir şey değil. Ya şehrin hâlâ yerle bir edilmemesinin tek sebebi, içinde kimyasal bir formül bulunan sıradan gri bir klasörse? Bu teoriyi bizzat sınamak istemem. Tesisi temizlememiz ya da en azından Black Division'ın operasyonunu yavaşlatmamız gerek. Elimden gelen bütün kaynakları sağlarım ama senin de doğrudan işin içinde olman lazım.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Genel güç dengesini ne kadar değiştirdik bilmiyorum. Her hâlükârda, şimdi gardımızı indirmenin zamanı değil. Kuvvetlerinin nasıl koordine edildiği hakkında daha fazlasını öğrenmek için elimden geleni yapacağım. Umut verici bir ipucu bulur bulmaz sana haber veririm.",
+  "40180d6f502dd8d90f687a9d": "The Lab'de Black Division operatörlerini öldürün",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Gel, otur hele, ayakta dikilmenin anlamı yok... Buraya gelirken o karalar giymiş askerlere rastlamadın, değil mi? İyi. Partisan geçenlerde geri çekilirken onlarla karşılaştı, canını zor kurtardı. Onlar için bir şey yapmak lazım, yoksa bu işin sonu kötü olacak. Scav'ların yaptığı gibi yağmacılıktan da bahsetmiyorum. Bu çok daha ciddi bir tehdit. O askerler şimdiye kadar uğraştığımız herkesten daha tehlikeli. İşte tam da bu yüzden karşılarına dikilmek hata olur. Avcılar kurtların üstüne bıçakla koşmak yerine boşuna tuzak kurmaz. Bu askerler bizim buradaki sanatoryumun çevresini arayıp duruyor. Onları orada vuracağız. Senden, araziye girilen her noktaya TNT kalıbı yerleştirmeni istiyorum. Partisan yakındaki ormanda mevzi alacak ve patlamalar işini gördükten sonra grubun kalanını bitirecek.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "O patlamaların birkaçını ben de duydum galiba. Anlaşılan Partisan geçen sefer ona saldıranlarla hesabını kapatmış. Düşmanını tanıman lazım, kendi sınırlarını da bilmen lazım. Bu sefer işe yaradı ama iş bununla bitmeyecek. O yüzden kendine dikkat et ve bela arama.",
+  "313fd1ce1f0b5a2f57b83810": "Sahil Şeridi'ndeki Sanatoryum'un batı çit gediğine bir TP-200 TNT tuğla yerleştirin",
+  "e3b1f2de749b1faa0cf54833": "Sahil Şeridi'ndeki Sanatoryum'un kuzey çit gediğine bir TP-200 TNT tuğla yerleştirin",
+  "e665588f840c29b786b9a306": "Sahil Şeridi'ndeki Sanatoryum'un doğu çit gediğine bir TP-200 TNT tuğla yerleştirin",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Operasyonumuza dönelim. Telsiz yayınlarının kaynaklarını tespit ettim. Bu sinyal noktaları daha önce yoktu ve yerleşimlerine bakılırsa birileri geniş bir alanı tamamen kapsamak için koca bir röle istasyonu ağı kurmuş. Bu röleleri kendi gözlerimle görmedim ama Black Division'ın altyapısının bir parçası olduklarına eminim. Operasyonları koordine etmek ve mangalarının tamamında eksiksiz durum farkındalığı sağlamak için bunları kullanıyorlar. Tarkov'da bu onlara muazzam bir avantaj sağlıyor ve bu, ellerinden alabileceğimiz bir avantaj. Yardım edecek misin? Yüksek yerleri kontrol et ve en uzun yapılara özellikle dikkat et: antenler, kuleler, bacalar, bu tür şeyler. Black Division röle istasyonlarını oralarda bir yere monte etmiş. Yanına bir dürbün al ve tek bir ünite hâlinde birbirine bağlanmış iki telsiz ara. Bulduğunda onları imha et.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Harika iş, dostum. Umalım da bu onları en azından bir süreliğine yavaşlatsın.",
+  "6a6005143f5f3400df29df08": "Gümrük'te bitmemiş inşaatın yakınındaki fabrika bacasında bulunan vericiyi yok edin",
+  "6a6005291934f2a1dc8149fe": "Gümrük'te elektrik hattı direğindeki vericiyi yok edin",
+  "6a600538ae3ecd4fe4cd0dc3": "Ormanlık'ta dağın zirvesindeki vericiyi yok edin",
+  "6a60053cfb7fdb4890ce1cf6": "Ormanlık'ta baz istasyonu kulesindeki vericiyi yok edin",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Sanırım ne aradıklarını çözdüm. Black Division'ın TerraGroup tesislerinden topladığı dizüstü bilgisayarların her birinde bir tür erişim kodunun parçaları var... Evrensel bir anahtar olabilir, belki de özel bir protokolü etkinleştirmek için kullanılan bir komut. Desen ancak ilk şifre çözme aşamasından sonra görünür oluyor, o da yalnızca bazı bilgisayarlarda. Yeterince veriyi tek başıma işlemeye zamanım yok, yani bunu senin yardımın olmadan yapamam. Black Division'ın gerçekte neyin peşinde olduğunu öğrenmek istiyorsan, onların mührünü taşıyan dizüstü bilgisayarları ara. İlk şifre çözme işlemini senin yapman gerekiyor; yani ben hack'in asıl kısmını devralmadan önce ilk birkaç “anahtarı” sen uygulayacaksın. Talimatları sana vereceğim. İşin bitince verileri uygun bir depolama aygıtına aktar ve bana getir. Bütün cevapları bulsak da bulmasak da emeğinin karşılığını ödeyeceğim.",
+  "6a4f7a63e41198323708563b finishMessage": "Bu diskleri getirdiğin için teşekkürler. Ele geçirdiğimiz dizüstü bilgisayarların birkaçındaki verileri şimdiden analiz ettim ve Elektronik'le konuştum. Protokol olduğu konusunda yanılmışım. Bence bu sadece dağıtık bir veri tabanı. Ama bilişim dünyasındaki ticari sistemlerin aksine, bu veri tabanı çok farklı kurulmuş. TerraGroup belli ki katmanlı güvenlik ve kapsamlı bir erişim kontrol sistemi uğruna performanstan ve erişilebilirlikten vazgeçmiş. Sanki verilerin başkasının eline geçmesindense sonsuza dek kaybolmasını tercih ediyorlar. Yani korkarım bu dizüstü bilgisayarları çok daha derinlemesine incelemeye vaktim olana kadar sana anlatacak ilginç bir şeyim olmayacak.",
+  "12632684c21f7e8c5d232e9f": "Bir Black Division rugged laptop'tan alınan verileri teslim edin",
+
+  // Price for Information (Lightkeeper)
+  "6a4f8263880234875007d5fa description": "Elbette. Onlar sıradan paralı askerler değil. Şu an olanlarda ve ileride olacaklarda önemli bir rol oynuyorlar.\n\nAma sana bilmen gerekenden fazlasını anlatmayacağım. Onlarla yolların zaten kesişti. Belli ki bir şeyleri etkilemek istiyorsun. Ama bu şekilde hiçbir şeyi değiştiremezsin. Yalnızca hedeflerinden biri daha olursun.\n\nSana farklı bir anlaşma öneriyorum. Hatalarını kendi ellerinle düzelt, belki ben de aradığın bilgiyi seninle paylaşırım.\n\nÖnce bir güzergâhı temizlememiz gerek. Kıyıdan askerî üs üzerinden ormana giden güzergâhı takip et ve yol boyunca olası bütün tehditleri ortadan kaldır. Ama Black Division'ı görürsen, hiçbir koşulda onlarla çatışmaya girme.",
+  "6a4f8263880234875007d5fa finishMessage": "Gerçekten hâlâ anlamıyor musun, yoksa gördüklerine inanmayı mı reddediyorsun? USEC en başından beri TerraGroup'un bir aletiydi. Ve her alet gibi, işlevini yerine getirdiğinde değerini yitirdi. Ama onlardan farklı olarak Black Division, doğrudan dünyadaki olayların akışına yön verenlere bağlı. Ve TerraGroup'un yöneticilerinden bahsetmiyorum.\n\nŞirketin Tarkov'daki tesislerinin artık korunmaya ihtiyacı yok. Şehre, burada yeri olmayan her şeyi cerrahi bir titizlikle söküp atacak daha hassas bir alet gerekiyor. Ve operasyona müdahale etmeni tavsiye etmem.",
+  "a5b9dd7702fe93d59a6ecdb5": "Sahil Şeridi'nden Deniz Feneri'ne geçiş noktasını kullanın (Tek baskında)",
+  "daa0a73915a25ad6a5107c0b": "Deniz Feneri'nden Rezerv'e geçiş noktasını kullanın (Tek baskında)",
+  "d4ac418897df5e5c2ba40bce": "Rezerv'den Ormanlık'a geçiş noktasını kullanın (Tek baskında)",
+  "3e752f0963c137ebc42dd735": "Diğer hedefleri tamamlarken Black Division dışında herhangi 10 hedefi ortadan kaldırın",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "Resmin tamamını görmek istiyorsun ama hâlâ yalnızca bir alet olduğunu unutuyorsun. Daha fazlasını öğrenmek için olanlara yukarıdan bakman ve çatışmanın bildiğin taraflarını unutman gerekecek. Buna hazır olduğuna emin misin? O zaman bir sonraki görevini dikkatle dinle. Talimatlara harfiyen uymalısın. Önce Ultra otoparkındaki Konteyner 14'ten nesneyi al. Bunun için santralde elektriği geri getir, ardından Burger Spot'a çık ve tuvaletteki gizli paneli bul. #11SR işaretli kartı panelde kullan, sonra otoparktaki TerraGroup güvenli odasına in. OLI'den inen yürüyen merdivenin ve otopark duvarındaki gediğin yanında. İçeride Konteyner 14'ü açan bir kol var. Konteynerin kendisi IDEA'nın altındaki otoparkta, santral tarafındaki çıkışın yanında. TerraGroup işaretli yeşil konteyneri ara. Çantayı aldıktan sonra şehir merkezine git. Pinewood Oteli'nin üçüncü katındaki restorana çık. Çantayı balkona bırak. Ardından yeraltına çöken tramvayın yakınında sarı bir işaret fişeği at. Ve unutma: Hiçbir tanık kalmamalı. Operasyonu gece yürüt ve seni görmüş olabilecek kimseyi sağ bırakma. Her şey bittiğinde bana dön.",
+  "6a4f82d2c871d92f960543c6 finishMessage": "İçinde ne olduğunu söyleseydim bu işi kabul etmezdin. Ama merak etme, içinde ne virüs ne de radyasyon var.\n\nBir konuda haklıydın. Black Division'ın, tesisleri temizlemenin ötesinde de görevleri var. Tarkov'da hâlâ öyle numuneler var ki, TerraGroup'un en yakın rakiplerinin bunları elde etmesi en az on yıl sürerdi. Ne olduklarını ya da ne işe yaradıklarını sana söylemeyeceğim.\n\nBazı şeyler bütün şehirden ve içinde yaşayan herkesten daha değerlidir. İnsanlar ölebilir ama armağanlar yeni dünyaya ulaşmalı. Black Division'ın Tarkov'daki operasyonundan sonra planın önünde duracak hiçbir şey kalmayacak.",
+  "77290e11928c2ae37676e2a9": "Kavşak'ta 20:00 ile 08:00 saatleri arasında herhangi bir hedefi öldürün (Tek baskında)",
+  "866bf719f6365b5196afb0b3": "Kavşak'taki Burger Spot tuvaletinde gizli anahtar kart panelini bulun (Tek baskında)",
+  "bb79b288bb6be0e773534022": "Kavşak'ta gizli TerraGroup güvenli odasını bulun (Tek baskında)",
+  "54bd37365a37aa668bf6ad49": "Kavşak'ta Konteyner 14'ü bulun ve konteynere erişin (Tek baskında)",
+  "08ef80dd2e1fe09de81d30db": "Konteyner 14'ten Carbon fiber case'i alın (Tek baskında)",
+  "14b2e6fd6c15ae04b0ecd15e": "Kavşak'tan Streets of Tarkov'a geçiş noktasını kullanın (Tek baskında)",
+  "7002d9c7e7322c1851882c6d": "Streets of Tarkov'da 20:00 ile 08:00 saatleri arasında herhangi bir hedefi öldürün (Tek baskında)",
+  "befcb03860765559ce0263ae": "Streets of Tarkov'da Carbon fiber case'i Pinewood Oteli restoranının 3. kat balkonuna saklayın (Tek baskında)",
+  "512a0cfeadf04665648d276a": "Streets of Tarkov'da kanalizasyona çöken tramvayın yanında sarı işaret fişeği atın (Tek baskında)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "Resmin tamamını görmek istiyorsun ama hâlâ yalnızca bir alet olduğunu unutuyorsun. Daha fazlasını öğrenmek için olanlara yukarıdan bakman ve çatışmanın bildiğin taraflarını unutman gerekecek. Buna hazır olduğuna emin misin? O zaman bir sonraki görevini dikkatle dinle. Talimatlara harfiyen uymalısın. Önce Ultra otoparkındaki Konteyner 14'ten nesneyi al. Bunun için santralde elektriği geri getir, ardından Burger Spot'a çık ve tuvaletteki gizli paneli bul. #11SR işaretli kartı panelde kullan, sonra otoparktaki TerraGroup güvenli odasına in. OLI'den inen yürüyen merdivenin ve otopark duvarındaki gediğin yanında. İçeride Konteyner 14'ü açan bir kol var. Konteynerin kendisi IDEA'nın altındaki otoparkta, santral tarafındaki çıkışın yanında. TerraGroup işaretli yeşil konteyneri ara. Çantayı aldıktan sonra şehir merkezine git. Pinewood Oteli'nin üçüncü katındaki restorana çık. Çantayı balkona bırak. Ardından yeraltına çöken tramvayın yakınında sarı bir işaret fişeği at. Ve unutma: Hiçbir tanık kalmamalı. Operasyonu gece yürüt ve seni görmüş olabilecek kimseyi sağ bırakma. Her şey bittiğinde bana dön.",
+  "6a8d4ea68a0ba8e3c5036b95 finishMessage": "İçinde ne olduğunu söyleseydim bu işi kabul etmezdin. Ama merak etme, içinde ne virüs ne de radyasyon var.\n\nBir konuda haklıydın. Black Division'ın, tesisleri temizlemenin ötesinde de görevleri var. Tarkov'da hâlâ öyle numuneler var ki, TerraGroup'un en yakın rakiplerinin bunları elde etmesi en az on yıl sürerdi. Ne olduklarını ya da ne işe yaradıklarını sana söylemeyeceğim.\n\nBazı şeyler bütün şehirden ve içinde yaşayan herkesten daha değerlidir. İnsanlar ölebilir ama armağanlar yeni dünyaya ulaşmalı. Black Division'ın Tarkov'daki operasyonundan sonra planın önünde duracak hiçbir şey kalmayacak.",
+  "0638b515eaf091c77466060b": "Lightkeeper'a rapor verin",
+
+  // Historical Prospects (Lightkeeper)
+  "6a4f82e11b7350af050b2e1c description": "Bunu Tanıklar'la konuşman daha iyi olur. Onlar yeni dünyayı görmek için her şeyi yapmaya hazır.\n\nÇoğu, yeni kurallar altında asla öne çıkamayacak. Ama en küçük eylemler ve olaylar bile, geçişten sonra insanlığın dayanacağı temele dönüşecek.\n\nSırf Tarkov'da bulunduğun için zaten bir parçası hâline geldiğin sürecin özünü muhtemelen anlamayacaksın. Black Division'ın oynayacağı özel bir rol var ama onların kaderinde bile yeniden doğuş yok.\n\nOnlar yolu açacak; yalnızca seçilmiş birkaç kişinin yürümesine izin verilecek bir yolu. Kaçınılmaz olana direnirsen Black Division senin için de gelir. Gerçeği kabul etmek daha akıllıca olur.\n\nTanıklar, bir PMC grubunun Black Division'ın gece operasyonlarına engel olduğunu bildiriyor. Buna bir son ver ve kanıt olarak öldürdüklerinin künyelerini ritüel alanlarına götür.",
+  "6a4f82e11b7350af050b2e1c finishMessage": "Durumu fazla basite indirgemeye çalışıyorsun. Thomas'la hiç şahsen tanışmadım ama dünyayı nasıl gördüğünü anlıyorum. SAS'ta geçen yıllar yapacağını yaptı, aktif görevden alınmasına yol açan olaydan sonra ise... Hiçbir şey beni şaşırtmaz.\n\nBlack Division'da tesisleri temizleme ve hedefleri ortadan kaldırma operasyonlarında görev alıyor ve büyük ihtimalle başka hiçbir yerde kendine daha iyi bir kullanım alanı bulamazdı. Wedge, belirli işler için kusursuz ama artık başka hiçbir şeye yaramayan bir alete dönüştü; daha doğrusu kendini buna dönüştürdü.\n\nElbette yeniden doğuşa ya da ardından gelecek yeni düzene inanmıyor. Ama tarih hiçbir zaman, değirmen taşlarının arasında kalan insanların inancına ya da fikirlerine bağlı olmadı.",
+  "c984ee1ad51886a001e712a5": "Gümrük'te 22:00-08:00 saatleri arasında 3 PMC operatörünü ortadan kaldırın",
+  "d6eadd47466a63949ea6910f": "Gümrük'teki işaretli odaya 3 PMC künyesi saklayın",
+  "7438c8bd06323dcf6965cb2b": "Ormanlık'ta 22:00-08:00 saatleri arasında 3 PMC operatörünü ortadan kaldırın",
+  "164510d8d6dbd6acdd2702f5": "Ormanlık'ta terk edilmiş köydeki işaretli çembere 3 PMC künyesi saklayın",
+  "2184c8dcf015e8ba1b5b283a": "Streets of Tarkov'da 22:00-08:00 saatleri arasında 3 PMC operatörünü ortadan kaldırın",
+  "acac7fc973280b7042c80363": "Streets of Tarkov'da Nikitskaya St. 8 ikinci kat dairesindeki işaretli çembere 3 PMC künyesi saklayın"
+}

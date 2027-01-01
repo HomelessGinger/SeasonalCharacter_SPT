@@ -21,7 +21,7 @@ namespace SeasonalCharacter.Server;
 /// </summary>
 [Injectable(InjectionType.Singleton)]
 public sealed class Market(SeasonData data, SaveServer saves, TemplateTable templates, TradersTable traders, MarketItems items,
-    MailSendService mail, TimeUtil time, JsonUtil json, ISptLogger<Market> logger)
+    MailSendService mail, TimeUtil time, JsonUtil json, ModTexts texts, ISptLogger<Market> logger)
 {
     public const string Id = "flea_market_event";
 
@@ -42,31 +42,36 @@ public sealed class Market(SeasonData data, SaveServer saves, TemplateTable temp
     /// <param name="Ends">When the days are over, or 0 if it's noted already that it's open.</param>
     private sealed record Progress(string Modifier, JsonObject Effect, string State, long Ends);
 
-    /// <summary>What the task says, for the locale.</summary>
-    public Dictionary<string, string> Texts { get; } = [];
-
     private readonly Dictionary<string, string> _modifierOfTask = [];
+
+    /// <summary>For each modifier with a task: the effect that has its settings.</summary>
+    private readonly Dictionary<string, JsonObject> _tasks = [];
+
+    /// <summary>What the tasks say, for the locale.</summary>
+    /// <param name="game">The game's texts in the same language, for the names of the items.</param>
+    public IEnumerable<KeyValuePair<string, string>> Texts(Words words, IReadOnlyDictionary<string, string> game) =>
+        _tasks.SelectMany(task => MarketTask.Texts(task.Key, task.Value, words, game)).ToList();
 
     /// <summary>What's wrong with an effect in a season file, or null.</summary>
     public string? Problem(JsonObject effect) => MarketSettings.Problem(effect, templates, traders);
 
     /// <summary>Makes the task for each modifier with the effect. SPT only knows it while this mod is there.</summary>
-    public void Prepare(IReadOnlyDictionary<string, string> english)
+    public void Prepare()
     {
         foreach (var (modifier, effects) in data.CodeEffects)
         {
             var ours = effects.Where(e => e["effectId"]?.GetValue<string>() == Id).ToList();
             if (ours.FirstOrDefault()?["allowedItems"] is JsonArray allowed) items.Allow(modifier, allowed);
-            if (ours.FirstOrDefault(e => e["items"] is not null) is { } effect) AddTask(modifier, effect, english);
+            if (ours.FirstOrDefault(e => e["items"] is not null) is { } effect) AddTask(modifier, effect);
         }
     }
 
-    private void AddTask(string modifier, JsonObject effect, IReadOnlyDictionary<string, string> english)
+    private void AddTask(string modifier, JsonObject effect)
     {
         if (json.Deserialize<Quest>(MarketTask.Make(modifier, effect).ToJsonString()) is not { } task) return;
         templates.Quests[task.Id] = task;
         _modifierOfTask[MarketTask.IdOf(modifier)] = modifier;
-        MarketTask.AddTexts(Texts, modifier, effect, english);
+        _tasks[modifier] = effect;
     }
 
     /// <summary>SPT makes its first offers before this mod is loaded, so the ones with items it wouldn't sell are made afterwards.</summary>
@@ -204,12 +209,13 @@ public sealed class Market(SeasonData data, SaveServer saves, TemplateTable temp
 
     private void SendOpened(MongoId sessionId, string? trader)
     {
+        var words = texts.For(sessionId);
         if (trader is null)
         {
-            mail.SendSystemMessageToPlayer(sessionId, "The Flea Market is open to you.", null);
+            mail.SendSystemMessageToPlayer(sessionId, words.Say("The Flea Market is open to you."), null);
             return;
         }
-        const string text = "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.";
+        var text = words.Say("The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.");
         mail.SendDirectNpcMessageToPlayer(sessionId, trader, MessageType.NpcTraderMessage, text, null);
     }
 

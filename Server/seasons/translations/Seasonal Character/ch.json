@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Chinese. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "来自扩展的规则。",
+  "The season's rules.": "该赛季的规则。",
+  "The seasons' rules.": "这些赛季的规则。",
+  "Click one with a checkbox to switch it off for this character.": "点击带有复选框的规则，即可为该角色将其关闭。",
+  "Click one to switch it off for this character.": "点击任意规则，即可为该角色将其关闭。",
+  "You can change this later in Character > Skills > Modifiers.": "之后可在“角色 > 技能 > 修正效果”中更改。",
+  "This can't be changed later.": "之后无法更改。",
+  "ADD-ONS": "扩展",
+  "Deadline missed": "已逾期",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "没有可供选择的修正效果。你可以直接继续，或返回选择一个赛季。",
+  "You selected zero seasons.": "你没有选择任何赛季。",
+  "You selected {0} as your only season.": "你只选择了一个赛季：{0}。",
+  "You selected {0}.": "你选择了以下赛季：{0}。",
+  "Only modifiers from your add-ons will appear in the selection screen.": "选择界面中只会出现你的扩展所带的修正效果。",
+  "No modifiers will be applied.": "不会应用任何修正效果。",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "选择界面中只会出现该赛季和你的扩展所带的修正效果。",
+  "Only modifiers from this season will appear in the selection screen.": "选择界面中只会出现该赛季的修正效果。",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "选择界面中会出现所有这些赛季和你的扩展所带的修正效果。",
+  "Modifiers from all these seasons will appear in the selection screen.": "选择界面中会出现所有这些赛季的修正效果。",
+  "YOUR SEASONS": "你的赛季",
+  "YOUR SEASON": "你的赛季",
+  "CONTINUE": "继续",
+  "BACK": "返回",
+  "CHOOSE A SEASON": "选择赛季",
+  "Pick one to play it as it was, or several to mix them.": "选择一个赛季可体验其原貌，选择多个则可混合游玩。",
+  "{0} common and {1} personal modifiers": "{0} 项全局效果和 {1} 项个人效果",
+  "SEASON {0}": "第 {0} 赛季",
+  "CUSTOM SEASON": "自定义赛季",
+  "Always available": "始终可用",
+  "No season selected.": "未选择赛季。",
+  "{0}, with its own values.": "{0}，使用其原有数值。",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "混合赛季。如果某项修正效果在不同赛季中有所不同，你可以选择想要的版本。",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "“{0}”无法移除，因此你的角色必须保留“{1}”。",
+  "Season stays": "赛季已保留",
+  "You can't remove this again later: {0}.": "以下修正效果之后将无法移除：{0}。",
+  "Save anyway?": "仍要保存吗？",
+  "Permanent modifier": "永久修正效果",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "出现错误。详情请查看 BepInEx/LogOutput.log。继续游玩前请先重启游戏。",
+  "Modifiers not saved": "修正效果未保存",
+  "POINTS LEFT: {0}": "剩余点数：{0}",
+  "EDIT": "编辑",
+  "SAVE": "保存",
+  "CANCEL": "取消",
+  "SEASONS": "赛季",
+  "{0} common, {1} personal": "全局 {0} 项，个人 {1} 项",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "撬锁中 {0:F1}",
+  "Pick the lock": "撬锁",
+
+  // The Scav side
+  "This character can't play as a Scav": "该角色无法以 Scav 身份进行游戏",
+
+  // On the cards
+  "Always on": "始终生效",
+  "Add-on": "扩展",
+  "Can't be removed later": "之后无法移除",
+  "Restart the game to get its tasks": "重启游戏以获取其任务",
+  "Ending reached in time. This character is safe": "已按时达成结局。该角色安全了",
+  "Missed. This is a backup, so it won't be wiped again": "已逾期。这是备份，因此不会再次被重置",
+  "Time ran out. This character is wiped at the next game start": "时间已到。该角色将在下次启动游戏时被重置",
+  "Deadline: {0} ({1})": "期限：{0}（{1}）",
+  "The Flea Market is open": "跳蚤市场已开放",
+  "Stays closed because of another modifier": "因另一项修正效果而保持关闭",
+  "Opens by {0} ({1})": "最迟于 {0} 开放（{1}）",
+  "Restart the game for its task.": "重启游戏以获取其任务。",
+  "{0} of {1} liters.": "{0}/{1} 升。",
+  "MMMM d, yyyy, HH:mm": "yyyy-MM-dd HH:mm",
+  "{0} days left": "剩余 {0} 天",
+  "{0} hours left": "剩余 {0} 小时",
+  "{0} minutes left": "剩余 {0} 分钟",
+  "about a minute left": "剩余约 1 分钟",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "游戏发送了服务器无法识别的请求。模组的客户端和服务端是同一版本吗？",
+  "This profile has no character yet.": "该存档还没有角色。",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "服务器上已没有其中某些修正效果。请重启游戏。",
+  "{0} can't be removed.": "“{0}”无法移除。",
+  "{0} is always on in {1}.": "“{0}”在“{1}”中始终生效。",
+  "{0} is from {1}, so the character has to keep that season.": "“{0}”来自“{1}”，因此角色必须保留该赛季。",
+  "{0} can only be picked for a new character.": "“{0}”只能在创建新角色时选择。",
+  "{0} is from a season this character doesn't have.": "“{0}”所属的赛季不在该角色的赛季之中。",
+  "{0} needs {1}.": "“{0}”需要“{1}”。",
+  "You can only have one version of {0}.": "“{0}”只能选择一个版本。",
+  "The modifiers cost {0} more points than you have.": "所选修正效果需要的点数比你拥有的多 {0} 点。",
+  "{0} and {1} can't be combined.": "“{0}”和“{1}”无法同时选择。",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} 未能在期限内达成结局，已被重置。存档已备份。若要再次游玩 {0}，请关闭游戏和服务器，然后将文件从 {1} 复制到 {2}。新角色将被替换。",
+  "Traders don't repair anything for this character.": "商人不会为该角色维修任何物品。",
+  "The Flea Market is open to you.": "跳蚤市场已对你开放。",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "其他人已经带来了足够的燃料。卡车上路了，跳蚤市场也对你开放了。",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}：{1} 升",
+  "a day": "一天",
+  "{0} days": "{0} 天",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "现在没人在跳蚤市场上交易。给它供货的卡车是我们的，如今全都停着。给我带来 {0} 升燃料，它们就能重新上路。",
+  "{0}. Only full tanks count, and you can mix them.": "{0}。只收满的燃料桶，不同种类可以混着交。",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "收集燃料的不止你一个。如果你宁愿等，从你来找我那天算起，{0}后其他人就能凑够。",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} 升，要满桶的。我会让司机们做好准备。",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "这样就有 {0} 升了。卡车上路了，跳蚤市场也对你开放了。",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "上交物品：“{0}”（资源耐久 100%，每个 {1} 升）",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "在商人补货前，你最多只能购买 {0} 件此物品。",
+  "The Flea Market isn't open to this character yet.": "跳蚤市场尚未对该角色开放。",
+  "The Flea Market doesn't take this currency.": "跳蚤市场不接受这种货币。",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "你在{location}丢失的投保装备正在寻找中。等我消息。",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "这是你在{date} {time}丢失的投保装备。在保管期限结束前取走吧。",
+  "None of the gear you insured could be found on {location}.": "你投保的装备在{location}一件也没找到。",
+  "Nobody comes back from {location} with insured gear. It's gone.": "没人能从{location}带回投保的装备。东西没了。",
+  "The storage time of your insured gear is over.": "你投保装备的保管期限已过。",
+  "The insurance from {date} at {time} is settled.": "{date} {time}的那份保险已经结清。"
+}

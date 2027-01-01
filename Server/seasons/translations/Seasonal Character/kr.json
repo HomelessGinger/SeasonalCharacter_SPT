@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Korean. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "애드온의 규칙입니다.",
+  "The season's rules.": "이 시즌의 규칙입니다.",
+  "The seasons' rules.": "선택한 시즌들의 규칙입니다.",
+  "Click one with a checkbox to switch it off for this character.": "체크박스가 있는 규칙을 클릭하면 이 캐릭터에서 끌 수 있습니다.",
+  "Click one to switch it off for this character.": "규칙을 클릭하면 이 캐릭터에서 끌 수 있습니다.",
+  "You can change this later in Character > Skills > Modifiers.": "나중에 '캐릭터 > 스킬 > 특성'에서 변경할 수 있습니다.",
+  "This can't be changed later.": "나중에 변경할 수 없습니다.",
+  "ADD-ONS": "애드온",
+  "Deadline missed": "기한 초과",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "선택할 수 있는 특성이 없습니다. 특성 없이 계속하거나, 뒤로 가서 시즌을 선택하세요.",
+  "You selected zero seasons.": "선택한 시즌이 없습니다.",
+  "You selected {0} as your only season.": "선택한 시즌은 '{0}' 하나입니다.",
+  "You selected {0}.": "선택한 시즌: {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "선택 화면에 애드온의 특성만 표시됩니다.",
+  "No modifiers will be applied.": "특성이 적용되지 않습니다.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "선택 화면에 이 시즌과 애드온의 특성만 표시됩니다.",
+  "Only modifiers from this season will appear in the selection screen.": "선택 화면에 이 시즌의 특성만 표시됩니다.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "선택 화면에 이 모든 시즌과 애드온의 특성이 표시됩니다.",
+  "Modifiers from all these seasons will appear in the selection screen.": "선택 화면에 이 모든 시즌의 특성이 표시됩니다.",
+  "YOUR SEASONS": "내 시즌",
+  "YOUR SEASON": "내 시즌",
+  "CONTINUE": "계속",
+  "BACK": "뒤로",
+  "CHOOSE A SEASON": "시즌 선택",
+  "Pick one to play it as it was, or several to mix them.": "하나를 골라 당시 그대로 플레이하거나, 여러 개를 골라 섞을 수 있습니다.",
+  "{0} common and {1} personal modifiers": "공통 특성 {0}개, 개인 특성 {1}개",
+  "SEASON {0}": "시즌 {0}",
+  "CUSTOM SEASON": "커스텀 시즌",
+  "Always available": "항상 이용 가능",
+  "No season selected.": "선택한 시즌이 없습니다.",
+  "{0}, with its own values.": "{0}, 원래 수치 그대로.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "시즌 혼합. 시즌마다 다른 특성은 원하는 버전을 고를 수 있습니다.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "'{0}' 특성은 제거할 수 없으므로 캐릭터가 다음 시즌을 유지해야 합니다: {1}.",
+  "Season stays": "시즌 유지됨",
+  "You can't remove this again later: {0}.": "다음 특성은 나중에 제거할 수 없습니다: {0}.",
+  "Save anyway?": "그래도 저장하시겠습니까?",
+  "Permanent modifier": "영구 특성",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "문제가 발생했습니다. 자세한 내용은 BepInEx/LogOutput.log에 있습니다. 계속 플레이하기 전에 게임을 다시 시작하세요.",
+  "Modifiers not saved": "특성이 저장되지 않음",
+  "POINTS LEFT: {0}": "남은 포인트 수: {0}",
+  "EDIT": "수정",
+  "SAVE": "저장",
+  "CANCEL": "취소",
+  "SEASONS": "시즌",
+  "{0} common, {1} personal": "공통 {0}개, 개인 {1}개",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "자물쇠 따기 {0:F1}",
+  "Pick the lock": "자물쇠 따기",
+
+  // The Scav side
+  "This character can't play as a Scav": "이 캐릭터는 스캐브로 플레이할 수 없습니다",
+
+  // On the cards
+  "Always on": "항상 적용",
+  "Add-on": "애드온",
+  "Can't be removed later": "나중에 제거할 수 없음",
+  "Restart the game to get its tasks": "퀘스트를 받으려면 게임을 다시 시작하세요",
+  "Ending reached in time. This character is safe": "기한 내 엔딩 달성. 이 캐릭터는 안전합니다",
+  "Missed. This is a backup, so it won't be wiped again": "기한 초과. 백업이므로 다시 초기화되지 않습니다",
+  "Time ran out. This character is wiped at the next game start": "시간 종료. 이 캐릭터는 다음 게임 시작 시 초기화됩니다",
+  "Deadline: {0} ({1})": "기한: {0} ({1})",
+  "The Flea Market is open": "플리마켓이 열려 있습니다",
+  "Stays closed because of another modifier": "다른 특성 때문에 계속 닫혀 있습니다",
+  "Opens by {0} ({1})": "늦어도 {0}에 열림 ({1})",
+  "Restart the game for its task.": "퀘스트를 받으려면 게임을 다시 시작하세요.",
+  "{0} of {1} liters.": "{1}리터 중 {0}리터.",
+  "MMMM d, yyyy, HH:mm": "yyyy. M. d. HH:mm",
+  "{0} days left": "{0}일 남음",
+  "{0} hours left": "{0}시간 남음",
+  "{0} minutes left": "{0}분 남음",
+  "about a minute left": "약 1분 남음",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "서버가 이해할 수 없는 요청을 게임이 보냈습니다. 모드의 클라이언트와 서버 부분이 같은 버전인가요?",
+  "This profile has no character yet.": "이 프로필에는 아직 캐릭터가 없습니다.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "일부 특성이 더 이상 서버에 없습니다. 게임을 다시 시작하세요.",
+  "{0} can't be removed.": "'{0}' 특성은 제거할 수 없습니다.",
+  "{0} is always on in {1}.": "'{0}' 특성은 '{1}'에서 항상 적용됩니다.",
+  "{0} is from {1}, so the character has to keep that season.": "'{0}' 특성은 '{1}'에 속하므로 캐릭터가 해당 시즌을 유지해야 합니다.",
+  "{0} can only be picked for a new character.": "'{0}' 특성은 새 캐릭터를 만들 때만 선택할 수 있습니다.",
+  "{0} is from a season this character doesn't have.": "'{0}' 특성은 이 캐릭터에 없는 시즌의 특성입니다.",
+  "{0} needs {1}.": "'{0}' 특성에는 '{1}' 특성이 필요합니다.",
+  "You can only have one version of {0}.": "'{0}' 특성은 한 가지 버전만 선택할 수 있습니다.",
+  "The modifiers cost {0} more points than you have.": "특성에 필요한 포인트가 보유한 포인트보다 {0}만큼 많습니다.",
+  "{0} and {1} can't be combined.": "'{0}' 특성과 '{1}' 특성은 함께 선택할 수 없습니다.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} 캐릭터가 기한 안에 엔딩을 달성하지 못해 초기화되었습니다. 백업이 있습니다. {0} 캐릭터를 다시 플레이하려면 게임과 서버를 종료하고 {1} 폴더의 파일을 {2} 폴더로 복사하세요. 새 캐릭터는 대체됩니다.",
+  "Traders don't repair anything for this character.": "상인들이 이 캐릭터의 아이템을 수리해 주지 않습니다.",
+  "The Flea Market is open to you.": "이제 플리마켓을 이용할 수 있습니다.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "다른 사람들이 연료를 충분히 가져왔네. 트럭들이 다시 달리고 있으니 이제 자네도 플리마켓을 이용할 수 있네.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1}리터",
+  "a day": "하루",
+  "{0} days": "{0}일",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "지금 플리마켓에서는 아무도 거래하지 않네. 물자를 대던 트럭은 우리 것인데, 전부 멈춰 서 있지. 연료 {0}리터를 가져다주면 다시 달릴 걸세.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. 가득 찬 연료통만 받네. 종류는 섞어도 상관없네.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "연료를 모으는 건 자네만이 아닐세. 기다리는 편이 낫다면, 자네가 여기 온 때로부터 {0} 뒤에는 다른 사람들이 충분히 모아 놓을 걸세.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "가득 찬 연료통으로 {0}리터일세. 운전수들에게 준비하라고 일러두겠네.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "이걸로 {0}리터군. 트럭들이 다시 달리고 있으니 이제 자네도 플리마켓을 이용할 수 있네.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "[{0}] 건네주기 (자원 100%, 개당 {1}리터)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "상인이 재입고할 때까지 이 아이템은 {0}개까지만 구매할 수 있습니다.",
+  "The Flea Market isn't open to this character yet.": "이 캐릭터는 아직 플리마켓을 이용할 수 없습니다.",
+  "The Flea Market doesn't take this currency.": "플리마켓에서 이 화폐는 사용할 수 없습니다.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "{location}에서 잃어버린 자네의 보험 장비를 찾고 있네. 곧 연락하겠네.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "{date} {time}에 잃어버린 자네의 보험 장비일세. 보관 기간이 끝나기 전에 찾아가게.",
+  "None of the gear you insured could be found on {location}.": "자네가 보험 든 장비는 {location}에서 하나도 찾지 못했네.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "{location}에서 보험 든 장비를 가지고 돌아오는 사람은 없네. 이미 사라졌어.",
+  "The storage time of your insured gear is over.": "자네 보험 장비의 보관 기간이 끝났네.",
+  "The insurance from {date} at {time} is settled.": "{date} {time}의 보험 건은 처리가 끝났네."
+}

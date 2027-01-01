@@ -74,7 +74,7 @@ internal sealed class Choice(IEnumerable<string> seasons)
     public string? Tag(string id)
     {
         if (SeasonList.All.Count == 0) return null;
-        if (SeasonList.Of(id) is null) return "Add-on";
+        if (SeasonList.Of(id) is null) return Words.Say("Add-on");
         if (Seasons.Count < 2) return null;
         return Options(id).FirstOrDefault(o => o.Id == id).Tag ?? TagOf(id);
     }

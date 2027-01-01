@@ -19,9 +19,11 @@ public sealed class SeasonMail(SeasonData data, TemplateTable templates)
     /// <summary>Notes which modifier has a mail template, unless another one has it already.</summary>
     public void Claim(string letterId, string modifierId) => _modifierOf.TryAdd(letterId, modifierId);
 
+    public static string TextKeyOf(string modifierId) => $"{modifierId} mail";
+
     public void Store(Letter letter, Mail mail, string modifierId)
     {
-        data.Mail[letter.Id] = mail with { Note = letter.Note };
+        data.Mail[letter.Id] = mail with { Note = letter.Note, TextKey = TextKeyOf(modifierId) };
         Claim(letter.Id, modifierId);
     }
 

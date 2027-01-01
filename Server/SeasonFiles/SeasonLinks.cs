@@ -4,14 +4,14 @@ using SPTarkov.Server.Core.Models.Eft.Seasons;
 
 namespace SeasonalCharacter.Server;
 
-/// <summary>Finds the modifiers that are in several seasons, and the ones that can't be combined.</summary>
+/// <summary>Finds the modifiers that are in several seasons, and the ones that can't be combined or need each other.</summary>
 [Injectable(InjectionType.Singleton)]
 public sealed class SeasonLinks(SeasonData data, SeasonFolder folder, SeasonTexts texts, ISptLogger<SeasonFiles> logger)
 {
     /// <summary>What a modifier says about others, for when all files are read.</summary>
     /// <param name="Given">The game's ID for it, which the modifier itself doesn't have if an older season does.</param>
     /// <param name="Season">Whose file it's from.</param>
-    public sealed record Link(string Given, string? SameAs, List<string> Conflicts, string Season);
+    public sealed record Link(string Given, string? SameAs, List<string> Conflicts, string? Needs, string Season);
 
     private readonly Dictionary<string, Link> _links = [];
 
@@ -21,6 +21,7 @@ public sealed class SeasonLinks(SeasonData data, SeasonFolder folder, SeasonText
     public void Connect(IReadOnlyDictionary<string, string> english)
     {
         SortSeasons();
+        ConnectNeeds();
         foreach (var list in new[] { data.Common, data.Personal })
         {
             foreach (var versions in GroupVersions(list).Where(g => g.Count > 1)) JoinVersions(versions, english);
@@ -104,6 +105,28 @@ public sealed class SeasonLinks(SeasonData data, SeasonFolder folder, SeasonText
                 }
             }
         }
+    }
+
+    /// <summary>One without the modifier it needs is left out, and so are the ones that need that one.</summary>
+    private void ConnectNeeds()
+    {
+        data.Needs.Clear();
+        while (data.Common.FirstOrDefault(IsAlone) is { } alone)
+        {
+            data.Common.Remove(alone);
+            var link = _links[IdOf(alone)];
+            logger.Info($"[Seasonal Character] {link.Season}: \"{data.NameOf(alone)}\" is off, because it needs \"{link.Needs}\". To use it without that, delete its \"needs\"");
+        }
+    }
+
+    private bool IsAlone(SeasonalPerk perk)
+    {
+        if (_links.GetValueOrDefault(IdOf(perk)) is not { Needs: { } name }) return false;
+        var found = data.Common.Where(p => p != perk && IsCalled(p, name)).ToList();
+        var needed = found.FirstOrDefault(p => SeasonOf(p) == SeasonOf(perk)) ?? found.FirstOrDefault();
+        if (needed is null) return true;
+        data.Needs[IdOf(perk)] = IdOf(needed);
+        return false;
     }
 
     private static void Exclude(SeasonalPerk perk, SeasonalPerk other)

@@ -23,6 +23,7 @@ internal static class MoreEffects
     public const string Insurance = "trader_insurance";
     public const string Allergy = "allergy_random";
     public const string Market = "flea_market_event";
+    public const string Tasks = "season_tasks";
 
     /// <summary>The character you're playing in this raid or the hideout, or null outside of them.</summary>
     public static Profile? CurrentProfile => Singleton<GameWorld>.Instantiated ? Singleton<GameWorld>.Instance.MainPlayer?.Profile : null;

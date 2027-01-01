@@ -116,7 +116,7 @@ internal sealed partial class SeasonMerger
     private static string Describe(string[] path)
     {
         if (path.Length == 0) return "everything";
-        if (path.Length == 1 || path[0] is not ("common" or "personal" or "achievements")) return path[0];
+        if (path.Length == 1 || path[0] is not ("common" or "personal" or "achievements" or "tasks")) return path[0];
         return path.Length > 2 ? $"{path[1]} ({path[2]})" : path[1];
     }
 

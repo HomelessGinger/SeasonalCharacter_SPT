@@ -1,0 +1,188 @@
+{
+  // The modifiers of UNTAR Control in Indonesian. Some have the game's own texts. The rest is machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of "../Kord Breach/en.json".
+
+  // The season
+  "season description": "PBB ada di Tarkov, dan pasokan kian menipis",
+
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Tanpa Asuransi",
+  "69c41a19cd28c936320a7523 description": "• Asuransi tidak tersedia",
+  // Supply Shortage
+  "6acc9ac83e6ce6f2e705a42d name": "Kelangkaan Pasokan",
+  "6acc9ac83e6ce6f2e705a42d description": "• Tarkov mengalami kelangkaan makanan, pasokan medis, ransel besar, dan bahan peledak",
+  // Smart PMCs
+  "6acc9d81bd0cb72e350ce7ac name": "PMC Cerdas",
+  "6acc9d81bd0cb72e350ce7ac description": "• Kecepatan perkembangan keahlian meningkat 25%",
+  // Peace Market
+  "6acc9c0bab6ccf4ead084fb9 name": "Pasar Damai",
+  "6acc9c0bab6ccf4ead084fb9 description": "• Pasar Loak terbuka setelah kamu menyerahkan 15 liter bahan bakar kepada Peacekeeper, atau 7 hari setelah kamu mendapatkan modifier ini\n• Mata uangnya euro, biayanya 7%, dan tidak ada syarat level",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofilia",
+  "69c3cd003ffdba4e68086bd7 description": "• Kemungkinan pendarahan meningkat 70%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporosis",
+  "69c3cddcfb79911cf20022d6 description": "• Kemungkinan patah tulang meningkat 50%\n• Kerusakan akibat jatuh dari ketinggian meningkat 50%",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Aduh, Sakit!",
+  "69c3d036042c81ad9209eeae description": "• Setiap penggunaan perlengkapan medis menghabiskan 33% lebih banyak sumber daya",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Tidak Kompeten",
+  "69c3d21749d7d7c520026425 description": "• Kecepatan perkembangan keahlian berkurang 100%",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipsia",
+  "69c3d2acfe3c5632e4045fe8 description": "• Hidrasi berkurang 25% lebih cepat",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Sindrom Kelelahan Kronis",
+  "69c3d35feaf97663fb0bb367 description": "• Energi berkurang 20% lebih cepat",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Kekosongan Kepribadian",
+  "69c3d43030f896ebef0ed357 description": "• Keahlian Karisma tidak dapat ditingkatkan\n• Semua barang dan layanan pedagang 50% lebih mahal",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Setelah terkena kondisi Luka Baru, kondisi ini tidak dapat dihilangkan hingga raid berakhir",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alergi",
+  "69c3d6a9af28f094100fe128 description": "• Menjadi alergi terhadap 4 item acak dari kategori Perbekalan atau Obat-obatan",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Tanpa Pasar Loak",
+  "69c3da8fc0e4deb02605f3c9 description": "• Perdagangan antarpemain di Pasar Loak dinonaktifkan",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Kaki Ketiga",
+  "69ce62886e199f4bbe0ab19b description": "• Kecepatan gerak berkurang 2%\n• Harga barang di Therapist 5% lebih murah",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Sial",
+  "6a578ac032cea863f505beed description": "• Kesialanmu terkadang bisa berakibat sangat buruk",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Kelelahan",
+  "69c3ce913ffdba4e68086bdb description": "• Stamina lengan dan kaki berkurang 20 poin",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Kontainer Pengaman Rusak",
+  "69c3da13eaf97663fb0bb36d description": "• Kontainer pengaman hanya dapat diisi dengan uang tunai, kunci, dogtag, stimulan, perlengkapan khusus, kontainer tertentu, dan dokumen Battle Pass",
+  // Coagulopathy
+  "6abe354ab9c8e746a10e3816 name": "Koagulopati",
+  "6abe354ab9c8e746a10e3816 description": "• Setiap pendarahan langsung menjadi Pendarahan Hebat",
+  // Three-Fingered
+  "6abff35e2fbf92ee0b0e5da0 name": "Si Tiga Jari",
+  "6abff35e2fbf92ee0b0e5da0 description": "• Kemungkinan 15% menjatuhkan magasin saat mengisi ulang",
+  // Shaky Aim
+  "6ac032680362b792d409e34d name": "Bidikan Gemetar",
+  "6ac032680362b792d409e34d description": "• Membidik lebih dari 3 detik menyebabkan tangan gemetar, nyeri, dan visi terowongan",
+  // Extrovert
+  "6accbd15b225cf16f80033c1 name": "Ekstrover",
+  "6accbd15b225cf16f80033c1 description": "• Kecepatan perkembangan keahlian berkurang 30% saat bermain sendirian dalam raid",
+  // Schizo
+  "6ace3ece69ee666558048e51 name": "Skizo",
+  "6ace3ece69ee666558048e51 description": "• Karaktermu sesekali mendengar suara-suara yang tidak nyata",
+  // Loose Tongue
+  "6ace43460ccbdf9a30010857 name": "Ceplas-Ceplos",
+  "6ace43460ccbdf9a30010857 description": "• Karaktermu sesekali berbicara sendiri setelah melakukan tindakan apa pun",
+  // No Scav Runs
+  "6acf704f83a32465a9090a80 name": "Tanpa Raid Scav",
+  "6acf704f83a32465a9090a80 description": "• Tidak bisa bermain sebagai Scav",
+  // No Repairs
+  "6ae1c34d13281a98c807284a name": "Tanpa Perbaikan",
+  "6ae1c34d13281a98c807284a description": "• Barang tidak bisa diperbaiki melalui pedagang",
+  // Deadline
+  "6b0703efba7b3c1bd50f023f name": "Tenggat Waktu",
+  "6b0703efba7b3c1bd50f023f description": "• Kamu harus mencapai salah satu akhir cerita dalam 30 hari. Jika melewati tenggat, karakter musiman akan di-wipe",
+  // Zero to Hero
+  "6b086468822b55e1e9020c30 name": "Dari Nol Jadi Jagoan",
+  "6b086468822b55e1e9020c30 description": "• Mulai dengan karakter yang benar-benar kosong, tanpa barang bonus",
+  // No Love from Fence
+  "6aec881f81ace8c719023dd6 name": "Dibenci Fence",
+  "6aec881f81ace8c719023dd6 description": "• Mulai dengan kedudukan Fence di -7.0",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Pelari Maraton",
+  "69c3e8d8af28f094100fe130 description": "• Stamina lengan dan kaki berkurang 25% lebih lambat",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Penghuni Semak",
+  "69c405a9d7a7b2ca660e0c56 description": "• Suara yang dihasilkan saat berjalan di antara vegetasi berkurang 75% dan gerakan tidak melambat",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Saatnya Minum Jus",
+  "69c406731d8aec4a2b0551bd description": "• Meminum jus nanas Angkatan Darat Rusia memberikan efek pereda nyeri selama 240 detik",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Upeti Jalanan",
+  "69c40cb782362c4aff041510 description": "• Seminggu sekali, beberapa Scav membayar uang perlindungan dalam jumlah besar kepadamu",
+  "69c40cb782362c4aff041510 mail": "Beberapa Scav setempat menitipkan ini untukmu. Katanya demi menjaga perdamaian.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Penembak Tarkov",
+  "69c40e131f8903ce7a06984c description": "• Mulai dengan keahlian Senapan Bolt-action di level 51",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Diet",
+  "69c40f9f9b5263783d0fe51d description": "• Semua perbekalan menghabiskan 50% lebih sedikit sumber daya",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofilia",
+  "69c4116a383fc5c9ad03f3d1 description": "• Kemungkinan pendarahan berkurang 100%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hipodipsia",
+  "69c411d8883efd5e3b09ccab description": "• Hidrasi berkurang 50% lebih lambat",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifagia",
+  "69c412519b5263783d0fe520 description": "• Energi berkurang 45% lebih lambat",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Tulang Kuat",
+  "69c41632d7a7b2ca660e0c59 description": "• Kemungkinan patah tulang berkurang 50%\n• Kerusakan akibat jatuh dari ketinggian berkurang 30%",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protokol Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Mulai dengan Kontainer Pengaman Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protokol Kappa: kontainer pengamanmu terlampir. Jangan sampai hilang.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Berbakat",
+  "6a578102e7737aa469066518 description": "• Kecepatan perkembangan keahlian meningkat 20%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Beruntung",
+  "6a5789f713792e2c7c0d2a5b description": "• Keberuntungan berpihak pada mereka yang berani!",
+  // Safecracker
+  "69c405332f253132020be099 name": "Pembobol Brankas",
+  "69c405332f253132020be099 description": "• Kunci mekanis dan kartu kunci memiliki peluang 40% untuk tidak kehilangan daya tahan saat digunakan",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Nostalgia Pelaut",
+  "69c40ae21d8aec4a2b0551c2 description": "• Memakan ikan kaleng memberikan efek regenerasi kesehatan (+1) selama 600 detik",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Masa Muda",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Energi berkurang 20% lebih lambat\n• Stamina lengan dan kaki meningkat 25 poin",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Hercules",
+  "69c410831f8903ce7a06984f description": "• Mulai dengan keahlian Kekuatan dan Daya Tahan di level 20",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Pelari Cepat",
+  "69c41111cd28c936320a7520 description": "• Kecepatan berlari meningkat 15%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Rata-Rata",
+  "69ce64064e0a1c7ca20781d3 description": "• Semua keahlian karakter ditetapkan pada level 30 dan tidak bisa dinaikkan lagi",
+  // Heavyweight
+  "6abe333493a068fa5608a316 name": "Kelas Berat",
+  "6abe333493a068fa5608a316 description": "• Kecepatan gerak berkurang 5%\n• Berat bawaan maksimum meningkat 30 kg (Ambang kelebihan beban meningkat 5 kg)",
+  // Tap, Rack, Roll
+  "6ac02be7be64ac9f53035556 name": "Tepuk, Tarik, Tembak",
+  "6ac02be7be64ac9f53035556 description": "• Mulai dengan keahlian Pemecahan Masalah di level 40\n• Mengatasi senjata macet tidak lagi memerlukan pemeriksaan",
+  // Friend's Extract
+  "6ac2ca8562fbcb5a1f060a7c name": "Jalan Keluar Teman",
+  "6ac2ca8562fbcb5a1f060a7c description": "• Satu jalan keluar Scav tambahan tersedia di setiap raid PMC (Jika ada di lokasi tersebut)",
+  // Introvert
+  "6accc062173abe0c9d02ee0a name": "Introver",
+  "6accc062173abe0c9d02ee0a description": "• Kecepatan perkembangan keahlian meningkat 30% saat bermain sendirian dalam raid",
+  // Kleptomaniac
+  "6acf72a083a32465a9090a83 name": "Kleptoman",
+  "6acf72a083a32465a9090a83 description": "• Mulai dengan keahlian Mencari di level 40\n• Kecepatan perkembangan keahlian ini meningkat 100%",
+  // Lockpicker
+  "6ad9c731ed908ed04708dddd name": "Pembobol Gembok",
+  "6ad9c731ed908ed04708dddd description": "• Membuka kemampuan membobol gembok pada pintu dan wadah dengan alat serbaguna",
+  // Peacekeeper's Insurance
+  "6ae1c2eb0fc988b86c0100b0 name": "Asuransi Peacekeeper",
+  "6ae1c2eb0fc988b86c0100b0 description": "• Peacekeeper menyediakan layanan asuransi perlengkapan dengan bayaran Euro",
+  // Advanced Hideout
+  "6aec8d6ec7db33989c01d221 name": "Persembunyian Canggih",
+  "6aec8d6ec7db33989c01d221 description": "• Mulai dengan area Persembunyian yang sudah dibangun: Peternakan Bitcoin, Pusat Kebugaran, Kasus Scav, dan lainnya",
+  // Fast Crafting
+  "6acf71e39f88b4fdb903ca3c name": "Perakitan Cepat",
+  "6acf71e39f88b4fdb903ca3c description": "• Mulai dengan keahlian Perakitan di level 40\n• Kecepatan perkembangan keahlian ini meningkat 100%",
+  // Enhanced Secure Container
+  "6b08665f822b55e1e9020c39 name": "Kontainer Pengaman Unggul",
+  "6b08665f822b55e1e9020c39 description": "• Mulai dengan Kontainer Pengaman Epsilon yang mempertahankan status FiR barang di dalamnya bahkan setelah kamu mati",
+  "6b08665f822b55e1e9020c39 mail": "Kontainer Pengaman Unggul: Epsilon milikmu terlampir. Barang di dalamnya tetap berstatus Ditemukan dalam Raid, bahkan jika kamu mati.",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Poin Gratis",
+  "8ed9fdc437c1844129fcff30 description": "• Cheat: memberikan 10000 poin dan tidak ada efek lainnya"
+}

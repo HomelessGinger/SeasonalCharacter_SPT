@@ -1,0 +1,188 @@
+{
+  // The modifiers of UNTAR Control in Italian. Some have the game's own texts. The rest is machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of "../Kord Breach/en.json".
+
+  // The season
+  "season description": "L'ONU è a Tarkov e i rifornimenti stanno finendo",
+
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Senza Assicurazione",
+  "69c41a19cd28c936320a7523 description": "• L'assicurazione non è disponibile",
+  // Supply Shortage
+  "6acc9ac83e6ce6f2e705a42d name": "Carenza di Rifornimenti",
+  "6acc9ac83e6ce6f2e705a42d description": "• A Tarkov scarseggiano cibo, forniture mediche, zaini grandi ed esplosivi",
+  // Smart PMCs
+  "6acc9d81bd0cb72e350ce7ac name": "PMC Intelligenti",
+  "6acc9d81bd0cb72e350ce7ac description": "• La velocità di livellamento delle abilità è aumentata del 25%",
+  // Peace Market
+  "6acc9c0bab6ccf4ead084fb9 name": "Mercato della Pace",
+  "6acc9c0bab6ccf4ead084fb9 description": "• Il Mercato delle Pulci apre quando consegni 15 litri di carburante a Peacekeeper, o 7 giorni dopo aver ottenuto questo modificatore\n• La valuta è l'euro, le commissioni sono del 7% e non serve un livello minimo",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Emofilia",
+  "69c3cd003ffdba4e68086bd7 description": "• La probabilità di sanguinamento è aumentata del 70%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporosi",
+  "69c3cddcfb79911cf20022d6 description": "• La probabilità di frattura dell'arto aumenta del 50%\n• Cadere dall'alto infligge il 50% di danni in più",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Questo ha fatto male!",
+  "69c3d036042c81ad9209eeae description": "• Tutti gli utilizzi di Medkit consumano il 33% di risorse in più",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Incompetente",
+  "69c3d21749d7d7c520026425 description": "• La velocità di livellamento delle abilità è diminuita del 100%",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipsia",
+  "69c3d2acfe3c5632e4045fe8 description": "• L'idratazione viene consumata il 25% più velocemente",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Sindrome da Fatica Cronica",
+  "69c3d35feaf97663fb0bb367 description": "• L'energia viene consumata il 20% più velocemente",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Vuoto di Personalità",
+  "69c3d43030f896ebef0ed357 description": "• L'abilità del carisma non può essere aumentata\n• Tutti gli articoli e i servizi dei mercanti costano il 50% in più",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Dopo aver ottenuto lo stato Ferita Fresca, non può essere rimosso fino alla fine del raid",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Allergico",
+  "69c3d6a9af28f094100fe128 description": "• Diventi allergico a 4 oggetti casuali della categoria Provviste o Farmaci",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Niente Mercato delle Pulci",
+  "69c3da8fc0e4deb02605f3c9 description": "• Il commercio con i giocatori sul mercatino delle pulci è disabilitato",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Terza Gamba",
+  "69ce62886e199f4bbe0ab19b description": "• La velocità di movimento è diminuita del 2%\n• Acquistare oggetti dalla Therapist è più economico del 5%",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Sfortunato",
+  "6a578ac032cea863f505beed description": "• La tua sfortuna a volte può avere conseguenze disastrose",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Sfinimento",
+  "69c3ce913ffdba4e68086bdb description": "• La resistenza delle braccia e delle gambe è ridotta di 20 punti",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Contenitore Sicuro Rotto",
+  "69c3da13eaf97663fb0bb36d description": "• Il contenitore sicuro può essere riempito solo con contanti, chiavi, dogtag, stimolanti, attrezzature speciali, determinati contenitori e documenti Battle Pass",
+  // Coagulopathy
+  "6abe354ab9c8e746a10e3816 name": "Coagulopatia",
+  "6abe354ab9c8e746a10e3816 description": "• Qualsiasi sanguinamento diventa immediatamente un Forte Sanguinamento",
+  // Three-Fingered
+  "6abff35e2fbf92ee0b0e5da0 name": "Tre Dita",
+  "6abff35e2fbf92ee0b0e5da0 description": "• Probabilità del 15% di far cadere il caricatore durante la ricarica",
+  // Shaky Aim
+  "6ac032680362b792d409e34d name": "Mira Tremolante",
+  "6ac032680362b792d409e34d description": "• Mirare per più di 3 secondi causa tremore alle mani, dolore ed effetto paraocchi",
+  // Extrovert
+  "6accbd15b225cf16f80033c1 name": "Estroverso",
+  "6accbd15b225cf16f80033c1 description": "• La velocità di livellamento delle abilità è diminuita del 30% quando giochi da solo nei raid",
+  // Schizo
+  "6ace3ece69ee666558048e51 name": "Schizzato",
+  "6ace3ece69ee666558048e51 description": "• Il tuo personaggio a volte sente suoni che non esistono",
+  // Loose Tongue
+  "6ace43460ccbdf9a30010857 name": "Lingua Lunga",
+  "6ace43460ccbdf9a30010857 description": "• Il tuo personaggio a volte dice una battuta dopo aver compiuto un'azione qualsiasi",
+  // No Scav Runs
+  "6acf704f83a32465a9090a80 name": "Niente Raid da Scav",
+  "6acf704f83a32465a9090a80 description": "• Impossibile giocare come Scav",
+  // No Repairs
+  "6ae1c34d13281a98c807284a name": "Niente Riparazioni",
+  "6ae1c34d13281a98c807284a description": "• Impossibile far riparare gli oggetti dai mercanti",
+  // Deadline
+  "6b0703efba7b3c1bd50f023f name": "Scadenza",
+  "6b0703efba7b3c1bd50f023f description": "• Devi raggiungere uno qualsiasi dei finali entro 30 giorni. Se non rispetti la scadenza, il personaggio stagionale verrà azzerato",
+  // Zero to Hero
+  "6b086468822b55e1e9020c30 name": "Da Zero a Eroe",
+  "6b086468822b55e1e9020c30 description": "• Inizi con un personaggio completamente vuoto, senza oggetti bonus",
+  // No Love from Fence
+  "6aec881f81ace8c719023dd6 name": "Fence Non Ti Ama",
+  "6aec881f81ace8c719023dd6 description": "• Inizi con una reputazione di -7.0 con Fence",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Corridore Maratoneta",
+  "69c3e8d8af28f094100fe130 description": "• La resistenza delle braccia e delle gambe viene consumata il 25% più lentamente",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Nato tra i Cespugli",
+  "69c405a9d7a7b2ca660e0c56 description": "• Camminare nella vegetazione genera il 75% in meno di rumore e non rallenta il movimento",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Ora del Succo",
+  "69c406731d8aec4a2b0551bd description": "• Il consumo di succo d'ananas dell'esercito russo garantisce l'effetto antidolorifico per 240 secondi",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Tassa di Strada",
+  "69c40cb782362c4aff041510 description": "• Una volta alla settimana, alcuni Scav ti pagano una grossa somma per la protezione",
+  "69c40cb782362c4aff041510 mail": "Alcuni Scav del posto hanno lasciato questo per te. Dicono che serve a mantenere la pace.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Tiratore di Tarkov",
+  "69c40e131f8903ce7a06984c description": "• Inizi con l'abilità Fucili a otturatore girevole-scorrevole al livello 51",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Dieta",
+  "69c40f9f9b5263783d0fe51d description": "• Tutte le provviste consumano il 50% in meno di risorse",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofilia",
+  "69c4116a383fc5c9ad03f3d1 description": "• La probabilità di sanguinamento è diminuita del 100%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Ipodipsia",
+  "69c411d8883efd5e3b09ccab description": "• L'idratazione viene consumata il 50% più lentamente",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifagia",
+  "69c412519b5263783d0fe520 description": "• L'energia viene consumata il 45% più lentamente",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Ossa Robuste",
+  "69c41632d7a7b2ca660e0c59 description": "• La probabilità di frattura dell'arto è diminuita del 50%\n• Cadere dall'alto infligge il 30% di danni in meno",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protocollo Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Inizi con il contenitore sicuro Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protocollo Kappa: in allegato trovi il tuo contenitore sicuro. Non perderlo.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Prodigio",
+  "6a578102e7737aa469066518 description": "• La velocità di livellamento delle abilità è aumentata del 20%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Fortunato",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Safecracker
+  "69c405332f253132020be099 name": "Scassinatore",
+  "69c405332f253132020be099 description": "• Le chiavi meccaniche e le tessere magnetiche hanno una probabilità del 40% di non perdere durata quando vengono utilizzate",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Nostalgia del Marinaio",
+  "69c40ae21d8aec4a2b0551c2 description": "• Il consumo di pesce in scatola garantisce l'effetto di rigenerazione della salute (+1) per 600 secondi",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Gioventù",
+  "69c40c0f5e9ce5a8970f6be9 description": "• L'energia viene consumata il 20% più lentamente\n• La resistenza delle braccia e delle gambe è aumentata di 25 punti",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Hercules",
+  "69c410831f8903ce7a06984f description": "• Inizi con le abilità Forza e Resistenza al livello 20",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Velocista",
+  "69c41111cd28c936320a7520 description": "• La velocità di corsa è aumentata del 15%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Nella Media",
+  "69ce64064e0a1c7ca20781d3 description": "• Tutte le abilità del personaggio sono impostate al livello 30 ma non possono essere ulteriormente livellate",
+  // Heavyweight
+  "6abe333493a068fa5608a316 name": "Peso Massimo",
+  "6abe333493a068fa5608a316 description": "• La velocità di movimento è diminuita del 5%\n• Il carico massimo trasportabile è aumentato di 30 kg (Soglia di Sovraccarico aumentata di 5 kg)",
+  // Tap, Rack, Roll
+  "6ac02be7be64ac9f53035556 name": "Batti, Scarrella e Via",
+  "6ac02be7be64ac9f53035556 description": "• Inizi con l'abilità Risoluzione dei problemi al livello 40\n• Non serve più ispezionare l'arma per risolvere un malfunzionamento",
+  // Friend's Extract
+  "6ac2ca8562fbcb5a1f060a7c name": "Estrazione dell'Amico",
+  "6ac2ca8562fbcb5a1f060a7c description": "• In ogni raid da PMC è disponibile un'estrazione Scav aggiuntiva (Se il luogo ne ha)",
+  // Introvert
+  "6accc062173abe0c9d02ee0a name": "Introverso",
+  "6accc062173abe0c9d02ee0a description": "• La velocità di livellamento delle abilità è aumentata del 30% quando giochi da solo nei raid",
+  // Kleptomaniac
+  "6acf72a083a32465a9090a83 name": "Cleptomane",
+  "6acf72a083a32465a9090a83 description": "• Inizi con l'abilità Cerca al livello 40\n• La velocità di livellamento di questa abilità è aumentata del 100%",
+  // Lockpicker
+  "6ad9c731ed908ed04708dddd name": "Grimaldello",
+  "6ad9c731ed908ed04708dddd description": "• Sblocca la capacità di scassinare i lucchetti di porte e contenitori con un multiutensile",
+  // Peacekeeper's Insurance
+  "6ae1c2eb0fc988b86c0100b0 name": "Assicurazione di Peacekeeper",
+  "6ae1c2eb0fc988b86c0100b0 description": "• Peacekeeper offre un servizio di assicurazione dell'equipaggiamento in euro",
+  // Advanced Hideout
+  "6aec8d6ec7db33989c01d221 name": "Nascondiglio Avanzato",
+  "6aec8d6ec7db33989c01d221 description": "• Inizi con zone del nascondiglio già costruite: Bitcoin Farm, Palestra, Cassa degli Scav e altre",
+  // Fast Crafting
+  "6acf71e39f88b4fdb903ca3c name": "Creazione Rapida",
+  "6acf71e39f88b4fdb903ca3c description": "• Inizi con l'abilità Creazione al livello 40\n• La velocità di livellamento di questa abilità è aumentata del 100%",
+  // Enhanced Secure Container
+  "6b08665f822b55e1e9020c39 name": "Contenitore Sicuro Migliorato",
+  "6b08665f822b55e1e9020c39 description": "• Inizi con il contenitore sicuro Epsilon, che conserva lo stato FiR degli oggetti al suo interno anche dopo la morte",
+  "6b08665f822b55e1e9020c39 mail": "Contenitore Sicuro Migliorato: in allegato trovi il tuo Epsilon. Gli oggetti con lo stato Trovato nel raid lo conservano lì dentro, anche se muori.",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Punti Gratis",
+  "8ed9fdc437c1844129fcff30 description": "• Trucco: dà 10000 punti e non fa nient'altro"
+}

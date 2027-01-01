@@ -2,6 +2,7 @@ using System.Text.Json.Nodes;
 using System.Text.Json.Serialization;
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
+using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Eft.Common;
 using SPTarkov.Server.Core.Models.Utils;
 using SPTarkov.Server.Core.Utils;
@@ -15,6 +16,11 @@ public sealed record EditRequest : IRequestData
 
     /// <summary>IDs of every season it should have from now on. Null leaves them as they are.</summary>
     [JsonPropertyName("seasons")] public List<string>? Seasons { get; set; }
+}
+
+public sealed record HeadlessRaidRequest : IRequestData
+{
+    [JsonPropertyName("headlessSessionID")] public string Host { get; set; } = "";
 }
 
 /// <summary>
@@ -35,6 +41,12 @@ public sealed class ModRouter(JsonUtil json, SeasonData data, CharacterSetup set
     }),
     new RouteAction<EmptyRequestData>("/seasonalcharacter/raid", (_, _, sessionId, _, _) =>
         Answer(new JsonObject { ["changed"] = spawns.Changed(sessionId) })),
+    // Fika's own request. Its server mod answers it, this only remembers who sent it.
+    new RouteAction<HeadlessRaidRequest>("/fika/raid/headless/start", (_, request, sessionId, output, _) =>
+    {
+        if (MongoId.IsValidMongoId(request.Host)) spawns.StartedBy(new MongoId(request.Host), sessionId);
+        return new(output ?? "");
+    }),
     new RouteAction<EditRequest>("/seasonalcharacter/edit", async (_, request, sessionId, _, _) =>
     {
         var reply = await setup.Edit(sessionId, request.Modifiers, request.Seasons);

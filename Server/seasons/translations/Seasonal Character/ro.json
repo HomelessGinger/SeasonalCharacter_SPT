@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Romanian. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Reguli din extensii.",
+  "The season's rules.": "Regulile sezonului.",
+  "The seasons' rules.": "Regulile sezoanelor.",
+  "Click one with a checkbox to switch it off for this character.": "Dă clic pe o regulă cu casetă de bifat ca s-o dezactivezi pentru acest personaj.",
+  "Click one to switch it off for this character.": "Dă clic pe o regulă ca s-o dezactivezi pentru acest personaj.",
+  "You can change this later in Character > Skills > Modifiers.": "Poți schimba asta mai târziu în Personaj > Abilități > Modifiers.",
+  "This can't be changed later.": "Asta nu se mai poate schimba mai târziu.",
+  "ADD-ONS": "EXTENSII",
+  "Deadline missed": "Termen-limită ratat",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Nu există modificatori din care să alegi. Continuă fără ei sau întoarce-te și alege un sezon.",
+  "You selected zero seasons.": "Nu ai selectat niciun sezon.",
+  "You selected {0} as your only season.": "Ai selectat un singur sezon: {0}.",
+  "You selected {0}.": "Ai selectat: {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "Pe ecranul de selecție vor apărea doar modificatorii din extensiile tale.",
+  "No modifiers will be applied.": "Nu se va aplica niciun modificator.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "Pe ecranul de selecție vor apărea doar modificatorii din acest sezon și din extensiile tale.",
+  "Only modifiers from this season will appear in the selection screen.": "Pe ecranul de selecție vor apărea doar modificatorii din acest sezon.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Pe ecranul de selecție vor apărea modificatorii din toate aceste sezoane și din extensiile tale.",
+  "Modifiers from all these seasons will appear in the selection screen.": "Pe ecranul de selecție vor apărea modificatorii din toate aceste sezoane.",
+  "YOUR SEASONS": "SEZOANELE TALE",
+  "YOUR SEASON": "SEZONUL TĂU",
+  "CONTINUE": "CONTINUĂ",
+  "BACK": "ÎNAPOI",
+  "CHOOSE A SEASON": "ALEGE UN SEZON",
+  "Pick one to play it as it was, or several to mix them.": "Alege unul ca să-l joci așa cum a fost sau mai multe ca să le combini.",
+  "{0} common and {1} personal modifiers": "Modificatori comuni: {0}, personali: {1}",
+  "SEASON {0}": "SEZONUL {0}",
+  "CUSTOM SEASON": "SEZON PERSONALIZAT",
+  "Always available": "Mereu disponibil",
+  "No season selected.": "Niciun sezon selectat.",
+  "{0}, with its own values.": "{0}, cu valorile originale.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Combinat. Dacă un modificator diferă de la un sezon la altul, tu alegi ce versiune vrei.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Nu se poate elimina: {0}. Personajul tău trebuie deci să păstreze: {1}.",
+  "Season stays": "Sezonul rămâne",
+  "You can't remove this again later: {0}.": "Mai târziu nu vei mai putea elimina: {0}.",
+  "Save anyway?": "Salvezi oricum?",
+  "Permanent modifier": "Modificator permanent",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Ceva nu a mers bine. Detaliile sunt în BepInEx/LogOutput.log. Repornește jocul înainte să joci mai departe.",
+  "Modifiers not saved": "Modificatorii nu au fost salvați",
+  "POINTS LEFT: {0}": "PUNCTE RĂMASE: {0}",
+  "EDIT": "MODIFICĂ",
+  "SAVE": "SALVEAZĂ",
+  "CANCEL": "ANULEAZĂ",
+  "SEASONS": "SEZOANE",
+  "{0} common, {1} personal": "Comuni: {0}, personali: {1}",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Forțez {0:F1}",
+  "Pick the lock": "Forțează lacătul",
+
+  // The Scav side
+  "This character can't play as a Scav": "Acest personaj nu poate juca în rolul unui Scav",
+
+  // On the cards
+  "Always on": "Mereu activ",
+  "Add-on": "Extensie",
+  "Can't be removed later": "Nu se poate elimina mai târziu",
+  "Restart the game to get its tasks": "Repornește jocul ca să-i primești misiunile",
+  "Ending reached in time. This character is safe": "Final atins la timp. Acest personaj este în siguranță",
+  "Missed. This is a backup, so it won't be wiped again": "Termen ratat. Acesta este un backup, deci nu va mai fi resetat",
+  "Time ran out. This character is wiped at the next game start": "Timpul a expirat. Acest personaj va fi resetat la următoarea pornire a jocului",
+  "Deadline: {0} ({1})": "Termen-limită: {0} ({1})",
+  "The Flea Market is open": "Piața este deschisă",
+  "Stays closed because of another modifier": "Rămâne închisă din cauza altui modificator",
+  "Opens by {0} ({1})": "Se deschide până pe {0} ({1})",
+  "Restart the game for its task.": "Repornește jocul ca să-i primești misiunea.",
+  "{0} of {1} liters.": "{0} din {1} l.",
+  "MMMM d, yyyy, HH:mm": "dd.MM.yyyy, HH:mm",
+  "{0} days left": "zile rămase: {0}",
+  "{0} hours left": "ore rămase: {0}",
+  "{0} minutes left": "minute rămase: {0}",
+  "about a minute left": "circa un minut rămas",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "Jocul a trimis o cerere pe care serverul nu o înțelege. Au ambele jumătăți ale modului aceeași versiune?",
+  "This profile has no character yet.": "Acest profil nu are încă un personaj.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Unii dintre acești modificatori nu mai există pe server. Repornește jocul.",
+  "{0} can't be removed.": "„{0}” nu se poate elimina.",
+  "{0} is always on in {1}.": "Modificatorul „{0}” este mereu activ în „{1}”.",
+  "{0} is from {1}, so the character has to keep that season.": "„{0}” face parte din „{1}”, deci personajul trebuie să păstreze acel sezon.",
+  "{0} can only be picked for a new character.": "„{0}” se poate alege doar pentru un personaj nou.",
+  "{0} is from a season this character doesn't have.": "„{0}” face parte dintr-un sezon pe care acest personaj nu îl are.",
+  "{0} needs {1}.": "„{0}” necesită „{1}”.",
+  "You can only have one version of {0}.": "Poți avea o singură versiune de „{0}”.",
+  "The modifiers cost {0} more points than you have.": "Modificatorii costă mai multe puncte decât ai. Puncte lipsă: {0}.",
+  "{0} and {1} can't be combined.": "„{0}” și „{1}” nu se pot combina.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "Personajul {0} nu a ajuns la un final înainte de termenul-limită și a fost resetat. Există un backup. Ca să joci din nou cu {0}, închide jocul și serverul și copiază fișierul din {1} în {2}. Personajul nou va fi înlocuit.",
+  "Traders don't repair anything for this character.": "Comercianții nu repară nimic pentru acest personaj.",
+  "The Flea Market is open to you.": "Piața îți este deschisă.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Ceilalți au adus destul combustibil. Camioanele sunt pe drum, iar Piața îți este deschisă.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} l",
+  "a day": "prima zi",
+  "{0} days": "a {0}-a zi",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Nimeni nu face comerț în Piață acum. Camioanele care o aprovizionau sunt ale noastre și stau pe loc. Adu-mi {0} l de combustibil și vor porni din nou la drum.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Contează doar canistrele pline și poți combina tipurile.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Nu ești singurul care strânge. Dacă preferi să aștepți, ceilalți vor avea destul în {0} de la venirea ta aici.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} l, în canistre pline. Le spun șoferilor să se pregătească.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "Asta înseamnă {0} l. Camioanele sunt pe drum, iar Piața îți este deschisă.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Înmânează obiectul: {0} (100% resursă, {1} l fiecare)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Poți cumpăra doar {0} până când comerciantul își reface stocul.",
+  "The Flea Market isn't open to this character yet.": "Piața nu este încă deschisă pentru acest personaj.",
+  "The Flea Market doesn't take this currency.": "Piața nu acceptă această monedă.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Echipamentul tău asigurat din locația {location} este căutat. O să-ți dau de veste.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Iată echipamentul asigurat pe care l-ai pierdut pe {date} la {time}. Ridică-l înainte să expire timpul de păstrare.",
+  "None of the gear you insured could be found on {location}.": "Nimic din echipamentul pe care l-ai asigurat nu a putut fi găsit în locația {location}.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "Nimeni nu se întoarce din locația {location} cu echipament asigurat. S-a dus.",
+  "The storage time of your insured gear is over.": "Timpul de păstrare a echipamentului tău asigurat a expirat.",
+  "The insurance from {date} at {time} is settled.": "Dosarul de asigurare din {date}, ora {time}, este închis."
+}

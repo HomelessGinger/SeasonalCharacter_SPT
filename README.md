@@ -1,18 +1,20 @@
 # Seasonal Character
 
-Play your SPT character with Tarkov's seasonal modifiers. When you create a character you choose a season, or mix several, and then get the game's own Common Modifiers and Personal Modifiers pages, with the original artwork, points and rules. Your choices then apply to that character.
+Play your SPT character with Tarkov's seasonal modifiers. When you create a character you choose a season, or mix several, and then get the game's own Common Modifiers and Personal Modifiers pages, with the original artwork, points and rules. Your choices then apply to that character. Season 1 comes with its questline: all 21 Kord Breach tasks.
 
 ## What you get
 
 - **A Choose a Season page.** Play one season as it was, mix several, or play without one. It starts with none selected, and tells you what your choice means before you go on. If a modifier has different values in two seasons, you choose which one you want.
 - **40+ personal modifiers from Season 2 (UNTAR Control).** With the numbers of the PvP season. New ones include Lockpicker, Advanced Hideout, Schizo, Deadline, Zero to Hero, Friend's Extract and Heavyweight.
 - **30+ personal modifiers from Season 1 (Kord Breach).** Take drawbacks to earn points and spend them on benefits. For example, Hemophilia (+2) and Incompetent (+10) pay for Kappa Protocol (-12).
-- **The season's common modifiers, each optional.** Kord Breach has No Insurance, Handyman, Seasoned PMCs, Armor Shortage, Black Division and No FiR for Hideout. UNTAR Control has No Insurance, Smart PMCs, Supply Shortage and Peace Market. Click one on the Common Modifiers page to switch it off for that character. Seasons and add-ons can make some of theirs always on.
+- **The season's common modifiers, each optional.** Kord Breach has No Insurance, Handyman, Seasoned PMCs, Armor Shortage, Black Division, Kord Breach Tasks and No FiR for Hideout. UNTAR Control has No Insurance, Smart PMCs, Supply Shortage and Peace Market. Click one on the Common Modifiers page to switch it off for that character. Seasons and add-ons can make some of theirs always on.
+- **Season 1's questline.** All 21 Kord Breach tasks, from Prapor's Uninvited Guests to Lightkeeper's Historical Prospects, with their places on the maps, dialogues, rewards, the two crafts and the trader offers they open. The common modifier Kord Breach Tasks switches them on or off for a character.
 - **Black Division, like in the season.** Squads of four can be on Woods, Shoreline, Streets and Ground Zero (level 21+), and they replace the Raiders in The Lab. How often and where is up to you.
 - **The season's trades.** 44 offers for what Black Division carries: dogtags, encryption keys, SSDs and laptops buy weapons, armor, ammo packs, cases and more.
-- **Four season achievements** for the modifiers of Kord Breach characters: Believer, Don't Need Any Help, I Had a Plan and Genetic Lottery.
+- **Six season achievements** for Kord Breach characters: Believer, Don't Need Any Help, I Had a Plan and Genetic Lottery for modifiers, Profit Over Principles and Among Strangers for tasks.
 - **The Modifiers tab** in Character > Skills, showing what your character has.
 - **An optional Edit button** on that tab, to change the modifiers and seasons of a character you already have. Off by default.
+- **In your language.** The modifiers of both seasons, the Kord Breach tasks, and this mod's own screens, messages and letters are in all 20 languages of the game. What the game doesn't translate itself is machine-translated (see Languages under [Settings](#settings)). The names of the seasons and tasks, the settings in F12 and the logs are in English.
 - **Everything can be changed.** Hide, rebalance or force any built-in modifier in one JSON file. Updates keep your changes.
 - **A cheat, off by default.** Each season has a modifier called Free Points. It gives 10000 points and does nothing else, for every positive modifier without any negative ones. Set `"enabled": true` at it, at the end of the season's file.
 - **Your own modifiers.** Add more with a JSON file, including your own names, pictures, points and conflicts. They can be used with every season.
@@ -31,6 +33,8 @@ Needs SPT 5.0.1 or a later 5.0 version, and no other mods. On 5.0.0, update SPT 
 4. Start the game with a new profile, choose **PvE Zone** and create your character. The PvP Season card stays locked, which is normal. The season and modifier pages come after choosing your appearance.
 
 Characters you already have keep working and stay as they are. To give them modifiers, turn on `Allow editing` (see Settings). You can also give them another season there, or several. Characters with modifiers from before 1.3.0 count as Kord Breach.
+
+Updating from 1.4.0 or 1.4.1: install it over the old version. New are the Season 1 questline, and translations for everything the mod shows. Kord Breach characters with Black Division get Kord Breach Tasks by themselves the first time the server starts, also without `Allow editing`. Those without Black Division stay as they are.
 
 Updating from 1.3.0: install it over the old version. Your changes in the season files and your characters are kept. Characters you already have stay with their season; for UNTAR Control, create a new one.
 
@@ -67,6 +71,7 @@ To check it, start a raid with a Schizo character. `BepInEx/LogOutput.log` then 
 | `canUndo` | Whether the Edit button can remove it again. Kappa Protocol starts as `false`, and in Season 2 also Deadline, Zero to Hero, No Love from Fence, Advanced Hideout and Enhanced Secure Container. |
 | `addToExisting` | Common modifiers only. `true` gives it once to characters that have modifiers, but were made before this one was there. `false` takes it off those again. |
 | `required` | Common modifiers only. `true` means it's always on: it can't be switched off for a new character, or removed later. The card says "Always on" and has no checkbox. None of the built-in ones have it, so add `"required": true` to the ones you want to force. |
+| `needs` | Common modifiers only. Another one it can't be on without. Kord Breach Tasks needs Black Division. |
 | `mail` | What Street Tax and Kappa Protocol send. |
 
 Lucky and Unlucky are off in that file, because they have no effect in SPT's data.
@@ -83,12 +88,25 @@ Lucky and Unlucky are off in that file, because they have no effect in SPT's dat
 |---|---|
 | BD dogtag (Ferrum), encryption keys | Every member of the season's squads. In The Lab, about 1 in 3 has the dogtag and 1 in 5 the keys. |
 | KORD SSD, rugged laptop | The season's squads: 20% and 8% for each member. In The Lab 5% and 2%. |
+| Briefcase with documents | The season's squads: 10% for each member |
 | BD dogtag (Green) | Black Division squad leaders on Icebreaker and Terminal |
 | BD dogtag (Red) | Wedge on Icebreaker |
 
-Black Division dropped SSDs and laptops in the season too, but I couldn't find how often, so those chances are a guess. So is the one for keys in The Lab. They're under `bot_loot`.
+Black Division dropped SSDs, laptops and briefcases in the season too, but I couldn't find how often, so those chances are a guess. So is the one for keys in The Lab. They're under `bot_loot`.
 
-**Achievements.** All four are for Kord Breach characters, and need level 30 and at least one modifier. Believer needs nothing else, Don't Need Any Help means no benefits, I Had a Plan means 10 drawbacks without counting Underdog, and Genetic Lottery means Hemophilia, Osteoporosis, Polydipsia, Allergic and Third Leg together. The rules are at `achievements` in the same file. The season's two achievements for tasks aren't in, because those tasks aren't in SPT.
+**Achievements.** They're for Kord Breach characters. The four for modifiers need level 30 and at least one modifier. Believer needs nothing else, Don't Need Any Help means no benefits, I Had a Plan means 10 drawbacks without counting Underdog, and Genetic Lottery means Hemophilia, Osteoporosis, Polydipsia, Allergic and Third Leg together. Profit Over Principles is for finishing Final Stretch or Consequences of Our Decisions, and Among Strangers for Historical Prospects. The rules are at `achievements` in the same file.
+
+**Tasks.** Kord Breach characters with the common modifier Kord Breach Tasks get them. SPT has the places, items and dialogues, but not the tasks, so this mod adds them. They start with Uninvited Guests - Part 1 at 0.2 reputation with Prapor. Everything is at `tasks` in `Kord Breach.json`. Good to know:
+
+- **On or off.** Kord Breach Tasks is on for new characters and needs Black Division, so switching that off switches the tasks off too. Black Division can be on without the tasks. If you switch the tasks off later with the Edit button, you can still finish the ones you've accepted, but no new ones come. Switch them on again and they go on where you were. Restart the game after either, because it only gets its list of tasks at the start.
+- **The case from Shoreline.** Part 2 starts by itself the first time you get out with it. If you die with the case before the BTR Driver has it, you have to find it again. Leave it with the task items in your stash until you go to the Driver, on Woods, Streets or Lighthouse.
+- **Therapist's letter.** For Unanswered Calls it comes with her message and goes to the task items in your stash. Move it to your character, in Character > Tasks, before you go to Ground Zero.
+- **Fence or Mechanic.** Final Stretch and Consequences of Our Decisions exclude each other. Finishing one fails the other, and the story goes on either way.
+- **Lightkeeper's tasks.** You take them and hand them in by talking to him. He gives you the reward right there, so bring some free space in your backpack. Without it the task can't be finished. Historical Prospects gives two Bitcoins and the game lets you take only one into a raid, so put them in your stash afterwards.
+- **One raid.** Where a task says "In one raid", dying or leaving starts that part over. Going to another map by a transit still counts as the same raid.
+- **Offers.** Five things SPT sells to everyone have to be opened with a task on a character with Kord Breach Tasks, like in the season. That includes characters you already have. Skier's QBZ-191 is new, for the price tarkov.dev has from the season.
+- **My estimates.** Planting takes 10 seconds, and Fence waits 60 minutes before he offers What's in the Bag? (the wiki says one to two hours). Nothing says which tasks opened the two crafts, so they come with the tasks that need them.
+- **Languages.** The tasks and modifiers are in every language the game has, in `seasons/translations`, with one file for each season and language. The mod's own buttons, messages and letters are in `Seasonal Character` there. Where the game has a translation of its own, that's used: for some of Lightkeeper's and the BTR Driver's lines, for most Season 1 modifiers in 12 languages, and for nearly all modifiers in Russian. The rest is machine-translated with the game's own names for places, skills and items, and no native speaker has read it yet. If something sounds wrong, change it in the file, and please [tell me](https://github.com/HomelessGinger/SeasonalCharacter_SPT/issues) so everyone gets it. The names of the tasks are the same in all languages. Updates keep what you changed. If you change a modifier's name or description in the season file, that's shown in every language instead of the translation. The top of `Kord Breach/en.json` explains the files.
 
 **With other spawn mods.** They have the last word. The squads are normal spawns in the map data, so a spawn mod can change or remove them. If it adds the season's Black Division to a map itself, this mod leaves that map to it. In The Lab only the kind of bot changes, not the chances, places or times. To leave Black Division to another mod completely, set its `enabled` to `false`.
 
@@ -100,9 +118,9 @@ Black Division dropped SSDs and laptops in the season too, but I couldn't find h
 - With `Allow editing` on, the checkboxes at the top decide which seasons a character has. Tick one and its modifiers show up, with its common ones already on. Untick one and its modifiers go, or change to the other season's version. A season stays if the character has a modifier from it that can't be removed. Zero to Hero and Advanced Hideout are only for new characters.
 - Changes only work outside raids and follow the same points and conflicts. Skill levels a modifier gave are taken back when you remove it. No FiR for Hideout needs a game restart to take effect, and so does the task of Peace Market.
 - Mods that change insurance have nothing to work with on a character that has No Insurance. Switch it off during creation if you use one.
-- SPT's Season Backport is optional. It brings the season's quests, items and trade offers, this mod brings the modifiers. With both, the modifiers have the season's own pictures, and Enhanced Secure Container is the real Epsilon X. You can add or remove it at any time.
-- **Fika:** Very quickly tested but not thorough at all. I loaded in with two characters, saw each character had their modifiers, and moved on. Please let me know if any FIKA issues arise and I will try to look into them.
-- **Fika, host only:** Black Division is the only modifier that runs off the host: its squads, the ones replacing the Raiders in The Lab, and the extra loot they carry only depend on whether the host has it. If only a joining player has it, it does nothing in that raid. Its trades still belong to each player who has it. A headless host has no modifiers, so there's no Black Division. The same goes for modifiers you make with `extra_spawns`, `set_spawns`, `swap_spawns` or `bot_loot`. Everything else works for each player on their own.
+- SPT's Season Backport is optional. It brings Season 2's quests, items and trade offers, this mod brings the modifiers. With both, the modifiers have the season's own pictures, and Enhanced Secure Container is the real Epsilon X. You can add or remove it at any time.
+- **Fika:** The Kord Breach tasks have been tested with Fika 3.0.0 and two players in the same raid. Every player does their own: both can destroy the same transmitters, take the case from Shoreline and plant TNT at the same places, whoever goes first. Not all 21 tasks have been played with two. The modifiers have only been tested quickly with Fika. Please let me know if any Fika issues arise and I will try to look into them.
+- **Fika, host only:** Black Division is the only modifier that runs off the host: its squads, the ones replacing the Raiders in The Lab, and the extra loot they carry only depend on whether the host has it. If only a joining player has it, it does nothing in that raid. Its trades still belong to each player who has it. The same goes for modifiers you make with `extra_spawns`, `set_spawns`, `swap_spawns` or `bot_loot`. Everything else works for each player on their own. With a headless host, the player who starts the raid counts as the host. Headless was only tested in a few short raids and isn't officially supported.
 - Almost every modifier has been checked in the game. If one doesn't do what its card says, please report it.
 - The mod makes no internet connections. It only talks to your own SPT server.
 
@@ -229,7 +247,7 @@ dotnet build Server -c Release -p:SptRoot="C:\SPT"
 python package.py
 ```
 
-`package.py` writes `SeasonalCharacter-1.4.1.zip`.
+`package.py` writes `SeasonalCharacter-1.5.0.zip`.
 
 Each release is built from the tag with its version. To compare your own build with it, add `-p:IncludeSourceRevisionInInformationalVersion=false` to both build commands. The client DLL then comes out identical. The server DLL differs only in a name that .NET generates from the folder it was built in.
 

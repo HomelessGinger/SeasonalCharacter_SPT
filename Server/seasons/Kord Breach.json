@@ -1,5 +1,5 @@
 {
-  // This file comes from version 1.4.0 of the mod.
+  // This file comes from version 1.5.0 of the mod.
   // Every modifier of the season that comes with the game. Change anything you like, then restart the server and the game.
   //   "enabled": false        hides a modifier. Do that instead of deleting it, which brings back the game's own version
   //   "canUndo": true         lets the Edit button take it off a character again, false makes it permanent
@@ -167,7 +167,7 @@
       // extra_spawns: a squad (one leader and "escorts" others) that's there from the start, with a chance in percent for each map.
       // Kord Breach used 38, and 100 in its last weeks. sandbox_high is Ground Zero for level 21 and up. Other maps work too; HOW-TO.md lists them.
       // swap_spawns: Black Division takes the place of the Raiders in The Lab. Delete that line to keep the Raiders.
-      // If you'd rather let another mod decide where they spawn, set "enabled" to false.
+      // If you'd rather let another mod decide where they spawn, set "enabled" to false. That also switches off Kord Breach Tasks below, unless you delete its "needs".
       "id": "69ce5e104e0a1c7ca20781c9",
       "name": "Black Division",
       "description": "• Black Division operatives can be encountered on specific locations",
@@ -179,10 +179,11 @@
         { "effectId": "extra_spawns", "bot": "pmcBotBlackDivSeason", "escorts": 3, "maps": { "woods": 38, "shoreline": 38, "tarkovstreets": 38, "sandbox_high": 38 } },
         { "effectId": "swap_spawns", "from": "pmcBot", "to": "pmcBotBlackDiv", "maps": ["laboratory"] },
         // bot_loot: what Black Division may carry on top of their usual gear, with a chance in percent for each one. The season's squads always have a dogtag and encryption keys.
-        // The wiki says they dropped the drives and laptops too, but not how often, so those chances are a guess. Change them as you like.
+        // The wiki says they dropped the drives, laptops and briefcases too, but not how often, so those chances are a guess. Change them as you like.
         { "effectId": "bot_loot", "bots": ["pmcBotBlackDivSeason"], "items": {
             "6a5f9c49b8281c31a1062aea": 20, // 14-4 KORD SSD
-            "6a5f9c25e8c84d8b0602f22a": 8 // Black Division rugged laptop
+            "6a5f9c25e8c84d8b0602f22a": 8, // Black Division rugged laptop
+            "6a3563dacdaebb512e0a009c": 10 // Briefcase with documents
         } },
         { "effectId": "bot_loot", "bots": ["pmcBotBlackDiv"], "maps": ["laboratory"], "items": {
             "6a5f9cfcc409750b6e065592": 20, // Black Division encryption keys
@@ -389,7 +390,7 @@
                         ] }
                       ] },
                       { "item": "6281209662cba23f6c4d7a19", "slot": "mod_handguard", "parts": [ // AI AXMC AX KeySlot 16 inch handguard
-                        { "item": "628120c21d5df4475f46a337", "slot": "mod_mount_000", "parts": [ // AI AXMC AT X Top Rail 
+                        { "item": "628120c21d5df4475f46a337", "slot": "mod_mount_000", "parts": [ // AI AXMC AT X Top Rail
                           { "item": "61605d88ffa6e502ac5e7eeb", "slot": "mod_tactical" } // Wilcox RAPTAR ES Tactical Rangefinder
                         ] },
                         { "item": "628120d309427b40ab14e76d", "slot": "mod_mount_001" }, // AI AXMC Adapter Kit short length rail
@@ -463,6 +464,22 @@
       ]
     },
     {
+      // The switch for the tasks at the bottom of this file. The season itself had no such modifier: this one is from the mod, so that you can play without the tasks.
+      // "needs": it can't be on without Black Division, which the tasks are about. Black Division can be on without it.
+      // Switching it off later stops the tasks: one you've accepted can still be finished, but no new ones come. Switch it on again and they go on.
+      "id": "3341473f14047c8323e617a0",
+      "name": "Kord Breach Tasks",
+      "description": "• The season's tasks are available, starting with Uninvited Guests - Part 1 from Prapor\n• Needs Black Division",
+      "imageUrl": "/files/achievement/6a59f4a8ab4f251a6e02e45c.png",
+      "enabled": true,
+      "needs": "Black Division",
+      "addToExisting": true,
+      "canUndo": true,
+      "effects": [
+        { "effectId": "season_tasks" }
+      ]
+    },
+    {
       "id": "69ce5eb3e4b79de94a0d78c8",
       "name": "No FiR for Hideout",
       "description": "• Hideout zones don't require the Found in Raid status",
@@ -485,7 +502,446 @@
     { "id": "6a59f64965aa8755e000b95c", "name": "Believer", "level": 30 },
     { "id": "6a59f63cacaee8fa5d013981", "name": "Don't Need Any Help", "level": 30, "positiveAtMost": 0 },
     { "id": "6a5df324129316dcbe0da3da", "name": "I Had a Plan", "level": 30, "negativeAtLeast": 10, "notCounting": ["Underdog"] },
-    { "id": "6a5df752accb14ca770ccb07", "name": "Genetic Lottery", "level": 30, "modifiers": ["Hemophilia", "Osteoporosis", "Polydipsia", "Allergic", "Third Leg"] }
+    { "id": "6a5df752accb14ca770ccb07", "name": "Genetic Lottery", "level": 30, "modifiers": ["Hemophilia", "Osteoporosis", "Polydipsia", "Allergic", "Third Leg"] },
+    // "tasks" means finishing any of them.
+    { "id": "6a6870b6e37edc03f00a678d", "name": "Profit Over Principles", "tasks": ["6a4f64f1ca96a0831f08433a", "6a4f658002d214b87f065c47"] },
+    { "id": "6a6871871f135181ee0aff56", "name": "Among Strangers", "tasks": ["6a4f82e11b7350af050b2e1c"] }
+  ],
+
+  // The season's tasks. SPT has the places, items and dialogues for them, but not the tasks. Only characters of this season get them.
+  // HOW-TO.md explains every setting. The ones you're most likely to want:
+  //   "enabled": false     leaves a task out. The ones that come after it stay closed then, unless you change their "startTasks"
+  //   "startReputation"    the reputation with a trader it takes, and "startTasks" how far other tasks have to be
+  //   "seconds"            how long planting takes
+  //   "rewards"            what you get, by item ID
+  // The texts the game shows are in translations/Kord Breach, with one file for each language.
+  // The ones here only say what to do. They're used for what's missing there.
+  // Keep the IDs of the tasks and objectives, since the game's maps and dialogues look for them, and so do the translations.
+  "tasks": [
+    {
+      "id": "6a4f528221e50974ab006f6f",
+      "name": "[KORD BREACH] Uninvited Guests - Part 1",
+      "description": "Find the case with military equipment on Shoreline and bring it to the BTR Driver.",
+      "finishMessage": "",
+      "traderId": "54cb50c76803fa8b248b4571",
+      "type": "PickUp",
+      "location": "5704e554d2720bac5b8b456e",
+      "image": "/files/quest/icon/596a108786f7741ddc2d31b1.jpg",
+      "startReputation": { "54cb50c76803fa8b248b4571": 0.2 },
+      "objectives": [
+        { "id": "6a4f536ffbc8e969860a978a", "text": "Locate and obtain the case with military equipment", "find": "6a671d87ff6f8a0b080b6bf3" },
+        { "id": "43384ffe92152c7b498be62e", "text": "Investigate the shack next to the sordi tower on Shoreline", "visit": "shoreline_kord_mts", "optionalFor": "6a4f536ffbc8e969860a978a" },
+        { "id": "807bed5ed66e720e558e2701", "text": "Investigate the second floor of the weather station building on Shoreline", "visit": "shoreline_kord_house", "optionalFor": "6a4f536ffbc8e969860a978a" },
+        { "id": "d700eb38581b05048f9afceb", "text": "Investigate the hydroelectric power station on Shoreline", "visit": "shoreline_kord_ges", "optionalFor": "6a4f536ffbc8e969860a978a" },
+        { "id": "b15d5ea68b9bec9b2a795ef6", "text": "Bring the case with military equipment to the BTR Driver", "finishTask": "6a4f53f6be2cd3a87c0b708d" }
+      ],
+      // 18,000 roubles is what the wiki says. The season's other early tasks pay about ten times that.
+      "rewards": { "experience": 6000, "5449016a4bdc2d6f028b456f": 18000, "5beed0f50db834001c062b12": 1, "55d480c04bdc2d1d4e8b456a": 3, "57372d1b2459776862260581": 1 }
+    },
+    {
+      "id": "6a4f83001b7350af050b2e1f",
+      "name": "[KORD BREACH] Unanswered Calls",
+      "description": "Leave a letter from Therapist at the TerraGroup office on Ground Zero and get out.",
+      "finishMessage": "",
+      "traderId": "54cb57776803fa99248b456e",
+      "type": "Completion",
+      "location": "653e6760052c01c1c805532f",
+      "image": "/files/quest/icon/59c2742286f77475ec568d92.jpg",
+      "startTasks": { "6a4f528221e50974ab006f6f": "started" },
+      // She sends the letter again if you lose it, or if you leave it there but don't get out by one of the two exits.
+      "given": { "6a6101b09b3e38f37a0dc67e": 1 },
+      "objectives": [
+        { "id": "e11c872b9d943ead62ce13d4", "text": "Stash Therapist's letter at the reception desk on the second floor of the TerraGroup office on Ground Zero (In one raid)", "plant": "6a6101b09b3e38f37a0dc67e", "zone": "sandbox_kord_leave_item_office", "seconds": 10, "oneRaid": true },
+        { "id": "33b5da213c796b5334f98eab", "text": "Extract from the location through the Nakatani Basement Stairs or Emercom Checkpoint exfil (In one raid)", "extract": ["Nakatani_stairs_free_exit", "Unity_free_exit"], "map": ["Sandbox", "Sandbox_high"], "after": ["e11c872b9d943ead62ce13d4"], "oneRaid": true }
+      ],
+      "rewards": { "experience": 11000, "5449016a4bdc2d6f028b456f": 180000, "590c657e86f77412b013051d": 2, "5d02778e86f774203e7dedbe": 3 }
+    },
+    {
+      "id": "6a4f53f6be2cd3a87c0b708d",
+      "name": "[KORD BREACH] Uninvited Guests - Part 2",
+      "description": "Hand over the case with military equipment from Shoreline to the BTR Driver.",
+      // A line of the game's dialogues, in the languages the game has it in.
+      "finishLine": "6a4f57dceb84e2e04b34e48e",
+      "traderId": "656f0f98d80a697f855d34b1",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/675b0854eaef91cffa0f04fe.jpg",
+      "startsWithItem": "6a671d87ff6f8a0b080b6bf3",
+      // The Driver's dialogue takes the case, and that's the end of the task.
+      "dialogueId": "6a4f57dc6918ee7d364b914a",
+      "inBufferZoneOnly": true,
+      "instantComplete": true,
+      "objectives": [
+        { "id": "6a4f54977f8bf26ebdf5efd0", "text": "Obtain and hand over the case with military equipment", "handOver": "6a671d87ff6f8a0b080b6bf3" }
+      ],
+      "rewards": { "experience": 5000 }
+    },
+    {
+      "id": "6a4f5a3d6bfb56d6de0b2dd8",
+      "name": "[KORD BREACH] Cast the Net",
+      "description": "Plant WI-FI Cameras in four places on Shoreline and Ground Zero.",
+      "finishMessage": "",
+      "traderId": "54cb50c76803fa8b248b4571",
+      "type": "Exploration",
+      "location": "any",
+      "image": "/files/quest/icon/664088150e8c3b39563f2b73.png",
+      "startTasks": { "6a4f53f6be2cd3a87c0b708d": "finished" },
+      "given": { "5b4391a586f7745321235ab2": 6 },
+      "objectives": [
+        { "id": "9701faf1cae457c0831ac231", "text": "Plant a WI-FI Camera in the Ural truck near the hydroelectric power station on Shoreline", "plant": "5b4391a586f7745321235ab2", "zone": "kord_breach_wifi_01", "seconds": 10 },
+        { "id": "3f957c309e835aced460c597", "text": "Plant a WI-FI Camera in the excavator at the stream near the smugglers' base on Shoreline", "plant": "5b4391a586f7745321235ab2", "zone": "kord_breach_wifi_02", "seconds": 10 },
+        { "id": "bcee43762846c3c9313c161a", "text": "Plant a WI-FI Camera in the cargo truck cabin near Mira Ave on Ground Zero", "plant": "5b4391a586f7745321235ab2", "zone": "kord_breach_wifi_05", "seconds": 10 },
+        { "id": "2e9c4cbd357ef2a577373b10", "text": "Plant a WI-FI Camera inside the yellow bus in the underground tunnel on Ground Zero", "plant": "5b4391a586f7745321235ab2", "zone": "kord_breach_wifi_06", "seconds": 10 }
+      ],
+      "rewards": { "experience": 11000, "5449016a4bdc2d6f028b456f": 180000, "5d1b376e86f774252519444e": 2 }
+    },
+    {
+      "id": "6a4f5b7a5bf30a99be02698c",
+      "name": "[KORD BREACH] Know Your Enemy",
+      "description": "Bring Prapor three plate carriers of Black Division.",
+      "finishMessage": "",
+      "traderId": "54cb50c76803fa8b248b4571",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/596a108786f7741ddc2d31b1.jpg",
+      "startTasks": { "6a4f5a3d6bfb56d6de0b2dd8": "finished" },
+      "objectives": [
+        { "id": "2d440023af8086eaf7206d6e", "text": "Hand over 3 any Black Division plate carriers", "handOver": ["689479cb47e5acd1e10be986", "689479eb30cc5ba7be00f5ff", "69e2441a18cb3157560855ec", "689479a4a733b1602007e2eb", "68947a4be4bf255d1b0ca746"], "count": 3 }
+      ],
+      "rewards": { "experience": 11000, "5449016a4bdc2d6f028b456f": 180000, "5710c24ad2720bc3458b45a3": 5, "5448be9a4bdc2dfd2f8b456a": 5 }
+    },
+    {
+      "id": "6a4f5c207368e70cae00e6ec",
+      "name": "[KORD BREACH] Reverse Gear",
+      "description": "Collect the four cameras from Shoreline and Ground Zero again.",
+      "finishMessage": "",
+      "traderId": "54cb50c76803fa8b248b4571",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/596a108786f7741ddc2d31b1.jpg",
+      "startTasks": { "6a4f5b7a5bf30a99be02698c": "finished" },
+      "objectives": [
+        { "id": "2cc00f0e2608d1376c4da18c", "text": "Locate and obtain the Wi-Fi Camera from the Ural truck near the hydroelectric power station on Shoreline", "find": "6a5f857dd29aef042a02380e" },
+        { "id": "41a3c9245c20c115c5f97930", "text": "Hand over the camera", "handOver": "6a5f857dd29aef042a02380e", "after": ["2cc00f0e2608d1376c4da18c"] },
+        { "id": "597820c48cd85c65eb5801d8", "text": "Locate and obtain the Wi-Fi Camera from the excavator at the stream near the smugglers' base on Shoreline", "find": "6a5f85ae7270df443807f9fb" },
+        { "id": "a941ca3d691f19b368fe1ff7", "text": "Hand over the camera", "handOver": "6a5f85ae7270df443807f9fb", "after": ["597820c48cd85c65eb5801d8"] },
+        { "id": "e6e92d21587a2029cfae1e2c", "text": "Locate and obtain the Wi-Fi Camera from the cargo truck cabin near Mira Ave on Ground Zero", "find": "6a5f862a7d87cb689d010883" },
+        { "id": "a26b040febcd3dbb08a2fbb2", "text": "Hand over the camera", "handOver": "6a5f862a7d87cb689d010883", "after": ["e6e92d21587a2029cfae1e2c"] },
+        { "id": "0970c1d42ad446ba3262f52d", "text": "Locate and obtain the Wi-Fi Camera from yellow bus in the underground tunnel on Ground Zero", "find": "6a5f86176f882e6f720651c9" },
+        { "id": "73ed6fc3ac62ebf0e60bd1ba", "text": "Hand over the camera", "handOver": "6a5f86176f882e6f720651c9", "after": ["0970c1d42ad446ba3262f52d"] }
+      ],
+      // The trader only has this for characters of the season once the task is finished. SPT sells it to everyone.
+      "unlocks": [
+        { "traderId": "5935c25fb3acc3127c3d8cd9", "item": "689b3fffa1295e322207a677", "level": 1 }
+      ],
+      "rewards": { "experience": 11000, "5449016a4bdc2d6f028b456f": 180000, "5c0e57ba86f7747fa141986d": 2, "6a3563dacdaebb512e0a009c": 1 }
+    },
+    {
+      "id": "6a4f833633bd1e904c091ef2",
+      "name": "[KORD BREACH] Riding the Wave",
+      "description": "Bring Ragman ten pieces of Black Division gear, found in raid.",
+      "finishMessage": "",
+      "traderId": "5ac3b934156ae10c4430e83c",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/6a02636b6dc6947cd102a139.jpg",
+      "startTasks": { "6a4f5c207368e70cae00e6ec": "finished" },
+      "objectives": [
+        { "id": "e534660821534451853aebb2", "text": "Hand over the found in raid item: First Spear Siege-R Optimized M.A.S.S. Plate Carrier (Black Division)", "handOver": "68947a4be4bf255d1b0ca746", "foundInRaid": true },
+        { "id": "ce00911289ec8df9089e8ca4", "text": "Hand over the found in raid item: Spiritus Systems LV-119 Plate Carrier (Black Division V2)", "handOver": "689479eb30cc5ba7be00f5ff", "foundInRaid": true },
+        { "id": "746a15b17a648b33b001fd52", "text": "Hand over the found in raid item: Ferro Concepts FCPC V5 Plate Carrier (Black Division)", "handOver": "689479cb47e5acd1e10be986", "foundInRaid": true },
+        { "id": "6aa3298a1eb459458d3a6146", "text": "Hand over the found in raid item: Spiritus Systems LV-119 Plate Carrier (Black Division V1)", "handOver": "689479a4a733b1602007e2eb", "foundInRaid": true },
+        { "id": "bc4c612bb38b06f356062ea4", "text": "Hand over the found in raid item: Tasmanian Tiger Modular Pack 45 Plus (MultiCam Black)", "handOver": "68947a8ce4bf255d1b0ca759", "foundInRaid": true },
+        { "id": "0d6a133957c64933c0a37b02", "text": "Hand over the found in raid item: Mystery Ranch 2 Day Assault Pack (Black)", "handOver": "68947ab5a733b1602007e2fe", "foundInRaid": true },
+        { "id": "bcd585f6a4836f5fb909cf38", "text": "Hand over the found in raid item: Mystery Ranch NICE Frame Load Sling", "handOver": "68947ad3e4bf255d1b0ca75c", "foundInRaid": true },
+        { "id": "e60d28d93dbdd9295d743ffc", "text": "Hand over the found in raid item: Avon M53A1 gas mask", "handOver": "689b880fff8b4adc420f5b56", "foundInRaid": true },
+        { "id": "36d35905b8ff8bbda1fffd41", "text": "Hand over the found in raid item: Gentex Ops-Core SOTR respirator", "handOver": "689b404db49f27df1c0873f6", "foundInRaid": true },
+        { "id": "383f1df1b09f18b7f2e9e68e", "text": "Hand over the found in raid item: Gatorz Specter MILSPEC ballistic glasses", "handOver": "689b3fffa1295e322207a677", "foundInRaid": true }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "628d0618d1ba6e4fa07ce5a4": 1, "544a5caa4bdc2d1a388b4568": 3 }
+    },
+    {
+      "id": "6a4f5eed0aba4eefcd0b1cc7",
+      "name": "[KORD BREACH] Key to Understanding",
+      "description": "Bring Fence encryption keys of Black Division.",
+      "finishMessage": "",
+      "traderId": "579dc571d53a0658a154fbec",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/6682a78f75d2dfc8330a07e2.png",
+      "startTasks": { "6a4f5c207368e70cae00e6ec": "finished" },
+      "objectives": [
+        { "id": "622bbb73975c1f929ffe0461", "text": "Locate and obtain the Black Division encryption keys", "find": "6a5f9cfcc409750b6e065592" },
+        { "id": "bf0f91f318d9dfec67f4430e", "text": "Hand over the found item", "handOver": "6a5f9cfcc409750b6e065592" }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "5c94bbff86f7747ee735c08f": 2 }
+    },
+    {
+      "id": "6a4f5f87c72b01b42201fc68",
+      "name": "[KORD BREACH] What's in the Bag?",
+      "description": "Bring Fence a briefcase with documents that you found in a raid.",
+      "finishMessage": "",
+      "traderId": "579dc571d53a0658a154fbec",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/6682a78f75d2dfc8330a07e2.png",
+      "startTasks": { "6a4f5eed0aba4eefcd0b1cc7": "finished" },
+      // The wiki says it takes one to two hours until Fence offers it.
+      "waitMinutes": 60,
+      "objectives": [
+        { "id": "b1fd9c83bc8ac0cb896e6b1a", "text": "Locate and obtain the Briefcase with documents", "find": "6a3563dacdaebb512e0a009c", "foundInRaid": true },
+        { "id": "196db518c2a763fcf0be5674", "text": "Hand over the found item", "handOver": "6a3563dacdaebb512e0a009c", "foundInRaid": true }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "5c12613b86f7743bbe2c3f76": 1, "62a0a124de7ac81993580542": 1 }
+    },
+    {
+      "id": "6a4f5fda45f72a73f3089a8a",
+      "name": "[KORD BREACH] Forbidden Knowledge",
+      "description": "Bring Fence two 14-4 KORD SSDs.",
+      "finishMessage": "",
+      "traderId": "579dc571d53a0658a154fbec",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/6682a78f75d2dfc8330a07e2.png",
+      "startTasks": { "6a4f5f87c72b01b42201fc68": "finished" },
+      "objectives": [
+        { "id": "dc0650d0b2509bcdcfbae996", "text": "Locate and obtain 2 14-4 KORD SSDs", "find": "6a5f9c49b8281c31a1062aea", "count": 2 },
+        { "id": "acce49e5f6c8740328a5d758", "text": "Hand over the found intel", "handOver": "6a5f9c49b8281c31a1062aea", "count": 2 }
+      ],
+      // The trader only has this for characters of the season once the task is finished. SPT sells it to everyone.
+      "unlocks": [
+        { "traderId": "5935c25fb3acc3127c3d8cd9", "item": "689b880fff8b4adc420f5b56", "level": 2 }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "68bf405779c8186398099017": 3 }
+    },
+    {
+      "id": "6a4f602f02d214b87f065c40",
+      "name": "[KORD BREACH] Sheep in Wolf's Clothing",
+      "description": "Kill eight Black Division operatives while you wear one of their plate carriers.",
+      "finishMessage": "",
+      "traderId": "579dc571d53a0658a154fbec",
+      "type": "Elimination",
+      "location": "any",
+      "image": "/files/quest/icon/6682a78f75d2dfc8330a07e2.png",
+      "startTasks": { "6a4f5fda45f72a73f3089a8a": "finished" },
+      "objectives": [
+        { "id": "f8e9707d2ac1adeb9fe83707", "text": "Eliminate 8 Black Division operatives while wearing a Black Division plate carrier", "kill": "blackDivision", "count": 8, "wearing": ["689479cb47e5acd1e10be986", "689479eb30cc5ba7be00f5ff", "69e2441a18cb3157560855ec", "689479a4a733b1602007e2eb", "68947a4be4bf255d1b0ca746"] }
+      ],
+      // Skier's rifle isn't in SPT, so this one has a price: tarkov.dev's from the season.
+      "unlocks": [
+        { "traderId": "58330581ace78e27b8b10cee", "item": "69f9ebbcaae020b0db02f65d", "level": 3, "cost": { "5449016a4bdc2d6f028b456f": 158369 }, "limit": 5 },
+        { "traderId": "5ac3b934156ae10c4430e83c", "item": "68947ab5a733b1602007e2fe", "level": 3 }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "59fb016586f7746d0d4b423a": 1, "69f9ebbcaae020b0db02f65d": 1 }
+    },
+    {
+      "id": "6a4f64f1ca96a0831f08433a",
+      "name": "[KORD BREACH] Final Stretch",
+      "description": "Get a laptop from Fence's stash on Streets of Tarkov and bring it to him, or help Mechanic with it instead.",
+      "finishMessage": "",
+      "traderId": "579dc571d53a0658a154fbec",
+      "type": "PickUp",
+      "location": "5714dc692459777137212e12",
+      "image": "/files/quest/icon/6682a78f75d2dfc8330a07e2.png",
+      "startTasks": { "6a4f602f02d214b87f065c40": "finished" },
+      // Only one of this and Mechanic's task can be finished.
+      "failsWith": ["6a4f658002d214b87f065c47"],
+      "objectives": [
+        { "id": "b90d51bef00228bca2339d1a", "text": "Locate and obtain the laptop from Fence's stash on Streets of Tarkov", "find": "6a5f9becfc12d937d50ae095" },
+        { "id": "0a8398bd9116a29b5e1e703d", "text": "Hand over the found item", "handOver": "6a5f9becfc12d937d50ae095", "after": ["b90d51bef00228bca2339d1a"] }
+      ],
+      "rewards": { "experience": 35000, "5449016a4bdc2d6f028b456f": 300000, "5d80c60f86f77440373c4ece": 1, "6a3563dacdaebb512e0a009c": 1 }
+    },
+    {
+      "id": "6a4f658002d214b87f065c47",
+      "name": "[KORD BREACH] Consequences of Our Decisions",
+      "description": "Decrypt the data on the laptop from Fence's stash and hand the laptop to Mechanic instead of Fence.",
+      "finishMessage": "",
+      "traderId": "5a7c2eca46aef81a7ca2145d",
+      "type": "Completion",
+      "location": "any",
+      "image": "/files/quest/icon/6a216032bc2775eb2704ecf9.jpg",
+      "startTasks": { "6a4f64f1ca96a0831f08433a": "running" },
+      "failsWith": ["6a4f64f1ca96a0831f08433a"],
+      // The game has this craft for the Intelligence Center, but nothing says which task opened it.
+      "crafts": ["6a614e9593f5bcb59a0af69c"],
+      "objectives": [
+        { "id": "229d1a927bbc1d087b6cf9d5", "text": "Decrypt the data from the secret facility laptop", "find": "6a55f339fe4be93a04090acc" },
+        { "id": "40c8444efce3b3feaccd4de1", "text": "Read the data recovered from Fence's laptop", "read": "6a55f339fe4be93a04090acc", "after": ["229d1a927bbc1d087b6cf9d5"] },
+        { "id": "877b551afd428c25d30b94ba", "text": "Hand over the laptop", "handOver": "6a5f9becfc12d937d50ae095", "after": ["40c8444efce3b3feaccd4de1"] }
+      ],
+      "rewards": { "experience": 35000, "5449016a4bdc2d6f028b456f": 300000, "59e35de086f7741778269d84": 5, "5c052f6886f7746b1e3db148": 3, "5e2aee0a86f774755a234b62": 5, "590c2e1186f77425357b6124": 5, "6a3563dacdaebb512e0a009c": 1 }
+    },
+    {
+      "id": "6a4f789e78d54a8494027cbf",
+      "name": "[KORD BREACH] Desperate Assault",
+      "description": "Kill eight Black Division operatives in The Lab.",
+      "finishMessage": "",
+      "traderId": "5a7c2eca46aef81a7ca2145d",
+      "type": "Elimination",
+      "location": "5b0fc42d86f7744a585f9105",
+      "image": "/files/quest/icon/6a216032bc2775eb2704ecf9.jpg",
+      // Final Stretch fails when Mechanic's task is finished instead, and that's fine for this one.
+      "startTasks": { "6a4f64f1ca96a0831f08433a": "ended" },
+      "objectives": [
+        { "id": "40180d6f502dd8d90f687a9d", "text": "Eliminate 8 Black Division operatives in The Lab", "kill": "blackDivision", "count": 8, "map": ["laboratory"] }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "5910968f86f77425cf569c32": 1, "591094e086f7747caa7bb2ef": 1 }
+    },
+    {
+      "id": "6a4f8365d46563d5d90b6ccc",
+      "name": "[KORD BREACH] Stay Clear of Blast Zone",
+      "description": "Plant TP-200 TNT bricks at three breaches in the fence of the Health Resort on Shoreline.",
+      "finishMessage": "",
+      "traderId": "5c0647fdd443bc2504c2d371",
+      "type": "Completion",
+      "location": "5704e554d2720bac5b8b456e",
+      "image": "/files/quest/icon/5d6faf8f86f7743598553dd4.jpg",
+      "startTasks": { "6a4f789e78d54a8494027cbf": "started" },
+      "objectives": [
+        { "id": "313fd1ce1f0b5a2f57b83810", "text": "Plant a TP-200 TNT brick at the Health Resort west side fence breach on Shoreline", "plant": "60391b0fb847c71012789415", "zone": "shoreline_kord_leave_item_tnt_02", "seconds": 10 },
+        { "id": "e3b1f2de749b1faa0cf54833", "text": "Plant a TP-200 TNT brick at the Health Resort north side fence breach on Shoreline", "plant": "60391b0fb847c71012789415", "zone": "shoreline_kord_leave_item_tnt_01", "seconds": 10 },
+        { "id": "e665588f840c29b786b9a306", "text": "Plant a TP-200 TNT brick at the Health Resort east side fence breach on Shoreline", "plant": "60391b0fb847c71012789415", "zone": "shoreline_kord_leave_item_tnt_03", "seconds": 10 }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "6176aca650224f204c1da3fb": 1, "617130016c780c1e710c9a24": 3, "65702554bfc87b3a34093247": 2 }
+    },
+    {
+      "id": "6a4f79d1b62a467c220e4acd",
+      "name": "[KORD BREACH] Break the Chain",
+      "description": "Destroy four transmitters on Customs and Woods.",
+      "finishMessage": "",
+      "traderId": "5a7c2eca46aef81a7ca2145d",
+      "type": "Elimination",
+      "location": "any",
+      "image": "/files/quest/icon/6a216032bc2775eb2704ecf9.jpg",
+      "startTasks": { "6a4f789e78d54a8494027cbf": "finished" },
+      "objectives": [
+        { "id": "6a6005143f5f3400df29df08", "text": "Destroy the transmitter on the factory chimney near the unfinished construction site on Customs", "destroy": "customs_destroy_cord_01" },
+        { "id": "6a6005291934f2a1dc8149fe", "text": "Destroy the transmitter on the power line tower on Customs", "destroy": "customs_destroy_cord_02" },
+        { "id": "6a600538ae3ecd4fe4cd0dc3", "text": "Destroy the transmitter on top of the mountain on Woods", "destroy": "woods_destroy_cord_03" },
+        { "id": "6a60053cfb7fdb4890ce1cf6", "text": "Destroy the transmitter on the cell tower on Woods", "destroy": "woods_destroy_cord_04" }
+      ],
+      "rewards": { "experience": 30000, "5449016a4bdc2d6f028b456f": 300000, "6165ac306ef05c2ce828ef74": 1, "618168dc8004cc50514c34fc": 3, "65702558cfc010a0f5006a25": 5 }
+    },
+    {
+      "id": "6a4f7a63e41198323708563b",
+      "name": "[KORD BREACH] Digital Puzzle",
+      "description": "Decrypt the data of a Black Division rugged laptop and hand it over.",
+      "finishMessage": "",
+      "traderId": "5a7c2eca46aef81a7ca2145d",
+      "type": "PickUp",
+      "location": "any",
+      "image": "/files/quest/icon/6a216032bc2775eb2704ecf9.jpg",
+      "startTasks": { "6a4f79d1b62a467c220e4acd": "finished" },
+      // The game has this craft for the Intelligence Center, but nothing says which task opened it.
+      "crafts": ["6a673d7a4da15f1334018588"],
+      "objectives": [
+        { "id": "12632684c21f7e8c5d232e9f", "text": "Hand over the data from the Black Division rugged laptop", "handOver": "6a6692d4beccfa243d0bb575" }
+      ],
+      // The trader only has this for characters of the season once the task is finished. SPT sells it to everyone.
+      "unlocks": [
+        { "traderId": "5935c25fb3acc3127c3d8cd9", "item": "689479a4a733b1602007e2eb", "level": 3 }
+      ],
+      "rewards": { "experience": 35000, "5449016a4bdc2d6f028b456f": 150000, "5b6d9ce188a4501afc1b2b25": 1, "5c0a840b86f7742ffa4f2482": 1, "6a3563dacdaebb512e0a009c": 1 }
+    },
+    {
+      "id": "6a4f8263880234875007d5fa",
+      "name": "[KORD BREACH] Price for Information",
+      "description": "Go from Shoreline to Woods by way of Lighthouse and Reserve in one raid, and kill ten targets on the way that are not Black Division.",
+      "traderId": "638f541a29ffd1183d187f57",
+      "type": "Completion",
+      "location": "any",
+      "image": "/files/quest/icon/63a90fd7c31b00242d28a92e.jpg",
+      "startTasks": { "6a4f7a63e41198323708563b": "finished" },
+      "dialogueId": "6a60c5d45e25d54c7eb7b392",
+      "inBufferZoneOnly": true,
+      // Lines of the game's dialogues, in the languages the game has them in.
+      "descriptionLine": "6a60c5d4ad18ba558c2d4d2b",
+      "finishLine": "6a60c5d4d301482f5bc00068",
+      "objectives": [
+        { "id": "a5b9dd7702fe93d59a6ecdb5", "text": "Use the transit from Shoreline to Lighthouse (In one raid)", "transit": "SHO_TRANSIT_24", "oneRaid": true },
+        { "id": "daa0a73915a25ad6a5107c0b", "text": "Use the transit from Lighthouse to Reserve (In one raid)", "transit": "tr_lighthouse_reserve", "oneRaid": true },
+        { "id": "d4ac418897df5e5c2ba40bce", "text": "Use the transit from Reserve to Woods (In one raid)", "transit": "REZ_TRANSIT_19", "oneRaid": true },
+        { "id": "3e752f0963c137ebc42dd735", "text": "Eliminate any 10 targets except Black Division while completing the other objectives", "kill": "anyButBlackDivision", "count": 10, "oneRaid": true }
+      ],
+      "rewards": { "experience": 65000, "5d80c62a86f7744036212b3f": 1 }
+    },
+    {
+      "id": "6a4f82d2c871d92f960543c6",
+      "name": "[KORD BREACH] In the Name of Humanity...",
+      "description": "Get a carbon fiber case out of Container 14 on Interchange and hide it on Streets of Tarkov, all at night and in one raid.",
+      "traderId": "638f541a29ffd1183d187f57",
+      "type": "Completion",
+      "location": "any",
+      "image": "/files/quest/icon/63a90fd7c31b00242d28a92e.jpg",
+      "startTasks": { "6a4f8263880234875007d5fa": "finished" },
+      // Lightkeeper tells about it when he takes back "Price for Information", and doesn't wait for an answer.
+      "startsItself": true,
+      "instantComplete": true,
+      // The game has a shorter version of the original description.
+      "descriptionLine": "6a8c5c0505d9fce0343d6ed6",
+      "finishLine": "6a60df9acc8d32f33f45b9fc",
+      "objectives": [
+        { "id": "77290e11928c2ae37676e2a9", "text": "Eliminate any 3 targets during 20:00-08:00 on Interchange (In one raid)", "kill": "any", "count": 3, "map": ["Interchange"], "hours": [20, 8], "oneRaid": true },
+        { "id": "866bf719f6365b5196afb0b3", "text": "Locate the hidden keycard panel in the Burger Spot bathroom on Interchange (In one raid)", "visit": "interchange_kord_exit_burger", "oneRaid": true },
+        { "id": "bb79b288bb6be0e773534022", "text": "Locate the hidden TerraGroup saferoom on Interchange (In one raid)", "visit": "interchange_kord_save_room", "oneRaid": true },
+        { "id": "54bd37365a37aa668bf6ad49", "text": "Locate and access Container 14 on Interchange (In one raid)", "visit": "interchange_kord_container_14", "oneRaid": true },
+        { "id": "08ef80dd2e1fe09de81d30db", "text": "Obtain the carbon fiber case from Container 14 on Interchange (In one raid)", "find": "6a6102a39499ae5e110a52c1", "oneRaid": true },
+        { "id": "14b2e6fd6c15ae04b0ecd15e", "text": "Use the transit from Interchange to Streets of Tarkov (In one raid)", "transit": "tr_interchange_streets", "oneRaid": true },
+        { "id": "7002d9c7e7322c1851882c6d", "text": "Eliminate any 3 targets during 20:00-08:00 on Streets of Tarkov (In one raid)", "kill": "any", "count": 3, "map": ["TarkovStreets"], "hours": [20, 8], "oneRaid": true },
+        { "id": "befcb03860765559ce0263ae", "text": "Stash the carbon fiber case on the 3rd floor balcony of the Pinewood Hotel restaurant on Streets of Tarkov (In one raid)", "plant": "6a6102a39499ae5e110a52c1", "zone": "streets_kord_leave_item_pinewood", "seconds": 10, "oneRaid": true },
+        { "id": "512a0cfeadf04665648d276a", "text": "Launch a yellow signal flare at the tram that collapsed into the sewers on Streets of Tarkov (In one raid)", "flare": "streets_kord_flare_tram", "oneRaid": true }
+      ],
+      "rewards": { "experience": 70000 }
+    },
+    {
+      "id": "6a8d4ea68a0ba8e3c5036b95",
+      "name": "[KORD BREACH] ...for the Good of the Chosen",
+      "description": "Tell Lightkeeper that the case is where he wanted it.",
+      "traderId": "638f541a29ffd1183d187f57",
+      "type": "Completion",
+      "location": "any",
+      "image": "/files/quest/icon/63a90fd7c31b00242d28a92e.jpg",
+      "startTasks": { "6a4f82d2c871d92f960543c6": "finished" },
+      "startsItself": true,
+      "instantComplete": true,
+      "dialogueId": "6a60de3417acf787358d2c34",
+      "descriptionLine": "6a8c5c0505d9fce0343d6ed6",
+      "finishLine": "6a60df9acc8d32f33f45b9fc",
+      "objectives": [
+        { "id": "0638b515eaf091c77466060b", "text": "Report back to Lightkeeper", "variable": "6a8d50155e79e29f7295fa67" }
+      ],
+      "rewards": { "experience": 30000 }
+    },
+    {
+      "id": "6a4f82e11b7350af050b2e1c",
+      "name": "[KORD BREACH] Historical Prospects",
+      "description": "Kill PMCs at night on Customs, Woods and Streets of Tarkov, and leave three dogtags at a marked place on each map.",
+      "traderId": "638f541a29ffd1183d187f57",
+      "type": "Elimination",
+      "location": "any",
+      "image": "/files/quest/icon/63a90fd7c31b00242d28a92e.jpg",
+      "startTasks": { "6a8d4ea68a0ba8e3c5036b95": "finished" },
+      // Lightkeeper tells about it at the end of the task before, and doesn't wait for an answer.
+      "startsItself": true,
+      "dialogueId": "6a60f8b6a25d730e283e568f",
+      "inBufferZoneOnly": true,
+      "descriptionLine": "6a8d5130fb63cf617c5b46c8",
+      "finishLine": "6a60f8b6f988c4067a612f6d",
+      "objectives": [
+        { "id": "c984ee1ad51886a001e712a5", "text": "Eliminate 3 PMC operatives during 22:00-08:00 on Customs", "kill": "pmc", "count": 3, "map": ["bigmap"], "hours": [22, 8] },
+        { "id": "d6eadd47466a63949ea6910f", "text": "Stash 3 PMC dogtags in the marked room on Customs", "plant": "pmcDogtags", "count": 3, "zone": "customs_kord_leave_item_314", "seconds": 10 },
+        { "id": "7438c8bd06323dcf6965cb2b", "text": "Eliminate 3 PMC operatives during 22:00-08:00 on Woods", "kill": "pmc", "count": 3, "map": ["Woods"], "hours": [22, 8] },
+        { "id": "164510d8d6dbd6acdd2702f5", "text": "Stash 3 PMC dogtags at the abandoned village marked circle on Woods", "plant": "pmcDogtags", "count": 3, "zone": "woods_kord_leave_item_village", "seconds": 10 },
+        { "id": "2184c8dcf015e8ba1b5b283a", "text": "Eliminate 3 PMC operatives during 22:00-08:00 on Streets of Tarkov", "kill": "pmc", "count": 3, "map": ["TarkovStreets"], "hours": [22, 8] },
+        { "id": "acac7fc973280b7042c80363", "text": "Stash 3 PMC dogtags in the marked circle in Nikitskaya St. 8 second floor apartment on Streets of Tarkov", "plant": "pmcDogtags", "count": 3, "zone": "streets_kord_leave_item_sectant", "seconds": 10 }
+      ],
+      // The trader only has this for characters of the season once the task is finished. SPT sells it to everyone.
+      "unlocks": [
+        { "traderId": "5935c25fb3acc3127c3d8cd9", "item": "68947a4be4bf255d1b0ca746", "level": 3 }
+      ],
+      "rewards": { "experience": 100000, "5ede7a8229445733cb4c18e2": 1, "6a3563dacdaebb512e0a009c": 1, "59faff1d86f7746c51718c9c": 2, "62987dfc402c7f69bf010923": 1 }
+    }
   ],
 
   // Rules to choose from. Drawbacks give points (above 0), benefits cost points (below 0).

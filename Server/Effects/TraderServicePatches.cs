@@ -55,9 +55,11 @@ public sealed class NoRepairsPatch : AbstractPatch
     private static SeasonData _data = null!;
     private static EventOutputHolder _outputs = null!;
     private static HttpResponseUtil _http = null!;
+    private static ModTexts _texts = null!;
 
-    public NoRepairsPatch(SeasonData data, EventOutputHolder outputs, HttpResponseUtil http)
+    public NoRepairsPatch(SeasonData data, EventOutputHolder outputs, HttpResponseUtil http, ModTexts texts)
     {
+        _texts = texts;
         _data = data;
         _outputs = outputs;
         _http = http;
@@ -69,7 +71,7 @@ public sealed class NoRepairsPatch : AbstractPatch
     public static bool Prefix(MongoId sessionID, PmcData pmcData, ref ItemEventRouterResponse __result)
     {
         if (!_data.CodeEffectsOf(pmcData, MoreEffects.NoRepairs).Any()) return true;
-        const string why = "Traders don't repair anything for this character.";
+        var why = _texts.For(sessionID).Say("Traders don't repair anything for this character.");
         __result = _http.AppendErrorToOutput(_outputs.GetOutput(sessionID), why, BackendErrorCodes.UnknownTradingError);
         return false;
     }

@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Polish. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Zasady z dodatków.",
+  "The season's rules.": "Zasady sezonu.",
+  "The seasons' rules.": "Zasady sezonów.",
+  "Click one with a checkbox to switch it off for this character.": "Kliknij zasadę z polem wyboru, aby wyłączyć ją dla tej postaci.",
+  "Click one to switch it off for this character.": "Kliknij zasadę, aby wyłączyć ją dla tej postaci.",
+  "You can change this later in Character > Skills > Modifiers.": "Możesz to później zmienić: Postać > Umiejętności > Modifiers.",
+  "This can't be changed later.": "Później nie można tego zmienić.",
+  "ADD-ONS": "DODATKI",
+  "Deadline missed": "Termin minął",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Nie ma modyfikatorów do wyboru. Kontynuuj bez nich albo wróć i wybierz sezon.",
+  "You selected zero seasons.": "Nie wybrano żadnego sezonu.",
+  "You selected {0} as your only season.": "Wybrano tylko jeden sezon: {0}.",
+  "You selected {0}.": "Wybrano: {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "Na ekranie wyboru pojawią się tylko modyfikatory z twoich dodatków.",
+  "No modifiers will be applied.": "Żadne modyfikatory nie zostaną zastosowane.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "Na ekranie wyboru pojawią się tylko modyfikatory z tego sezonu i twoich dodatków.",
+  "Only modifiers from this season will appear in the selection screen.": "Na ekranie wyboru pojawią się tylko modyfikatory z tego sezonu.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Na ekranie wyboru pojawią się modyfikatory ze wszystkich tych sezonów i twoich dodatków.",
+  "Modifiers from all these seasons will appear in the selection screen.": "Na ekranie wyboru pojawią się modyfikatory ze wszystkich tych sezonów.",
+  "YOUR SEASONS": "TWOJE SEZONY",
+  "YOUR SEASON": "TWÓJ SEZON",
+  "CONTINUE": "KONTYNUUJ",
+  "BACK": "WSTECZ",
+  "CHOOSE A SEASON": "WYBIERZ SEZON",
+  "Pick one to play it as it was, or several to mix them.": "Wybierz jeden, aby rozegrać go w oryginalnej formie, albo kilka, aby je połączyć.",
+  "{0} common and {1} personal modifiers": "Modyfikatory ogólne: {0}, osobiste: {1}",
+  "SEASON {0}": "SEZON {0}",
+  "CUSTOM SEASON": "WŁASNY SEZON",
+  "Always available": "Zawsze dostępne",
+  "No season selected.": "Brak wybranego sezonu.",
+  "{0}, with its own values.": "{0}, z oryginalnymi wartościami.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Połączenie sezonów. Jeśli modyfikator różni się między nimi, wybierasz wersję, którą chcesz.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Nie można usunąć: {0}. Dlatego postać musi zachować sezon: {1}.",
+  "Season stays": "Sezon zostaje",
+  "You can't remove this again later: {0}.": "Później nie będzie można tego usunąć: {0}.",
+  "Save anyway?": "Zapisać mimo to?",
+  "Permanent modifier": "Trwały modyfikator",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Coś poszło nie tak. Szczegóły znajdziesz w pliku BepInEx/LogOutput.log. Zanim zagrasz dalej, uruchom grę ponownie.",
+  "Modifiers not saved": "Nie zapisano modyfikatorów",
+  "POINTS LEFT: {0}": "POZOSTAŁO PUNKTÓW: {0}",
+  "EDIT": "EDYTUJ",
+  "SAVE": "ZAPISZ",
+  "CANCEL": "ANULUJ",
+  "SEASONS": "SEZONY",
+  "{0} common, {1} personal": "Ogólne: {0}, osobiste: {1}",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Otwieranie zamka {0:F1}",
+  "Pick the lock": "Sforsuj zamek",
+
+  // The Scav side
+  "This character can't play as a Scav": "Tą postacią nie można grać jako Scav",
+
+  // On the cards
+  "Always on": "Zawsze aktywny",
+  "Add-on": "Dodatek",
+  "Can't be removed later": "Później nie można usunąć",
+  "Restart the game to get its tasks": "Uruchom grę ponownie, aby otrzymać jego zadania",
+  "Ending reached in time. This character is safe": "Zakończenie osiągnięte na czas. Ta postać jest bezpieczna",
+  "Missed. This is a backup, so it won't be wiped again": "Termin minął. To kopia zapasowa, więc kolejny wipe jej nie grozi",
+  "Time ran out. This character is wiped at the next game start": "Czas minął. Przy następnym uruchomieniu gry nastąpi wipe tej postaci",
+  "Deadline: {0} ({1})": "Termin: {0} ({1})",
+  "The Flea Market is open": "Pchli targ jest otwarty",
+  "Stays closed because of another modifier": "Pozostaje zamknięty z powodu innego modyfikatora",
+  "Opens by {0} ({1})": "Otwarcie najpóźniej {0} ({1})",
+  "Restart the game for its task.": "Uruchom grę ponownie, aby otrzymać zadanie.",
+  "{0} of {1} liters.": "{0} z {1} l.",
+  "MMMM d, yyyy, HH:mm": "dd.MM.yyyy, HH:mm",
+  "{0} days left": "pozostało dni: {0}",
+  "{0} hours left": "pozostało godzin: {0}",
+  "{0} minutes left": "pozostało minut: {0}",
+  "about a minute left": "pozostało około minuty",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "Gra wysłała żądanie, którego serwer nie rozumie. Czy część kliencka i serwerowa moda mają tę samą wersję?",
+  "This profile has no character yet.": "Ten profil nie ma jeszcze postaci.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Na serwerze nie ma już niektórych z tych modyfikatorów. Uruchom grę ponownie.",
+  "{0} can't be removed.": "Nie można usunąć: {0}.",
+  "{0} is always on in {1}.": "W sezonie „{1}” modyfikator „{0}” jest zawsze aktywny.",
+  "{0} is from {1}, so the character has to keep that season.": "Modyfikator „{0}” pochodzi z sezonu „{1}”, więc postać musi zachować ten sezon.",
+  "{0} can only be picked for a new character.": "„{0}” można wybrać tylko dla nowej postaci.",
+  "{0} is from a season this character doesn't have.": "Modyfikator „{0}” pochodzi z sezonu, którego ta postać nie ma.",
+  "{0} needs {1}.": "Wymagane dla „{0}”: {1}.",
+  "You can only have one version of {0}.": "Możesz mieć tylko jedną wersję modyfikatora „{0}”.",
+  "The modifiers cost {0} more points than you have.": "Masz za mało punktów na te modyfikatory. Brakuje: {0}.",
+  "{0} and {1} can't be combined.": "Nie można połączyć: „{0}” i „{1}”.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "Postać {0} nie osiągnęła zakończenia w terminie i nastąpił jej wipe. Istnieje kopia zapasowa. Aby znowu grać postacią {0}, zamknij grę i serwer, a potem skopiuj plik z {1} do {2}. Nowa postać zostanie zastąpiona.",
+  "Traders don't repair anything for this character.": "Handlarze niczego nie naprawiają dla tej postaci.",
+  "The Flea Market is open to you.": "Pchli targ jest dla ciebie otwarty.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Inni przywieźli dość paliwa. Ciężarówki są już w drodze, a pchli targ jest dla ciebie otwarty.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} l",
+  "a day": "jednym dniu",
+  "{0} days": "{0} dniach",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Na pchlim targu nikt teraz nie handluje. Ciężarówki, które go zaopatrywały, są nasze i stoją w miejscu. Przywieź mi {0} l paliwa, a znowu ruszą.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Liczą się tylko pełne kanistry, ale możesz łączyć różne rodzaje.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Nie tylko ty zbierasz paliwo. Jeśli wolisz poczekać, inni zbiorą wystarczająco dużo po {0} od twojego przyjścia.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} l, w pełnych kanistrach. Powiem kierowcom, żeby się szykowali.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "To razem {0} l. Ciężarówki są już w drodze, a pchli targ jest dla ciebie otwarty.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Przekaż przedmiot: {0} (100% zasobów, po {1} l)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Dopóki handlarz nie uzupełni towaru, możesz kupić tylko {0} szt.",
+  "The Flea Market isn't open to this character yet.": "Pchli targ nie jest jeszcze otwarty dla tej postaci.",
+  "The Flea Market doesn't take this currency.": "Pchli targ nie przyjmuje tej waluty.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Trwają poszukiwania twojego ubezpieczonego sprzętu z lokalizacji {location}. Odezwę się.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Oto twój ubezpieczony sprzęt, utracony {date} o {time}. Odbierz go, zanim minie czas przechowywania.",
+  "None of the gear you insured could be found on {location}.": "W lokalizacji {location} nie udało się znaleźć nic z twojego ubezpieczonego sprzętu.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "Z lokalizacji {location} nikt nie wraca z ubezpieczonym sprzętem. Twój przepadł.",
+  "The storage time of your insured gear is over.": "Czas przechowywania twojego ubezpieczonego sprzętu minął.",
+  "The insurance from {date} at {time} is settled.": "Sprawa ubezpieczenia z {date} o {time} jest zamknięta."
+}

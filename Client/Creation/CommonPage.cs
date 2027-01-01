@@ -34,18 +34,18 @@ internal static class CommonTextPatch
     {
         var rules = Choice.Now.Seasons.Count switch
         {
-            0 => "Rules from add-ons. ",
-            1 => "The season's rules. ",
-            _ => "The seasons' rules. ",
+            0 => Words.Say("Rules from add-ons."),
+            1 => Words.Say("The season's rules."),
+            _ => Words.Say("The seasons' rules."),
         };
         var someAreFixed = SeasonList.Common.Any(id => Choice.Now.Shows(id) && Choice.Now.Requires(id));
         var click = someAreFixed
-            ? "Click one with a checkbox to switch it off for this character. "
-            : "Click one to switch it off for this character. ";
+            ? Words.Say("Click one with a checkbox to switch it off for this character.")
+            : Words.Say("Click one to switch it off for this character.");
         var later = ServerInfo.CanEdit
-            ? "You can change this later in Character > Skills > Modifiers."
-            : "This can't be changed later.";
-        return rules + click + later;
+            ? Words.Say("You can change this later in Character > Skills > Modifiers.")
+            : Words.Say("This can't be changed later.");
+        return $"{rules} {click} {later}";
     }
 }
 
@@ -71,7 +71,7 @@ internal static class CommonPageTitle
         var pictureUrl = chosen.Count == 1 ? chosen[0].Logo : null;
         ShowPicture(page, pictureUrl);
         title.gameObject.SetActive(!fitsGameLogo && pictureUrl is null);
-        title.text = chosen.Count == 0 ? "ADD-ONS" : string.Join(" + ", chosen.Select(s => s.Name.ToUpperInvariant()));
+        title.text = chosen.Count == 0 ? Words.Say("ADD-ONS") : string.Join(" + ", chosen.Select(s => s.Name.ToUpperInvariant()));
     }
 
     private static TextMeshProUGUI AddTitle(SeasonalCommonPerksState page, RectTransform gameLogo)

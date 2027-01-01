@@ -10,12 +10,18 @@ namespace SeasonalCharacter.Server;
 
 /// <summary>flea_market_event's own rules for buying and selling: the money, the level and the fees.</summary>
 [Injectable(InjectionType.Singleton)]
-public sealed class MarketRules(Market market, GlobalTable globals, SaveServer saves)
+public sealed class MarketRules(Market market, GlobalTable globals, SaveServer saves, ModTexts texts)
 {
     /// <summary>
     /// Why the character can't put this up for sale, or null. The game's own window doesn't offer it, so this is for anything that does.
     /// </summary>
     public string? Refuses(PmcData pmc, AddOfferRequestData offer)
+    {
+        var why = ReasonAgainst(pmc, offer);
+        return why is not null && pmc.SessionId is { } sessionId ? texts.For(sessionId).Say(why) : why;
+    }
+
+    private string? ReasonAgainst(PmcData pmc, AddOfferRequestData offer)
     {
         if (market.EffectOf(pmc) is null) return null;
         if (market.OpenRules(pmc) is not { } rules) return "The Flea Market isn't open to this character yet.";

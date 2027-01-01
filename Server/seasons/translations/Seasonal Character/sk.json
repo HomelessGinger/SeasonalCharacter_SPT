@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Slovak. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Pravidlá z doplnkov.",
+  "The season's rules.": "Pravidlá sezóny.",
+  "The seasons' rules.": "Pravidlá sezón.",
+  "Click one with a checkbox to switch it off for this character.": "Kliknutím na pravidlo so zaškrtávacím políčkom ho pre túto postavu vypneš.",
+  "Click one to switch it off for this character.": "Kliknutím na pravidlo ho pre túto postavu vypneš.",
+  "You can change this later in Character > Skills > Modifiers.": "Neskôr to môžeš zmeniť v ponuke Character > Skills > Modifiers.",
+  "This can't be changed later.": "Neskôr to nie je možné zmeniť.",
+  "ADD-ONS": "DOPLNKY",
+  "Deadline missed": "Termín vypršal",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Nie sú tu žiadne modifikátory na výber. Pokračuj bez nich alebo sa vráť a vyber sezónu.",
+  "You selected zero seasons.": "Nemáš vybranú žiadnu sezónu.",
+  "You selected {0} as your only season.": "Máš vybranú jedinú sezónu: {0}.",
+  "You selected {0}.": "Máš vybrané: {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "Na obrazovke výberu sa objavia len modifikátory z tvojich doplnkov.",
+  "No modifiers will be applied.": "Nepoužijú sa žiadne modifikátory.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "Na obrazovke výberu sa objavia len modifikátory z tejto sezóny a z tvojich doplnkov.",
+  "Only modifiers from this season will appear in the selection screen.": "Na obrazovke výberu sa objavia len modifikátory z tejto sezóny.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Na obrazovke výberu sa objavia modifikátory zo všetkých týchto sezón a z tvojich doplnkov.",
+  "Modifiers from all these seasons will appear in the selection screen.": "Na obrazovke výberu sa objavia modifikátory zo všetkých týchto sezón.",
+  "YOUR SEASONS": "TVOJE SEZÓNY",
+  "YOUR SEASON": "TVOJA SEZÓNA",
+  "CONTINUE": "POKRAČOVAŤ",
+  "BACK": "SPÄŤ",
+  "CHOOSE A SEASON": "VYBER SEZÓNU",
+  "Pick one to play it as it was, or several to mix them.": "Vyber jednu a hraj ju v pôvodnej podobe, alebo ich vyber viac a skombinuj ich.",
+  "{0} common and {1} personal modifiers": "Spoločné modifikátory: {0}, osobné: {1}",
+  "SEASON {0}": "SEZÓNA {0}",
+  "CUSTOM SEASON": "VLASTNÁ SEZÓNA",
+  "Always available": "Vždy k dispozícii",
+  "No season selected.": "Nie je vybraná žiadna sezóna.",
+  "{0}, with its own values.": "{0}, s pôvodnými hodnotami.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Kombinácia sezón. Ak sa v nich modifikátor líši, vyberieš si, ktorú verziu chceš.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Nie je možné odstrániť: {0}. Postava si preto musí ponechať sezónu: {1}.",
+  "Season stays": "Sezóna zostáva",
+  "You can't remove this again later: {0}.": "Neskôr už nebude možné odstrániť: {0}.",
+  "Save anyway?": "Napriek tomu uložiť?",
+  "Permanent modifier": "Trvalý modifikátor",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Niečo sa pokazilo. Podrobnosti nájdeš v súbore BepInEx/LogOutput.log. Skôr než budeš hrať ďalej, reštartuj hru.",
+  "Modifiers not saved": "Modifikátory neboli uložené",
+  "POINTS LEFT: {0}": "ZOSTÁVA BODOV: {0}",
+  "EDIT": "UPRAVIŤ",
+  "SAVE": "ULOŽIŤ",
+  "CANCEL": "ZRUŠIŤ",
+  "SEASONS": "SEZÓNY",
+  "{0} common, {1} personal": "Spoločné: {0}, osobné: {1}",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Vyhmatávanie zámky {0:F1}",
+  "Pick the lock": "Vyhmatať zámku",
+
+  // The Scav side
+  "This character can't play as a Scav": "S touto postavou nie je možné hrať za Scava",
+
+  // On the cards
+  "Always on": "Vždy zapnutý",
+  "Add-on": "Doplnok",
+  "Can't be removed later": "Neskôr nie je možné odstrániť",
+  "Restart the game to get its tasks": "Po reštarte hry dostaneš príslušné úlohy",
+  "Ending reached in time. This character is safe": "Koniec príbehu dosiahnutý včas. Táto postava je v bezpečí",
+  "Missed. This is a backup, so it won't be wiped again": "Termín vypršal. Toto je záloha, takže jej ďalší wipe nehrozí",
+  "Time ran out. This character is wiped at the next game start": "Čas vypršal. Pri ďalšom spustení hry dôjde k wipu tejto postavy",
+  "Deadline: {0} ({1})": "Termín: {0} ({1})",
+  "The Flea Market is open": "Flea Market je otvorený",
+  "Stays closed because of another modifier": "Zostáva zatvorený kvôli inému modifikátoru",
+  "Opens by {0} ({1})": "Otvorí sa najneskôr {0} ({1})",
+  "Restart the game for its task.": "Po reštarte hry dostaneš príslušnú úlohu.",
+  "{0} of {1} liters.": "{0} z {1} l.",
+  "MMMM d, yyyy, HH:mm": "d. M. yyyy, HH:mm",
+  "{0} days left": "zostáva dní: {0}",
+  "{0} hours left": "zostáva hodín: {0}",
+  "{0} minutes left": "zostáva minút: {0}",
+  "about a minute left": "zostáva asi minúta",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "Hra odoslala požiadavku, ktorej server nerozumie. Majú klientska a serverová časť modu rovnakú verziu?",
+  "This profile has no character yet.": "Tento profil zatiaľ nemá žiadnu postavu.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Niektoré z týchto modifikátorov už na serveri nie sú. Reštartuj hru.",
+  "{0} can't be removed.": "Nie je možné odstrániť: {0}.",
+  "{0} is always on in {1}.": "V sezóne „{1}“ je modifikátor „{0}“ vždy zapnutý.",
+  "{0} is from {1}, so the character has to keep that season.": "Modifikátor „{0}“ je zo sezóny „{1}“, takže si postava musí túto sezónu ponechať.",
+  "{0} can only be picked for a new character.": "„{0}“ je možné vybrať len pre novú postavu.",
+  "{0} is from a season this character doesn't have.": "Modifikátor „{0}“ je zo sezóny, ktorú táto postava nemá.",
+  "{0} needs {1}.": "„{0}“ vyžaduje: {1}.",
+  "You can only have one version of {0}.": "Môžeš mať len jednu verziu modifikátora „{0}“.",
+  "The modifiers cost {0} more points than you have.": "Na tieto modifikátory nemáš dosť bodov. Chýba: {0}.",
+  "{0} and {1} can't be combined.": "Nie je možné kombinovať: „{0}“ a „{1}“.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "Postava {0} nedosiahla koniec príbehu v termíne a došlo k jej wipu. Existuje záloha. Ak chceš znova hrať za postavu {0}, zavri hru aj server a skopíruj súbor z {1} do {2}. Nová postava bude nahradená.",
+  "Traders don't repair anything for this character.": "Obchodníci tejto postave nič neopravujú.",
+  "The Flea Market is open to you.": "Flea Market je pre teba otvorený.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Ostatní priviezli dosť paliva. Nákladiaky sú už na ceste a Flea Market je pre teba otvorený.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} l",
+  "a day": "jednom dni",
+  "{0} days": "{0} dňoch",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Na Flea Markete teraz nikto neobchoduje. Nákladiaky, ktoré ho zásobovali, sú naše a stoja. Privez mi {0} l paliva a znova vyrazia.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Počítajú sa len plné nádrže, ale rôzne druhy môžeš kombinovať.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Palivo nezháňaš len ty. Ak radšej počkáš, ostatní nazbierajú dostatok po {0} od tvojho príchodu.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} l, v plných nádržiach. Poviem vodičom, nech sa pripravia.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "To je spolu {0} l. Nákladiaky sú už na ceste a Flea Market je pre teba otvorený.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Odovzdaj predmet: {0} (100 % zdrojov, po {1} l)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Kým obchodník nedoplní tovar, môžeš kúpiť len {0} ks.",
+  "The Flea Market isn't open to this character yet.": "Flea Market ešte nie je pre túto postavu otvorený.",
+  "The Flea Market doesn't take this currency.": "Flea Market túto menu neprijíma.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Tvoje poistené vybavenie z mapy {location} sa hľadá. Ozvem sa ti.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Tu je tvoje poistené vybavenie, stratené {date} o {time}. Vyzdvihni si ho, kým nevyprší čas uloženia.",
+  "None of the gear you insured could be found on {location}.": "Na mape {location} sa z tvojho poisteného vybavenia nič nenašlo.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "Z mapy {location} sa nikto s poisteným vybavením nevracia. To tvoje je preč.",
+  "The storage time of your insured gear is over.": "Čas uloženia tvojho poisteného vybavenia vypršal.",
+  "The insurance from {date} at {time} is settled.": "Poistná udalosť z {date} o {time} je uzavretá."
+}

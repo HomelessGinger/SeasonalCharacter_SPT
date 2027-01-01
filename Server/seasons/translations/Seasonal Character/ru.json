@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Russian. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Правила из дополнений.",
+  "The season's rules.": "Правила сезона.",
+  "The seasons' rules.": "Правила сезонов.",
+  "Click one with a checkbox to switch it off for this character.": "Нажмите на правило с флажком, чтобы отключить его для этого персонажа.",
+  "Click one to switch it off for this character.": "Нажмите на правило, чтобы отключить его для этого персонажа.",
+  "You can change this later in Character > Skills > Modifiers.": "Это можно изменить позже: Персонаж > Умения > Модификаторы.",
+  "This can't be changed later.": "Позже это изменить нельзя.",
+  "ADD-ONS": "ДОПОЛНЕНИЯ",
+  "Deadline missed": "Срок истёк",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Модификаторов для выбора нет. Продолжите без них или вернитесь и выберите сезон.",
+  "You selected zero seasons.": "Вы не выбрали ни одного сезона.",
+  "You selected {0} as your only season.": "Вы выбрали только один сезон: {0}.",
+  "You selected {0}.": "Вы выбрали: {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "На экране выбора появятся только модификаторы из ваших дополнений.",
+  "No modifiers will be applied.": "Никакие модификаторы применяться не будут.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "На экране выбора появятся только модификаторы из этого сезона и ваших дополнений.",
+  "Only modifiers from this season will appear in the selection screen.": "На экране выбора появятся только модификаторы из этого сезона.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "На экране выбора появятся модификаторы из всех этих сезонов и ваших дополнений.",
+  "Modifiers from all these seasons will appear in the selection screen.": "На экране выбора появятся модификаторы из всех этих сезонов.",
+  "YOUR SEASONS": "ВАШИ СЕЗОНЫ",
+  "YOUR SEASON": "ВАШ СЕЗОН",
+  "CONTINUE": "ПРОДОЛЖИТЬ",
+  "BACK": "НАЗАД",
+  "CHOOSE A SEASON": "ВЫБЕРИТЕ СЕЗОН",
+  "Pick one to play it as it was, or several to mix them.": "Выберите один, чтобы сыграть в него в исходном виде, или несколько, чтобы объединить их.",
+  "{0} common and {1} personal modifiers": "Общие модификаторы: {0}, личные: {1}",
+  "SEASON {0}": "СЕЗОН {0}",
+  "CUSTOM SEASON": "СВОЙ СЕЗОН",
+  "Always available": "Всегда доступно",
+  "No season selected.": "Сезон не выбран.",
+  "{0}, with its own values.": "{0}, с исходными значениями.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Сочетание сезонов. Если модификатор в них различается, вы выбираете, какой вариант вам нужен.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Нельзя убрать: {0}. Поэтому у персонажа должен остаться сезон: {1}.",
+  "Season stays": "Сезон остаётся",
+  "You can't remove this again later: {0}.": "Позже это нельзя будет убрать: {0}.",
+  "Save anyway?": "Всё равно сохранить?",
+  "Permanent modifier": "Постоянный модификатор",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Что-то пошло не так. Подробности в файле BepInEx/LogOutput.log. Перезапустите игру, прежде чем играть дальше.",
+  "Modifiers not saved": "Модификаторы не сохранены",
+  "POINTS LEFT: {0}": "ОСТАЛОСЬ ОЧКОВ: {0}",
+  "EDIT": "ИЗМЕНИТЬ",
+  "SAVE": "СОХРАНИТЬ",
+  "CANCEL": "ОТМЕНА",
+  "SEASONS": "СЕЗОНЫ",
+  "{0} common, {1} personal": "Общие: {0}, личные: {1}",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Взлом замка {0:F1}",
+  "Pick the lock": "Взломать замок",
+
+  // The Scav side
+  "This character can't play as a Scav": "Игра за Дикого недоступна этому персонажу",
+
+  // On the cards
+  "Always on": "Всегда включён",
+  "Add-on": "Дополнение",
+  "Can't be removed later": "Позже убрать нельзя",
+  "Restart the game to get its tasks": "Перезапустите игру, чтобы получить его задания",
+  "Ending reached in time. This character is safe": "Концовка получена вовремя. Этот персонаж в безопасности",
+  "Missed. This is a backup, so it won't be wiped again": "Срок истёк. Это резервная копия, повторный вайп ей не грозит",
+  "Time ran out. This character is wiped at the next game start": "Время вышло. При следующем запуске игры этого персонажа ждёт вайп",
+  "Deadline: {0} ({1})": "Срок: {0} ({1})",
+  "The Flea Market is open": "Барахолка открыта",
+  "Stays closed because of another modifier": "Остаётся закрытой из-за другого модификатора",
+  "Opens by {0} ({1})": "Откроется не позднее {0} ({1})",
+  "Restart the game for its task.": "Перезапустите игру, чтобы получить задание.",
+  "{0} of {1} liters.": "{0} из {1} л.",
+  "MMMM d, yyyy, HH:mm": "dd.MM.yyyy, HH:mm",
+  "{0} days left": "осталось дней: {0}",
+  "{0} hours left": "осталось часов: {0}",
+  "{0} minutes left": "осталось минут: {0}",
+  "about a minute left": "осталось около минуты",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "Игра отправила запрос, который сервер не понимает. Совпадают ли версии клиентской и серверной частей мода?",
+  "This profile has no character yet.": "В этом профиле ещё нет персонажа.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Некоторых из этих модификаторов на сервере больше нет. Перезапустите игру.",
+  "{0} can't be removed.": "Нельзя убрать: {0}.",
+  "{0} is always on in {1}.": "В сезоне «{1}» модификатор «{0}» всегда включён.",
+  "{0} is from {1}, so the character has to keep that season.": "Модификатор «{0}» относится к сезону «{1}», поэтому у персонажа должен остаться этот сезон.",
+  "{0} can only be picked for a new character.": "«{0}» можно выбрать только для нового персонажа.",
+  "{0} is from a season this character doesn't have.": "Модификатор «{0}» относится к сезону, которого у этого персонажа нет.",
+  "{0} needs {1}.": "Для «{0}» требуется: {1}.",
+  "You can only have one version of {0}.": "Можно иметь только одну версию модификатора «{0}».",
+  "The modifiers cost {0} more points than you have.": "На эти модификаторы не хватает очков: {0}.",
+  "{0} and {1} can't be combined.": "Нельзя совместить: «{0}» и «{1}».",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "Персонаж {0} не получил концовку в срок, и произошёл вайп. Есть резервная копия. Чтобы снова играть за персонажа {0}, закройте игру и сервер и скопируйте файл из {1} в {2}. Новый персонаж будет заменён.",
+  "Traders don't repair anything for this character.": "Торговцы ничего не ремонтируют для этого персонажа.",
+  "The Flea Market is open to you.": "Барахолка для вас открыта.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Остальные привезли достаточно топлива. Грузовики уже в пути, и Барахолка для вас открыта.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} л",
+  "a day": "один день",
+  "{0} days": "{0} дн.",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Сейчас на Барахолке никто не торгует. Грузовики, которые её снабжали, наши, и они стоят. Привезите мне {0} л топлива, и они снова поедут.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Засчитываются только полные канистры, но разные можно сочетать.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Топливо собираете не только вы. Если предпочитаете подождать, остальные наберут достаточно через {0} после вашего прихода.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} л, полными канистрами. Я скажу водителям, чтобы готовились.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "Итого {0} л. Грузовики уже в пути, и Барахолка для вас открыта.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Передать предмет: {0} (ресурс 100%, по {1} л)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "До пополнения ассортимента торговца можно купить только {0} шт.",
+  "The Flea Market isn't open to this character yet.": "Барахолка ещё не открыта для этого персонажа.",
+  "The Flea Market doesn't take this currency.": "Барахолка не принимает эту валюту.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Ваше застрахованное снаряжение с локации {location} ищут. Я дам вам знать.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Вот снаряжение, которое вы застраховали и потеряли {date} в {time}. Заберите его, пока не истёк срок хранения.",
+  "None of the gear you insured could be found on {location}.": "На локации {location} не удалось найти ничего из вашего застрахованного снаряжения.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "С локации {location} никто не возвращается с застрахованным снаряжением. Оно пропало.",
+  "The storage time of your insured gear is over.": "Срок хранения вашего застрахованного снаряжения истёк.",
+  "The insurance from {date} at {time} is settled.": "Вопрос со страховкой от {date}, {time} закрыт."
+}

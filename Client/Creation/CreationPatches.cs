@@ -26,7 +26,7 @@ internal static class PickerEnd
     private static void Prefix(SideSelectionState __instance)
     {
         SeasonView.End();
-        if (ServerInfo.Wiped() is { } news) UiHelpers.Ask(news, "Deadline missed", null);
+        if (ServerInfo.Wiped() is { } news) UiHelpers.Ask(news, Words.Say("Deadline missed"), null);
         if (!SeasonPage.Ready) return;
         try { SeasonPage.Add(__instance); }
         catch (Exception e) { Plugin.Log.LogError($"The season page couldn't be added: {e}"); }

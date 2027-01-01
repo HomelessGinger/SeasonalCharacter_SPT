@@ -84,15 +84,25 @@ public sealed class TradeOffers(TemplateTable templates, GlobalTable globals, Pr
     private List<Item> Single(JsonObject offer)
     {
         var template = Known(offer["item"]?.GetValue<string>());
-        // This is a copy already.
-        var usual = presets.GetDefaultPreset(template)?.Items;
-        List<Item> goods;
-        if (offer["parts"] is JsonArray parts) goods = WithParts(template, parts, usual);
-        else if (usual is { Count: > 0 }) goods = usual;
-        else goods = [new Item { Id = new MongoId(), Template = template }];
-
-        if (items.IsOfBaseclass(template, BaseClasses.AMMO_BOX)) items.AddCartridgesToAmmoBox(goods, templates.Items[template]);
+        if (offer["parts"] is not JsonArray parts) return Usual(template);
+        var goods = WithParts(template, parts, presets.GetDefaultPreset(template)?.Items);
+        FillAmmoBox(goods);
         return goods;
+    }
+
+    /// <summary>An item the way it usually comes: a weapon with its parts, a pack with its ammo.</summary>
+    public List<Item> Usual(MongoId template)
+    {
+        // This is a copy already.
+        var goods = presets.GetDefaultPreset(template)?.Items is { Count: > 0 } usual ? usual : [new Item { Id = new MongoId(), Template = template }];
+        FillAmmoBox(goods);
+        return goods;
+    }
+
+    private void FillAmmoBox(List<Item> goods)
+    {
+        var template = goods[0].Template;
+        if (items.IsOfBaseclass(template, BaseClasses.AMMO_BOX)) items.AddCartridgesToAmmoBox(goods, templates.Items[template]);
     }
 
     private List<Item> WithParts(MongoId template, JsonArray parts, List<Item>? usual)

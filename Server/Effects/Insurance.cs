@@ -24,7 +24,7 @@ public sealed class Insurance(SeasonData data, TradersTable traders, InsuranceCo
     private const string Off = "insurance_disabled";
 
     /// <summary>What a trader without insurance has no words for, by SPT's name for the occasion.</summary>
-    private static readonly Dictionary<string, string> Words = new()
+    private static readonly Dictionary<string, string> Letters = new()
     {
         ["insuranceStart"] = "Your insured gear from {location} is being looked for. You'll hear from me.",
         ["insuranceFound"] = "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.",
@@ -35,8 +35,8 @@ public sealed class Insurance(SeasonData data, TradersTable traders, InsuranceCo
         ["insuranceComplete"] = "The insurance from {date} at {time} is settled.",
     };
 
-    /// <summary>For the locale: the words above by the ID the mail names.</summary>
-    public static IEnumerable<KeyValuePair<string, string>> Texts => Words.Select(w => KeyValuePair.Create(TextId(w.Key), w.Value));
+    /// <summary>For the locale: the letters above by the ID the mail names.</summary>
+    public IEnumerable<KeyValuePair<string, string>> Texts(Words words) => Letters.Select(l => KeyValuePair.Create(TextId(l.Key), words.Say(l.Value)));
 
     private static string TextId(string occasion) => $"seasonalCharacter {occasion}";
 
@@ -110,7 +110,7 @@ public sealed class Insurance(SeasonData data, TradersTable traders, InsuranceCo
             dialogue = [];
             typeof(Trader).GetProperty(nameof(Trader.Dialogue))!.SetValue(trader, dialogue);
         }
-        foreach (var occasion in Words.Keys)
+        foreach (var occasion in Letters.Keys)
         {
             if (dialogue.GetValueOrDefault(occasion) is not { Count: > 0 }) dialogue[occasion] = [TextId(occasion)];
         }

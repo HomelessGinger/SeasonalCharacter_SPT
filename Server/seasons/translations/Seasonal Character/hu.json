@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Hungarian. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "A kiegészítők szabályai.",
+  "The season's rules.": "A szezon szabályai.",
+  "The seasons' rules.": "A szezonok szabályai.",
+  "Click one with a checkbox to switch it off for this character.": "Kattints egy jelölőnégyzettel ellátott szabályra, ha ki akarod kapcsolni ennél a karakternél.",
+  "Click one to switch it off for this character.": "Kattints egy szabályra, ha ki akarod kapcsolni ennél a karakternél.",
+  "You can change this later in Character > Skills > Modifiers.": "Ezt később megváltoztathatod itt: Karakter > Képességek > Modifiers.",
+  "This can't be changed later.": "Ezt később nem lehet megváltoztatni.",
+  "ADD-ONS": "KIEGÉSZÍTŐK",
+  "Deadline missed": "Lekésett határidő",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Nincs választható módosító. Folytasd módosítók nélkül, vagy menj vissza, és válassz egy szezont.",
+  "You selected zero seasons.": "Nem választottál szezont.",
+  "You selected {0} as your only season.": "Csak egy szezont választottál: {0}.",
+  "You selected {0}.": "Ezeket választottad: {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "A választóképernyőn csak a kiegészítőid módosítói jelennek meg.",
+  "No modifiers will be applied.": "Egyetlen módosító sem lép életbe.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "A választóképernyőn csak ennek a szezonnak és a kiegészítőidnek a módosítói jelennek meg.",
+  "Only modifiers from this season will appear in the selection screen.": "A választóképernyőn csak ennek a szezonnak a módosítói jelennek meg.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "A választóképernyőn az összes felsorolt szezon és a kiegészítőid módosítói jelennek meg.",
+  "Modifiers from all these seasons will appear in the selection screen.": "A választóképernyőn az összes felsorolt szezon módosítói jelennek meg.",
+  "YOUR SEASONS": "A SZEZONJAID",
+  "YOUR SEASON": "A SZEZONOD",
+  "CONTINUE": "TOVÁBB",
+  "BACK": "VISSZA",
+  "CHOOSE A SEASON": "VÁLASSZ SZEZONT",
+  "Pick one to play it as it was, or several to mix them.": "Válassz egyet, ha az eredeti formájában játszanád, vagy többet, ha kevernéd őket.",
+  "{0} common and {1} personal modifiers": "{0} közös és {1} személyes módosító",
+  "SEASON {0}": "{0}. SZEZON",
+  "CUSTOM SEASON": "EGYÉNI SZEZON",
+  "Always available": "Mindig elérhető",
+  "No season selected.": "Nincs kiválasztott szezon.",
+  "{0}, with its own values.": "{0}, az eredeti értékeivel.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Vegyes. Ha egy módosító szezononként eltér, te döntöd el, melyik változatot szeretnéd.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Ez nem távolítható el: {0}. Ezért a karakterednek ezt meg kell tartania: {1}.",
+  "Season stays": "A szezon marad",
+  "You can't remove this again later: {0}.": "Ezt később már nem távolíthatod el: {0}.",
+  "Save anyway?": "Mégis mented?",
+  "Permanent modifier": "Végleges módosító",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Hiba történt. A részleteket a BepInEx/LogOutput.log fájlban találod. Indítsd újra a játékot, mielőtt továbbjátszol.",
+  "Modifiers not saved": "A módosítók nincsenek mentve",
+  "POINTS LEFT: {0}": "MARADÉK PONTOK: {0}",
+  "EDIT": "SZERKESZTÉS",
+  "SAVE": "MENTÉS",
+  "CANCEL": "MÉGSEM",
+  "SEASONS": "SZEZONOK",
+  "{0} common, {1} personal": "{0} közös, {1} személyes",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Zárfeltörés {0:F1}",
+  "Pick the lock": "Zár feltörése",
+
+  // The Scav side
+  "This character can't play as a Scav": "Ez a karakter nem játszhat Scavként",
+
+  // On the cards
+  "Always on": "Mindig aktív",
+  "Add-on": "Kiegészítő",
+  "Can't be removed later": "Később nem távolítható el",
+  "Restart the game to get its tasks": "Indítsd újra a játékot a feladataiért",
+  "Ending reached in time. This character is safe": "Időben elértél egy befejezést. Ez a karakter biztonságban van",
+  "Missed. This is a backup, so it won't be wiped again": "Lekésted. Ez egy biztonsági mentés, ezért nem nullázódik újra",
+  "Time ran out. This character is wiped at the next game start": "Lejárt az idő. Ez a karakter a játék következő indításakor nullázódik",
+  "Deadline: {0} ({1})": "Határidő: {0} ({1})",
+  "The Flea Market is open": "A bolhapiac nyitva van",
+  "Stays closed because of another modifier": "Egy másik módosító miatt zárva marad",
+  "Opens by {0} ({1})": "Legkésőbbi nyitás: {0} ({1})",
+  "Restart the game for its task.": "Indítsd újra a játékot a feladatáért.",
+  "{0} of {1} liters.": "{0} / {1} liter.",
+  "MMMM d, yyyy, HH:mm": "yyyy. MM. dd. HH:mm",
+  "{0} days left": "{0} nap van hátra",
+  "{0} hours left": "{0} óra van hátra",
+  "{0} minutes left": "{0} perc van hátra",
+  "about a minute left": "kb. egy perc van hátra",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "A játék olyan kérést küldött, amelyet a szerver nem ért. A mod kliens- és szerveroldali része ugyanaz a verzió?",
+  "This profile has no character yet.": "Ennek a profilnak még nincs karaktere.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "E módosítók közül néhány már nincs meg a szerveren. Indítsd újra a játékot.",
+  "{0} can't be removed.": "Ez nem távolítható el: {0}.",
+  "{0} is always on in {1}.": "Ez mindig aktív ({1}): {0}.",
+  "{0} is from {1}, so the character has to keep that season.": "„{0}” – ennek a szezonja: {1}. Ezért a karakternek meg kell tartania azt a szezont.",
+  "{0} can only be picked for a new character.": "Ez csak új karakterhez választható: {0}.",
+  "{0} is from a season this character doesn't have.": "Ez olyan szezonból származik, amely nincs meg ennél a karakternél: {0}.",
+  "{0} needs {1}.": "„{0}” – ehhez szükséges: {1}.",
+  "You can only have one version of {0}.": "Ebből csak egy változatod lehet: {0}.",
+  "The modifiers cost {0} more points than you have.": "A módosítók {0} ponttal többe kerülnek, mint amennyid van.",
+  "{0} and {1} can't be combined.": "Ezek nem kombinálhatók: {0} és {1}.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} nem ért el egyetlen befejezést sem a határidő előtt, ezért nullázódott. Van róla biztonsági mentés. Ha újra vele szeretnél játszani, zárd be a játékot és a szervert, majd másold át a fájlt innen: {1}, ide: {2}. Az új karakter felülíródik.",
+  "Traders don't repair anything for this character.": "Ennek a karakternek a kereskedők semmit sem javítanak meg.",
+  "The Flea Market is open to you.": "A bolhapiac nyitva áll előtted.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "A többiek elég üzemanyagot hoztak. A teherautók úton vannak, és a bolhapiac nyitva áll előtted.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} liter",
+  "a day": "egy nappal",
+  "{0} days": "{0} nappal",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "A bolhapiacon most senki sem kereskedik. Az ellátó teherautók a mieink, és most egy helyben állnak. Hozz nekem {0} liter üzemanyagot, és újra útnak indulnak.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Csak a teli tartályok számítanak, és keverheted őket.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Nem csak te gyűjtesz. Ha inkább kivárnád: a többieknél {0} az érkezésed után összejön a szükséges mennyiség.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} liter, teli tartályokban. Szólok a sofőröknek, hogy készüljenek.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "Ez összesen {0} liter. A teherautók úton vannak, és a bolhapiac nyitva áll előtted.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Add át a tárgyat: {0} (100% erőforrás, egyenként {1} liter)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Ebből csak {0} darabot vehetsz, amíg a kereskedő fel nem tölti a készletét.",
+  "The Flea Market isn't open to this character yet.": "A bolhapiac még nem nyílt meg ennek a karakternek.",
+  "The Flea Market doesn't take this currency.": "A bolhapiac nem fogadja el ezt a pénznemet.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Már keresik a biztosított felszerelésedet itt: {location}. Majd jelentkezem.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Itt a biztosított felszerelésed, amelyet elveszítettél ({date}, {time}). Vedd át, mielőtt lejár a tárolási idő.",
+  "None of the gear you insured could be found on {location}.": "A biztosított felszerelésedből semmit sem találtak meg itt: {location}.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "Erről a helyszínről senki sem hoz vissza biztosított felszerelést: {location}. Odaveszett.",
+  "The storage time of your insured gear is over.": "Lejárt a biztosított felszerelésed tárolási ideje.",
+  "The insurance from {date} at {time} is settled.": "Ez a biztosítás le van rendezve: {date}, {time}."
+}

@@ -15,8 +15,9 @@ public sealed class ModifierReader(
 {
     /// <summary>What this mod adds to the game's format.</summary>
     /// <param name="Conflicts">IDs or names, also the ones from the game's own list.</param>
+    /// <param name="Needs">The ID or name of the modifier it can't be on without.</param>
     private sealed record Extras(string? Name, string? Description, string? Image, string? SeasonImage, bool? CanUndo, bool? AddToExisting,
-        bool Required, JsonObject? Mail, string? SameAs, List<string> Conflicts);
+        bool Required, JsonObject? Mail, string? SameAs, List<string> Conflicts, string? Needs);
 
     /// <param name="type">"common" or "personal".</param>
     /// <param name="codeEffects">IDs of the effects that are done by code, this mod's or an add-on's.</param>
@@ -53,7 +54,7 @@ public sealed class ModifierReader(
         StoreSettings(id, extras, allergies, usedCodeEffects);
         StoreTexts(id, given, extras);
         data.Seasons.Values[id] = value;
-        links.Add(id, new(given, extras.SameAs, extras.Conflicts, file.Season));
+        links.Add(id, new(given, extras.SameAs, extras.Conflicts, extras.Needs, file.Season));
         return perk;
     }
 
@@ -76,13 +77,17 @@ public sealed class ModifierReader(
         var required = TakeFlag("required") == true;
         if (required && type != "common") throw new SeasonMistake("\"required\" only works for common modifiers.");
 
+        var needs = TakeText("needs");
+        if (needs is not null && type != "common") throw new SeasonMistake("\"needs\" only works for common modifiers.");
+        if (needs is not null && required) throw new SeasonMistake("\"needs\" and \"required\" don't go together.");
+
         var mail = Take("mail") as JsonObject;
         var conflicts = TakeList("conflictsWith");
         var sameAs = TakeText("sameAs");
         conflicts.AddRange(TakeList("mutuallyExclusiveSeasonalPerkIds"));
         modifier["mutuallyExclusiveSeasonalPerkIds"] = new JsonArray(); // SeasonLinks fills it when all files are read
 
-        return new Extras(name, description, image, seasonImage, canUndo, addToExisting, required, mail, sameAs, conflicts);
+        return new Extras(name, description, image, seasonImage, canUndo, addToExisting, required, mail, sameAs, conflicts, needs);
 
         JsonNode? Take(string key)
         {
@@ -209,6 +214,7 @@ public sealed class ModifierReader(
     {
         if (extras.Name is not null) texts.Set($"{id} name", extras.Name);
         if (extras.Description is not null) texts.Set($"{id} description", extras.Description);
+        if (extras.Mail?["text"]?.GetValue<string>() is { } letter) texts.Set(SeasonMail.TextKeyOf(id), letter);
 
         // The name can also come from the file's "text".
         if (texts.Find($"{id} name") is { } name) data.Names[id] = name;

@@ -31,9 +31,8 @@ internal static class SeasonDefaults
     {
         if (!Directory.Exists(ModFolder.Defaults)) return;
         Directory.CreateDirectory(ModFolder.Seasons);
-        foreach (var path in Directory.GetFiles(ModFolder.Defaults, "*.json"))
+        foreach (var name in FileNames())
         {
-            var name = Path.GetFileName(path);
             try
             {
                 BringUpToDate(name, logger);
@@ -47,6 +46,15 @@ internal static class SeasonDefaults
                 logger.Error($"[Seasonal Character] seasons/{name} couldn't be brought up to date, so it stays as it is: {e.Message}");
             }
         }
+    }
+
+    /// <summary>The season files, and the texts that belong to them, like "translations/Kord Breach/en.json".</summary>
+    private static IEnumerable<string> FileNames()
+    {
+        var texts = Path.Combine(ModFolder.Defaults, ModFolder.TranslationsName);
+        return Directory.GetFiles(ModFolder.Defaults, "*.json")
+            .Concat(Directory.Exists(texts) ? Directory.GetFiles(texts, "*.json", SearchOption.AllDirectories) : [])
+            .Select(path => Path.GetRelativePath(ModFolder.Defaults, path).Replace('\\', '/'));
     }
 
     private static void BringUpToDate(string name, ISptLogger<SeasonFiles> logger)
@@ -66,6 +74,7 @@ internal static class SeasonDefaults
         {
             // Examples can be deleted. A season comes back in its original state.
             if (used is not null && IsOff(current)) return;
+            Directory.CreateDirectory(Path.GetDirectoryName(playersPath)!);
             Write(playersPath, current);
         }
 

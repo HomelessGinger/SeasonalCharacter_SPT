@@ -59,6 +59,7 @@ public sealed class EffectChecks(MapSpawns spawns, Shortage shortage, Trades tra
             Trades.Id => trades.Problem(effect),
             BotLoot.Id => loot.Problem(effect),
             Market.Id => market.Problem(effect),
+            SeasonTasks.Switch => null,
             _ when MoreEffects.All.Contains(effectId) => more.Problem(effectId, effect),
             MapSpawns.Extra or MapSpawns.Set or MapSpawns.Swap => spawns.Problem(effect),
             _ => throw new InvalidOperationException($"nothing checks the effect \"{effectId}\""),

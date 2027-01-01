@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Thai. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "กฎจากส่วนเสริม",
+  "The season's rules.": "กฎของซีซัน",
+  "The seasons' rules.": "กฎของซีซันเหล่านี้",
+  "Click one with a checkbox to switch it off for this character.": "คลิกกฎที่มีช่องทำเครื่องหมายเพื่อปิดใช้งานสำหรับตัวละครนี้",
+  "Click one to switch it off for this character.": "คลิกกฎเพื่อปิดใช้งานสำหรับตัวละครนี้",
+  "You can change this later in Character > Skills > Modifiers.": "คุณเปลี่ยนได้ภายหลังที่ ตัวละคร > ทักษะ > Modifiers",
+  "This can't be changed later.": "ไม่สามารถเปลี่ยนได้ภายหลัง",
+  "ADD-ONS": "ส่วนเสริม",
+  "Deadline missed": "เลยเส้นตายแล้ว",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "ไม่มี Modifier ให้เลือก ดำเนินการต่อโดยไม่ใช้ Modifier หรือย้อนกลับไปเลือกซีซัน",
+  "You selected zero seasons.": "คุณไม่ได้เลือกซีซันใดเลย",
+  "You selected {0} as your only season.": "คุณเลือกซีซันเดียวคือ {0}",
+  "You selected {0}.": "คุณเลือก {0}",
+  "Only modifiers from your add-ons will appear in the selection screen.": "เฉพาะ Modifier จากส่วนเสริมของคุณเท่านั้นที่จะปรากฏในหน้าจอเลือก",
+  "No modifiers will be applied.": "จะไม่มีการใช้ Modifier ใดๆ",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "เฉพาะ Modifier จากซีซันนี้และส่วนเสริมของคุณเท่านั้นที่จะปรากฏในหน้าจอเลือก",
+  "Only modifiers from this season will appear in the selection screen.": "เฉพาะ Modifier จากซีซันนี้เท่านั้นที่จะปรากฏในหน้าจอเลือก",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Modifier จากซีซันเหล่านี้ทั้งหมดและส่วนเสริมของคุณจะปรากฏในหน้าจอเลือก",
+  "Modifiers from all these seasons will appear in the selection screen.": "Modifier จากซีซันเหล่านี้ทั้งหมดจะปรากฏในหน้าจอเลือก",
+  "YOUR SEASONS": "ซีซันทั้งหมดของคุณ",
+  "YOUR SEASON": "ซีซันของคุณ",
+  "CONTINUE": "ดำเนินการต่อ",
+  "BACK": "ย้อนกลับ",
+  "CHOOSE A SEASON": "เลือกซีซัน",
+  "Pick one to play it as it was, or several to mix them.": "เลือกหนึ่งซีซันเพื่อเล่นตามแบบต้นฉบับ หรือเลือกหลายซีซันเพื่อผสมกัน",
+  "{0} common and {1} personal modifiers": "Modifier ทั่วไป {0} รายการ และส่วนตัว {1} รายการ",
+  "SEASON {0}": "ซีซัน {0}",
+  "CUSTOM SEASON": "ซีซันกำหนดเอง",
+  "Always available": "ใช้ได้เสมอ",
+  "No season selected.": "ยังไม่ได้เลือกซีซัน",
+  "{0}, with its own values.": "{0} โดยใช้ค่าตามต้นฉบับ",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "แบบผสม หาก Modifier ใดต่างกันในแต่ละซีซัน คุณเลือกได้ว่าต้องการแบบไหน",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "ไม่สามารถลบ {0} ได้ ตัวละครของคุณจึงต้องคง {1} ไว้",
+  "Season stays": "ซีซันยังคงอยู่",
+  "You can't remove this again later: {0}.": "คุณจะลบรายการนี้ภายหลังไม่ได้อีก: {0}",
+  "Save anyway?": "บันทึกต่อหรือไม่?",
+  "Permanent modifier": "Modifier ถาวร",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "เกิดข้อผิดพลาด ดูรายละเอียดได้ใน BepInEx/LogOutput.log โปรดรีสตาร์ตเกมก่อนเล่นต่อ",
+  "Modifiers not saved": "ไม่ได้บันทึก Modifier",
+  "POINTS LEFT: {0}": "แต้มที่เหลือ: {0}",
+  "EDIT": "แก้ไข",
+  "SAVE": "บันทึก",
+  "CANCEL": "ยกเลิก",
+  "SEASONS": "ซีซัน",
+  "{0} common, {1} personal": "ทั่วไป {0} ส่วนตัว {1}",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "กำลังสะเดาะกลอน {0:F1}",
+  "Pick the lock": "สะเดาะกลอน",
+
+  // The Scav side
+  "This character can't play as a Scav": "ตัวละครนี้เล่นเป็นสคาฟไม่ได้",
+
+  // On the cards
+  "Always on": "เปิดใช้เสมอ",
+  "Add-on": "ส่วนเสริม",
+  "Can't be removed later": "ลบภายหลังไม่ได้",
+  "Restart the game to get its tasks": "รีสตาร์ตเกมเพื่อรับภารกิจ",
+  "Ending reached in time. This character is safe": "ถึงฉากจบทันเวลา ตัวละครนี้ปลอดภัยแล้ว",
+  "Missed. This is a backup, so it won't be wiped again": "เลยเส้นตายแล้ว นี่คือข้อมูลสำรอง จึงจะไม่ถูกรีเซ็ตอีก",
+  "Time ran out. This character is wiped at the next game start": "หมดเวลาแล้ว ตัวละครนี้จะถูกรีเซ็ตเมื่อเริ่มเกมครั้งถัดไป",
+  "Deadline: {0} ({1})": "เส้นตาย: {0} ({1})",
+  "The Flea Market is open": "ตลาดนัดเปิดแล้ว",
+  "Stays closed because of another modifier": "ยังคงปิดอยู่เพราะ Modifier อื่น",
+  "Opens by {0} ({1})": "เปิดอย่างช้าที่สุด {0} ({1})",
+  "Restart the game for its task.": "รีสตาร์ตเกมเพื่อรับภารกิจ",
+  "{0} of {1} liters.": "{0} จาก {1} ลิตร",
+  "MMMM d, yyyy, HH:mm": "dd/MM/yyyy HH:mm",
+  "{0} days left": "เหลือเวลา {0} วัน",
+  "{0} hours left": "เหลือเวลา {0} ชั่วโมง",
+  "{0} minutes left": "เหลือเวลา {0} นาที",
+  "about a minute left": "เหลือเวลาราวหนึ่งนาที",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "เกมส่งคำขอที่เซิร์ฟเวอร์ไม่เข้าใจ ม็อดฝั่งไคลเอนต์และฝั่งเซิร์ฟเวอร์เป็นเวอร์ชันเดียวกันหรือไม่?",
+  "This profile has no character yet.": "โปรไฟล์นี้ยังไม่มีตัวละคร",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Modifier บางรายการในนี้ไม่มีบนเซิร์ฟเวอร์แล้ว โปรดรีสตาร์ตเกม",
+  "{0} can't be removed.": "ไม่สามารถลบ {0} ได้",
+  "{0} is always on in {1}.": "{0} เปิดใช้เสมอใน {1}",
+  "{0} is from {1}, so the character has to keep that season.": "{0} มาจาก {1} ตัวละครจึงต้องคงซีซันนั้นไว้",
+  "{0} can only be picked for a new character.": "{0} เลือกได้เฉพาะกับตัวละครใหม่เท่านั้น",
+  "{0} is from a season this character doesn't have.": "{0} มาจากซีซันที่ตัวละครนี้ไม่มี",
+  "{0} needs {1}.": "{0} ต้องใช้ร่วมกับ {1}",
+  "You can only have one version of {0}.": "คุณมี {0} ได้เพียงเวอร์ชันเดียวเท่านั้น",
+  "The modifiers cost {0} more points than you have.": "Modifier ที่เลือกใช้แต้มเกินกว่าที่คุณมีอยู่ {0} แต้ม",
+  "{0} and {1} can't be combined.": "ไม่สามารถใช้ {0} ร่วมกับ {1} ได้",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} ไปไม่ถึงฉากจบก่อนเส้นตายและถูกรีเซ็ตแล้ว แต่มีข้อมูลสำรองอยู่ หากต้องการเล่น {0} อีกครั้ง ให้ปิดเกมและเซิร์ฟเวอร์ แล้วคัดลอกไฟล์จาก {1} ไปยัง {2} ตัวละครใหม่จะถูกแทนที่",
+  "Traders don't repair anything for this character.": "เทรดเดอร์จะไม่ซ่อมอะไรให้ตัวละครนี้",
+  "The Flea Market is open to you.": "ตลาดนัดเปิดให้คุณแล้ว",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "คนอื่นๆ นำเชื้อเพลิงมาครบแล้ว รถบรรทุกออกวิ่งแล้ว และตลาดนัดเปิดให้คุณแล้ว",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} ลิตร",
+  "a day": "หนึ่งวัน",
+  "{0} days": "{0} วัน",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "ตอนนี้ไม่มีใครซื้อขายในตลาดนัด รถบรรทุกที่ส่งของให้ตลาดเป็นของพวกเรา และตอนนี้จอดนิ่งอยู่ หาเชื้อเพลิงมาให้ {0} ลิตร แล้วรถจะออกวิ่งอีกครั้ง",
+  "{0}. Only full tanks count, and you can mix them.": "{0} นับเฉพาะถังที่เต็มเท่านั้น และใช้หลายแบบรวมกันได้",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "ไม่ได้มีแค่คุณที่รวบรวมอยู่ ถ้าเลือกที่จะรอ คนอื่นๆ จะรวบรวมได้ครบใน {0} นับจากที่คุณมาที่นี่",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} ลิตร ในถังที่เต็ม เดี๋ยวจะบอกคนขับให้เตรียมตัว",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "รวมเป็น {0} ลิตร รถบรรทุกออกวิ่งแล้ว และตลาดนัดเปิดให้คุณแล้ว",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "ส่งมอบไอเทม: {0} (ทรัพยากร 100% ถังละ {1} ลิตร)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "คุณซื้อไอเทมนี้ได้เพียง {0} ชิ้น จนกว่าเทรดเดอร์จะเติมสินค้า",
+  "The Flea Market isn't open to this character yet.": "ตลาดนัดยังไม่เปิดให้ตัวละครนี้",
+  "The Flea Market doesn't take this currency.": "ตลาดนัดไม่รับสกุลเงินนี้",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "กำลังตามหาอุปกรณ์ที่คุณทำประกันไว้จาก {location} แล้วจะแจ้งข่าวให้ทราบ",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "นี่คืออุปกรณ์ที่คุณทำประกันไว้และเสียไปเมื่อวันที่ {date} เวลา {time} มารับไปก่อนหมดเวลาเก็บรักษา",
+  "None of the gear you insured could be found on {location}.": "ไม่พบอุปกรณ์ที่คุณทำประกันไว้เลยสักชิ้นที่ {location}",
+  "Nobody comes back from {location} with insured gear. It's gone.": "ไม่มีใครกลับมาจาก {location} พร้อมอุปกรณ์ที่ทำประกันไว้ ของหายไปแล้ว",
+  "The storage time of your insured gear is over.": "หมดเวลาเก็บรักษาอุปกรณ์ที่คุณทำประกันไว้แล้ว",
+  "The insurance from {date} at {time} is settled.": "ประกันจากวันที่ {date} เวลา {time} ดำเนินการเสร็จสิ้นแล้ว"
+}

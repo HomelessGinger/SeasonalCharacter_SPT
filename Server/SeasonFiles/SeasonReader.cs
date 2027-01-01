@@ -10,7 +10,7 @@ namespace SeasonalCharacter.Server;
 [Injectable(InjectionType.Singleton)]
 public sealed class SeasonReader(
     SeasonData data, ModifierIds ids, ModifierReader modifierReader, SeasonTexts texts, SeasonPictures pictures, Achievements achievements,
-    ISptLogger<SeasonFiles> logger)
+    SeasonTasks tasks, Translations translations, ISptLogger<SeasonFiles> logger)
 {
     public void Read(SeasonFile file)
     {
@@ -28,7 +28,12 @@ public sealed class SeasonReader(
             if (seasonId is not null) data.Seasons.SeasonOf[perk.Id.ToString()] = seasonId;
             Place(perk);
         }
-        if (file.IsOn) ReadAchievements(file, seasonId);
+        if (file.IsOn)
+        {
+            ReadAchievements(file, seasonId);
+            ReadTasks(file, seasonId);
+        }
+        translations.Read(file);
         logger.Info($"[Seasonal Character] {file.Season}: {added.Count(p => p.Type == "personal")} to choose from and {added.Count(p => p.Type == "common")} for everyone");
 
         if (seasonId is null)
@@ -54,6 +59,7 @@ public sealed class SeasonReader(
 
     private void ReadTexts(SeasonFile file)
     {
+        if (file.IsSeason && file.Description is { } description) texts.Set(file.DescriptionKey, description);
         foreach (var (key, node) in file.Root["text"] as JsonObject ?? [])
         {
             if (node is JsonValue value && value.TryGetValue<string>(out var text)) texts.Set(ids.TextKeyOf(key, file), text);
@@ -126,6 +132,23 @@ public sealed class SeasonReader(
             if (problem is not null) logger.Warning($"[Seasonal Character] {file.Season}: {problem}, so it was left out");
         }
     }
+
+    private void ReadTasks(SeasonFile file, string? seasonId)
+    {
+        var switches = file.Modifiers.OfType<JsonObject>().Where(IsTaskSwitch).Select(modifier => ids.IdOf(modifier, file)).ToHashSet();
+        foreach (var node in file.Root["tasks"] as JsonArray ?? [])
+        {
+            try { tasks.Add(node as JsonObject ?? throw new SeasonMistake("it isn't a { } block."), seasonId, switches); }
+            catch (Exception e)
+            {
+                var label = (node as JsonObject)?["name"] ?? (node as JsonObject)?["id"];
+                logger.Warning($"[Seasonal Character] {file.Season}: the task \"{label}\" was left out: {SeasonMistake.Explain(e)}");
+            }
+        }
+    }
+
+    private static bool IsTaskSwitch(JsonObject modifier) =>
+        (modifier["effects"] as JsonArray ?? []).Any(effect => (effect as JsonObject)?["effectId"]?.ToString() == SeasonTasks.Switch);
 
     /// <summary>What the game shows about the season.</summary>
     private Season DescribeSeason(SeasonFile file)

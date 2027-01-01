@@ -16,6 +16,17 @@ public sealed partial class MapSpawns
     /// <summary>The map of that raid. Bots are made one by one later, and SPT doesn't say which map they're for.</summary>
     private readonly ConcurrentDictionary<MongoId, string> _map = [];
 
+    /// <summary>
+    /// The player who started the raid on a Fika headless host. The host's own character is made by Fika and has no modifiers, so
+    /// the raid gets this player's.
+    /// </summary>
+    private readonly ConcurrentDictionary<MongoId, MongoId> _startedBy = [];
+
+    public void StartedBy(MongoId headlessHost, MongoId player) => _startedBy[headlessHost] = player;
+
+    /// <summary>The character whose modifiers decide which bots are in the raid and what they carry.</summary>
+    public PmcData? CharacterFor(MongoId sessionId) => saves.FindPmc(_startedBy.GetValueOrDefault(sessionId, sessionId));
+
     public bool Changed(MongoId sessionId) => _changed.GetValueOrDefault(sessionId);
 
     public bool IsOn(MongoId sessionId, string map) => _map.TryGetValue(sessionId, out var id) && Map(map)?.Id == id;
@@ -26,7 +37,7 @@ public sealed partial class MapSpawns
         _changed[sessionId] = false;
         _map[sessionId] = raid.Id;
         if (raid.BossLocationSpawn is null || !saves.ProfileExists(sessionId)) return;
-        var pmc = saves.GetProfile(sessionId).CharacterData?.PmcData;
+        var pmc = CharacterFor(sessionId);
         var modifiers = (pmc?.SeasonalPerks ?? []).Select(p => p.ToString()).Where(data.CodeEffects.ContainsKey).ToHashSet();
 
         var changed = RemoveUnwanted(raid, modifiers);

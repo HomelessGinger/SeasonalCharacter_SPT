@@ -56,8 +56,10 @@ internal static class CommonToggles
 
     private static void SwitchOnOrOff(string id)
     {
-        var place = Choice.Place(id);
-        if (!Off.Remove(place)) Off.Add(place);
+        var on = IsSwitchedOff(id);
+        var places = Links.With(id, on).Select(Choice.Place);
+        if (on) Off.ExceptWith(places);
+        else Off.UnionWith(places);
     }
 
     /// <summary>What the server half leaves out: the ones switched off, and the versions of the others that weren't picked.</summary>
@@ -93,7 +95,8 @@ internal static class CommonToggles
             {
                 var shown = Cards[key];
                 shown.Toggle?.Invoke(shown.Id);
-                Refresh(card);
+                // Others may have changed with it.
+                foreach (var other in card.transform.parent.GetComponentsInChildren<SeasonalCommonPerkView>(false)) Refresh(other);
             }));
         }
         Refresh(card);
@@ -138,8 +141,7 @@ internal static class CommonToggles
 
     private static void Refresh(SeasonalCommonPerkView card)
     {
-        var shown = Cards[card.GetInstanceID()];
-        if (shown.IsOn is not { } isOn) return;
+        if (Cards.GetValueOrDefault(card.GetInstanceID()) is not { IsOn: { } isOn } shown) return;
         var on = isOn(shown.Id);
         card.transform.Find(BoxName)?.gameObject.SetActive(true);
         Check(card.transform, on, canChange: shown.Toggle is not null);

@@ -24,7 +24,7 @@ namespace SeasonalCharacter.Server;
 /// each request, so they aren't in the trader's own list, and other characters and mods don't see them.
 /// </summary>
 [Injectable(InjectionType.Singleton)]
-public sealed class Trades(SeasonData data, TradersTable traders, TradeOffers maker, SaveServer saves, TraderHelper helper,
+public sealed class Trades(SeasonData data, TradersTable traders, TradeOffers maker, TaskOffers tasks, SaveServer saves, TraderHelper helper,
     TimeUtil time, ICloner cloner)
 {
     public const string Id = "trader_offers";
@@ -48,13 +48,14 @@ public sealed class Trades(SeasonData data, TradersTable traders, TradeOffers ma
     }
 
     private IEnumerable<TradeOffer> OffersFor(PmcData? pmc, MongoId traderId) =>
-        data.TraderEffectsOf(pmc, Id, traderId).SelectMany(effect => _built.GetOrAdd(effect, maker.Build));
+        data.TraderEffectsOf(pmc, Id, traderId).SelectMany(effect => _built.GetOrAdd(effect, maker.Build)).Concat(tasks.Opened(pmc, traderId));
 
     /// <param name="locked">Whether the offers of higher loyalty levels are wanted too.</param>
     public void Apply(MongoId sessionId, MongoId traderId, TraderAssort? assort, bool locked)
     {
         if (assort?.Items is null || assort.BarterScheme is null || assort.LoyalLevelItems is null) return;
         if (saves.FindPmc(sessionId) is not { } pmc) return;
+        tasks.Lock(sessionId, pmc, traderId, assort);
         var level = pmc.TradersInfo?.GetValueOrDefault(traderId)?.LoyaltyLevel ?? 1;
         foreach (var offer in OffersFor(pmc, traderId))
         {
@@ -107,7 +108,8 @@ public sealed class BuyLimitPatch : AbstractPatch
 {
     private static Trades _trades = null!;
     private static HttpResponseUtil _http = null!;
-    public BuyLimitPatch(Trades trades, HttpResponseUtil http) => (_trades, _http) = (trades, http);
+    private static ModTexts _texts = null!;
+    public BuyLimitPatch(Trades trades, HttpResponseUtil http, ModTexts texts) => (_trades, _http, _texts) = (trades, http, texts);
 
     protected override MethodBase GetTargetMethod() => typeof(TradeHelper).GetMethod(nameof(TradeHelper.BuyItem))!;
 
@@ -124,7 +126,8 @@ public sealed class BuyLimitPatch : AbstractPatch
             __state = true;
             return true;
         }
-        _http.AppendErrorToOutput(output, $"You can only buy {limit} of these until the trader restocks.", BackendErrorCodes.UnknownTradingError);
+        var why = _texts.For(sessionId).Say("You can only buy {0} of these until the trader restocks.", limit);
+        _http.AppendErrorToOutput(output, why, BackendErrorCodes.UnknownTradingError);
         return false;
     }
 

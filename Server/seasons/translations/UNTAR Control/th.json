@@ -1,0 +1,188 @@
+{
+  // The modifiers of UNTAR Control in Thai. Machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of "../Kord Breach/en.json".
+
+  // The season
+  "season description": "UN เข้ามาใน Tarkov แล้ว และเสบียงกำลังจะหมด",
+
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "ไม่มีประกันภัย",
+  "69c41a19cd28c936320a7523 description": "• ไม่สามารถใช้ประกันภัยได้",
+  // Supply Shortage
+  "6acc9ac83e6ce6f2e705a42d name": "สินค้าขาดแคลน",
+  "6acc9ac83e6ce6f2e705a42d description": "• Tarkov กำลังขาดแคลนอาหาร เวชภัณฑ์ กระเป๋าเป้ขนาดใหญ่ และวัตถุระเบิด",
+  // Smart PMCs
+  "6acc9d81bd0cb72e350ce7ac name": "PMC หัวไว",
+  "6acc9d81bd0cb72e350ce7ac description": "• ความเร็วในการพัฒนาทักษะเพิ่มขึ้น 25%",
+  // Peace Market
+  "6acc9c0bab6ccf4ead084fb9 name": "ตลาดสันติภาพ",
+  "6acc9c0bab6ccf4ead084fb9 description": "• ตลาดนัดจะเปิดเมื่อคุณส่งมอบเชื้อเพลิง 15 ลิตรให้ Peacekeeper หรือ 7 วันหลังจากได้รับ Modifier นี้\n• ใช้สกุลเงินยูโร มีค่าธรรมเนียม 7% และไม่จำกัดเลเวล",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "ฮีโมฟีเลีย",
+  "69c3cd003ffdba4e68086bd7 description": "• โอกาสเลือดไหลเพิ่มขึ้น 70%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "โรคกระดูกพรุน",
+  "69c3cddcfb79911cf20022d6 description": "• โอกาสแขนขาหักเพิ่มขึ้น 50%\n• การตกจากที่สูงสร้างความเสียหายเพิ่มขึ้น 50%",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "เจ็บนะเว้ย!",
+  "69c3d036042c81ad9209eeae description": "• การใช้ชุดปฐมพยาบาลทุกครั้งใช้ทรัพยากรเพิ่มขึ้น 33%",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "ไร้ฝีมือ",
+  "69c3d21749d7d7c520026425 description": "• ความเร็วในการพัฒนาทักษะลดลง 100%",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "ภาวะกระหายน้ำมาก",
+  "69c3d2acfe3c5632e4045fe8 description": "• ค่าการเติมน้ำให้ร่างกายลดเร็วขึ้น 25%",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "กลุ่มอาการอ่อนเพลียเรื้อรัง",
+  "69c3d35feaf97663fb0bb367 description": "• พลังงานลดเร็วขึ้น 20%",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "ไร้เสน่ห์สิ้นดี",
+  "69c3d43030f896ebef0ed357 description": "• ไม่สามารถเพิ่มทักษะเสน่ห์หาได้\n• ไอเทมและบริการทั้งหมดของเทรดเดอร์แพงขึ้น 50%",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "ดร. เจคิลล์",
+  "69c3d4e949d7d7c52002642a description": "• เมื่อติดสถานะแผลสดแล้ว จะไม่สามารถลบออกได้จนกว่าจะจบเรด",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "ภูมิแพ้",
+  "69c3d6a9af28f094100fe128 description": "• แพ้ไอเทมแบบสุ่ม 4 ชิ้นจากหมวด Provisions หรือ Medication",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "ไม่มีตลาดนัด",
+  "69c3da8fc0e4deb02605f3c9 description": "• ไม่สามารถซื้อขายกับผู้เล่นในตลาดนัดได้",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "ขาที่สาม",
+  "69ce62886e199f4bbe0ab19b description": "• ความเร็วในการเคลื่อนที่ลดลง 2%\n• ซื้อไอเทมจาก Therapist ถูกลง 5%",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "ดวงซวย",
+  "6a578ac032cea863f505beed description": "• ความซวยของคุณบางครั้งอาจนำไปสู่ผลลัพธ์ที่เลวร้าย",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "หมดแรง",
+  "69c3ce913ffdba4e68086bdb description": "• สตามินาแขนและขาลดลง 20 แต้ม",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "คอนเทนเนอร์ปลอดภัยชำรุด",
+  "69c3da13eaf97663fb0bb36d description": "• คอนเทนเนอร์ปลอดภัยใส่ได้เฉพาะเงินสด กุญแจ ด็อกแท็ก ยากระตุ้น อุปกรณ์พิเศษ คอนเทนเนอร์บางชนิด และเอกสาร Battle Pass",
+  // Coagulopathy
+  "6abe354ab9c8e746a10e3816 name": "เลือดแข็งตัวผิดปกติ",
+  "6abe354ab9c8e746a10e3816 description": "• อาการเลือดไหลทุกชนิดจะกลายเป็นเลือดไหลหนักทันที",
+  // Three-Fingered
+  "6abff35e2fbf92ee0b0e5da0 name": "เหลือแค่สามนิ้ว",
+  "6abff35e2fbf92ee0b0e5da0 description": "• มีโอกาส 15% ที่จะทำแม็กกาซีนหล่นเมื่อรีโหลด",
+  // Shaky Aim
+  "6ac032680362b792d409e34d name": "เล็งมือสั่น",
+  "6ac032680362b792d409e34d description": "• การเล็งนานเกิน 3 วินาทีทำให้มือสั่น เจ็บปวด และเกิดการมองเห็นแบบอุโมงค์",
+  // Extrovert
+  "6accbd15b225cf16f80033c1 name": "เอ็กซ์โทรเวิร์ต",
+  "6accbd15b225cf16f80033c1 description": "• ความเร็วในการพัฒนาทักษะลดลง 30% เมื่อเล่นคนเดียวในเรด",
+  // Schizo
+  "6ace3ece69ee666558048e51 name": "หูแว่ว",
+  "6ace3ece69ee666558048e51 description": "• บางครั้งตัวละครของคุณจะได้ยินเสียงที่ไม่มีอยู่จริง",
+  // Loose Tongue
+  "6ace43460ccbdf9a30010857 name": "ปากอยู่ไม่สุข",
+  "6ace43460ccbdf9a30010857 description": "• บางครั้งตัวละครของคุณจะพูดขึ้นมาเองหลังทำอะไรสักอย่าง",
+  // No Scav Runs
+  "6acf704f83a32465a9090a80 name": "เล่นสคาฟไม่ได้",
+  "6acf704f83a32465a9090a80 description": "• ไม่สามารถเล่นเป็นสคาฟได้",
+  // No Repairs
+  "6ae1c34d13281a98c807284a name": "ไม่มีบริการซ่อม",
+  "6ae1c34d13281a98c807284a description": "• ไม่สามารถซ่อมไอเทมกับเทรดเดอร์ได้",
+  // Deadline
+  "6b0703efba7b3c1bd50f023f name": "เส้นตาย",
+  "6b0703efba7b3c1bd50f023f description": "• คุณต้องไปให้ถึงฉากจบใดก็ได้ภายใน 30 วัน หากไม่ทันกำหนด ตัวละครประจำซีซันจะถูกรีเซ็ต",
+  // Zero to Hero
+  "6b086468822b55e1e9020c30 name": "จากศูนย์สู่ฮีโร่",
+  "6b086468822b55e1e9020c30 description": "• เริ่มต้นด้วยตัวละครที่ว่างเปล่าโดยสิ้นเชิง ไม่มีไอเทมโบนัส",
+  // No Love from Fence
+  "6aec881f81ace8c719023dd6 name": "Fence ไม่ปลื้ม",
+  "6aec881f81ace8c719023dd6 description": "• เริ่มต้นด้วยค่าชื่อเสียงกับ Fence ที่ -7.0",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "นักวิ่งมาราธอน",
+  "69c3e8d8af28f094100fe130 description": "• สตามินาแขนและขาลดช้าลง 25%",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "เจ้าแห่งพุ่มไม้",
+  "69c405a9d7a7b2ca660e0c56 description": "• ลดเสียงเมื่อเดินผ่านพุ่มไม้ใบหญ้าลง 75% และไม่ถูกชะลอความเร็ว",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "ได้เวลาน้ำผลไม้",
+  "69c406731d8aec4a2b0551bd description": "• การดื่มน้ำสับปะรดกองทัพรัสเซียให้เอฟเฟกต์ระงับปวดเป็นเวลา 240 วินาที",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "ค่าคุ้มครอง",
+  "69c40cb782362c4aff041510 description": "• สัปดาห์ละครั้ง สคาฟบางคนจะจ่ายค่าคุ้มครองก้อนโตให้คุณ",
+  "69c40cb782362c4aff041510 mail": "สคาฟแถวนี้ฝากของนี่ไว้ให้คุณ พวกเขาบอกว่าเพื่อรักษาความสงบ",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "มือปืน Tarkov",
+  "69c40e131f8903ce7a06984c description": "• เริ่มต้นด้วยทักษะปืนไรเฟิลแบบโบลต์แอคชั่นที่เลเวล 51",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "ไดเอต",
+  "69c40f9f9b5263783d0fe51d description": "• อาหารและเครื่องดื่มทั้งหมดใช้ทรัพยากรน้อยลง 50%",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "ภาวะเลือดแข็งตัวง่าย",
+  "69c4116a383fc5c9ad03f3d1 description": "• โอกาสเลือดไหลลดลง 100%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "ภาวะกระหายน้ำน้อย",
+  "69c411d8883efd5e3b09ccab description": "• ค่าการเติมน้ำให้ร่างกายลดช้าลง 50%",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "ภาวะกินจุ",
+  "69c412519b5263783d0fe520 description": "• พลังงานลดช้าลง 45%",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "กระดูกแกร่ง",
+  "69c41632d7a7b2ca660e0c59 description": "• โอกาสแขนขาหักลดลง 50%\n• การตกจากที่สูงสร้างความเสียหายลดลง 30%",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "โปรโตคอล Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• เริ่มต้นด้วยตู้คอนเทนเนอร์ปลอดภัย Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "โปรโตคอล Kappa: แนบคอนเทนเนอร์ปลอดภัยของคุณมาด้วยแล้ว อย่าทำหายล่ะ",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "อัจฉริยะ",
+  "6a578102e7737aa469066518 description": "• ความเร็วในการพัฒนาทักษะเพิ่มขึ้น 20%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "ดวงดี",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Safecracker
+  "69c405332f253132020be099 name": "นักเจาะเซฟ",
+  "69c405332f253132020be099 description": "• กุญแจกลไกและคีย์การ์ดมีโอกาส 40% ที่จะไม่เสียความทนทานเมื่อใช้งาน",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "ความหลังของกะลาสี",
+  "69c40ae21d8aec4a2b0551c2 description": "• การกินปลากระป๋องให้เอฟเฟกต์การฟื้นฟูร่างกาย (+1) เป็นเวลา 600 วินาที",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "วัยเยาว์",
+  "69c40c0f5e9ce5a8970f6be9 description": "• พลังงานลดช้าลง 20%\n• สตามินาแขนและขาเพิ่มขึ้น 25 แต้ม",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "เฮอร์คิวลีส",
+  "69c410831f8903ce7a06984f description": "• เริ่มต้นด้วยทักษะความแข็งแกร่งและความอดทนที่เลเวล 20",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "นักวิ่งลมกรด",
+  "69c41111cd28c936320a7520 description": "• ความเร็วในการวิ่งเพิ่มขึ้น 15%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "กลางๆ",
+  "69ce64064e0a1c7ca20781d3 description": "• ทักษะทั้งหมดของตัวละครถูกตั้งไว้ที่เลเวล 30 แต่เลเวลอัปต่อไม่ได้",
+  // Heavyweight
+  "6abe333493a068fa5608a316 name": "รุ่นเฮฟวี่เวต",
+  "6abe333493a068fa5608a316 description": "• ความเร็วในการเคลื่อนที่ลดลง 5%\n• น้ำหนักบรรทุกสูงสุดเพิ่มขึ้น 30 กก. (เกณฑ์น้ำหนักเกินเพิ่มขึ้น 5 กก.)",
+  // Tap, Rack, Roll
+  "6ac02be7be64ac9f53035556 name": "ตบ กระชาก ลุย",
+  "6ac02be7be64ac9f53035556 description": "• เริ่มต้นด้วยทักษะการแก้ไขปัญหาที่เลเวล 40\n• แก้ปืนขัดข้องได้โดยไม่ต้องตรวจสอบก่อน",
+  // Friend's Extract
+  "6ac2ca8562fbcb5a1f060a7c name": "ทางออกของเพื่อน",
+  "6ac2ca8562fbcb5a1f060a7c description": "• มีทางออกของสคาฟเพิ่มอีกหนึ่งจุดในทุกเรดของ PMC (หากสถานที่นั้นมี)",
+  // Introvert
+  "6accc062173abe0c9d02ee0a name": "อินโทรเวิร์ต",
+  "6accc062173abe0c9d02ee0a description": "• ความเร็วในการพัฒนาทักษะเพิ่มขึ้น 30% เมื่อเล่นคนเดียวในเรด",
+  // Kleptomaniac
+  "6acf72a083a32465a9090a83 name": "โรคชอบขโมย",
+  "6acf72a083a32465a9090a83 description": "• เริ่มต้นด้วยทักษะค้นหาที่เลเวล 40\n• ความเร็วในการพัฒนาทักษะนี้เพิ่มขึ้น 100%",
+  // Lockpicker
+  "6ad9c731ed908ed04708dddd name": "นักสะเดาะกุญแจ",
+  "6ad9c731ed908ed04708dddd description": "• ปลดล็อกความสามารถในการสะเดาะแม่กุญแจบนประตูและตู้เก็บของด้วยมัลติทูล",
+  // Peacekeeper's Insurance
+  "6ae1c2eb0fc988b86c0100b0 name": "ประกันภัยของ Peacekeeper",
+  "6ae1c2eb0fc988b86c0100b0 description": "• Peacekeeper ให้บริการประกันภัยอุปกรณ์โดยคิดเป็นเงินยูโร",
+  // Advanced Hideout
+  "6aec8d6ec7db33989c01d221 name": "ที่ซ่อนตัวขั้นสูง",
+  "6aec8d6ec7db33989c01d221 description": "• เริ่มต้นด้วยโซนในที่ซ่อนตัวที่สร้างไว้แล้ว: ฟาร์มบิทคอยน์ โรงยิม คดีสคาฟ และอื่นๆ",
+  // Fast Crafting
+  "6acf71e39f88b4fdb903ca3c name": "ประดิษฐ์ไว",
+  "6acf71e39f88b4fdb903ca3c description": "• เริ่มต้นด้วยทักษะการประดิษฐ์ที่เลเวล 40\n• ความเร็วในการพัฒนาทักษะนี้เพิ่มขึ้น 100%",
+  // Enhanced Secure Container
+  "6b08665f822b55e1e9020c39 name": "คอนเทนเนอร์ปลอดภัยอัปเกรด",
+  "6b08665f822b55e1e9020c39 description": "• เริ่มต้นด้วยคอนเทนเนอร์ที่ปลอดภัย Epsilon ซึ่งรักษาสถานะ FiR ของไอเทมข้างในไว้ได้แม้คุณจะตาย",
+  "6b08665f822b55e1e9020c39 mail": "คอนเทนเนอร์ปลอดภัยอัปเกรด: แนบ Epsilon ของคุณมาด้วยแล้ว ไอเทมข้างในจะคงสถานะพบในเรดไว้แม้คุณจะตาย",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "แต้มฟรี",
+  "8ed9fdc437c1844129fcff30 description": "• สูตรโกง: ให้ 10000 แต้ม และไม่มีผลอย่างอื่น"
+}

@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Indonesian. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Aturan dari add-on.",
+  "The season's rules.": "Aturan musim ini.",
+  "The seasons' rules.": "Aturan musim-musim ini.",
+  "Click one with a checkbox to switch it off for this character.": "Klik aturan yang memiliki kotak centang untuk menonaktifkannya bagi karakter ini.",
+  "Click one to switch it off for this character.": "Klik salah satu aturan untuk menonaktifkannya bagi karakter ini.",
+  "You can change this later in Character > Skills > Modifiers.": "Kamu bisa mengubahnya nanti di Karakter > Keterampilan > Modifiers.",
+  "This can't be changed later.": "Ini tidak bisa diubah nanti.",
+  "ADD-ONS": "ADD-ON",
+  "Deadline missed": "Tenggat terlewat",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Tidak ada modifier yang bisa dipilih. Lanjutkan tanpa modifier, atau kembali dan pilih musim.",
+  "You selected zero seasons.": "Kamu tidak memilih musim apa pun.",
+  "You selected {0} as your only season.": "Kamu hanya memilih satu musim: {0}.",
+  "You selected {0}.": "Kamu memilih {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "Hanya modifier dari add-on milikmu yang akan muncul di layar pemilihan.",
+  "No modifiers will be applied.": "Tidak ada modifier yang akan diterapkan.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "Hanya modifier dari musim ini dan add-on milikmu yang akan muncul di layar pemilihan.",
+  "Only modifiers from this season will appear in the selection screen.": "Hanya modifier dari musim ini yang akan muncul di layar pemilihan.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Modifier dari semua musim ini dan add-on milikmu akan muncul di layar pemilihan.",
+  "Modifiers from all these seasons will appear in the selection screen.": "Modifier dari semua musim ini akan muncul di layar pemilihan.",
+  "YOUR SEASONS": "MUSIM-MUSIMMU",
+  "YOUR SEASON": "MUSIMMU",
+  "CONTINUE": "LANJUTKAN",
+  "BACK": "KEMBALI",
+  "CHOOSE A SEASON": "PILIH MUSIM",
+  "Pick one to play it as it was, or several to mix them.": "Pilih satu untuk memainkannya seperti aslinya, atau beberapa untuk mencampurnya.",
+  "{0} common and {1} personal modifiers": "{0} modifier umum dan {1} modifier pribadi",
+  "SEASON {0}": "MUSIM {0}",
+  "CUSTOM SEASON": "MUSIM KUSTOM",
+  "Always available": "Selalu tersedia",
+  "No season selected.": "Belum ada musim yang dipilih.",
+  "{0}, with its own values.": "{0}, dengan nilai aslinya.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Campuran. Jika sebuah modifier berbeda antarmusim, kamu yang memilih versi mana yang kamu inginkan.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "{0} tidak bisa dihapus, jadi karaktermu harus mempertahankan {1}.",
+  "Season stays": "Musim dipertahankan",
+  "You can't remove this again later: {0}.": "Kamu tidak akan bisa menghapus ini lagi nanti: {0}.",
+  "Save anyway?": "Tetap simpan?",
+  "Permanent modifier": "Modifier permanen",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Terjadi kesalahan. Detailnya ada di BepInEx/LogOutput.log. Mulai ulang game sebelum lanjut bermain.",
+  "Modifiers not saved": "Modifier tidak tersimpan",
+  "POINTS LEFT: {0}": "SISA POIN: {0}",
+  "EDIT": "UBAH",
+  "SAVE": "SIMPAN",
+  "CANCEL": "BATAL",
+  "SEASONS": "MUSIM",
+  "{0} common, {1} personal": "{0} umum, {1} pribadi",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Pembobolan kunci {0:F1}",
+  "Pick the lock": "Bobol kunci",
+
+  // The Scav side
+  "This character can't play as a Scav": "Karakter ini tidak bisa bermain sebagai Scav",
+
+  // On the cards
+  "Always on": "Selalu aktif",
+  "Add-on": "Add-on",
+  "Can't be removed later": "Tidak bisa dihapus nanti",
+  "Restart the game to get its tasks": "Mulai ulang game untuk mendapatkan tugasnya",
+  "Ending reached in time. This character is safe": "Akhir cerita tercapai tepat waktu. Karakter ini aman",
+  "Missed. This is a backup, so it won't be wiped again": "Terlewat. Ini cadangan, jadi tidak akan di-wipe lagi",
+  "Time ran out. This character is wiped at the next game start": "Waktu habis. Karakter ini akan di-wipe saat game dijalankan berikutnya",
+  "Deadline: {0} ({1})": "Tenggat: {0} ({1})",
+  "The Flea Market is open": "Pasar Loak sudah terbuka",
+  "Stays closed because of another modifier": "Tetap tutup karena modifier lain",
+  "Opens by {0} ({1})": "Terbuka paling lambat {0} ({1})",
+  "Restart the game for its task.": "Mulai ulang game untuk mendapatkan tugasnya.",
+  "{0} of {1} liters.": "{0} dari {1} liter.",
+  "MMMM d, yyyy, HH:mm": "dd/MM/yyyy, HH:mm",
+  "{0} days left": "{0} hari tersisa",
+  "{0} hours left": "{0} jam tersisa",
+  "{0} minutes left": "{0} menit tersisa",
+  "about a minute left": "sekitar satu menit tersisa",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "Game mengirim permintaan yang tidak dipahami server. Apakah bagian klien dan bagian server mod ini versinya sama?",
+  "This profile has no character yet.": "Profil ini belum memiliki karakter.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Beberapa dari modifier ini sudah tidak ada di server. Mulai ulang game.",
+  "{0} can't be removed.": "{0} tidak bisa dihapus.",
+  "{0} is always on in {1}.": "{0} selalu aktif di {1}.",
+  "{0} is from {1}, so the character has to keep that season.": "{0} berasal dari {1}, jadi karakter ini harus mempertahankan musim itu.",
+  "{0} can only be picked for a new character.": "{0} hanya bisa dipilih untuk karakter baru.",
+  "{0} is from a season this character doesn't have.": "{0} berasal dari musim yang tidak dimiliki karakter ini.",
+  "{0} needs {1}.": "{0} membutuhkan {1}.",
+  "You can only have one version of {0}.": "Kamu hanya bisa memiliki satu versi {0}.",
+  "The modifiers cost {0} more points than you have.": "Biaya modifier melebihi poin yang kamu miliki sebanyak {0} poin.",
+  "{0} and {1} can't be combined.": "{0} dan {1} tidak bisa digabungkan.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} tidak mencapai akhir cerita sebelum tenggat dan sudah di-wipe. Ada cadangannya. Untuk memainkan {0} lagi, tutup game dan server, lalu salin file dari {1} ke {2}. Karakter yang baru akan tergantikan.",
+  "Traders don't repair anything for this character.": "Pedagang tidak memperbaiki apa pun untuk karakter ini.",
+  "The Flea Market is open to you.": "Pasar Loak terbuka untukmu.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Yang lain sudah membawa cukup bahan bakar. Truk-truk sudah di jalan, dan Pasar Loak terbuka untukmu.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} liter",
+  "a day": "sehari",
+  "{0} days": "{0} hari",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Saat ini tidak ada yang berdagang di Pasar Loak. Truk-truk yang memasoknya milik kami, dan semuanya sedang tidak jalan. Bawakan aku {0} liter bahan bakar, dan truk-truk itu akan jalan lagi.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Hanya tangki penuh yang dihitung, dan kamu boleh mencampurnya.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Bukan cuma kamu yang mengumpulkan. Kalau kamu lebih suka menunggu, bahan bakar dari yang lain akan cukup {0} setelah kamu datang ke sini.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} liter, dalam tangki penuh. Akan kusuruh para sopir bersiap.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "Totalnya {0} liter. Truk-truk sudah di jalan, dan Pasar Loak terbuka untukmu.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Serahkan item: {0} (sumber daya 100%, masing-masing {1} liter)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Kamu hanya bisa membeli {0} buah barang ini sampai pedagang mengisi ulang stoknya.",
+  "The Flea Market isn't open to this character yet.": "Pasar Loak belum terbuka untuk karakter ini.",
+  "The Flea Market doesn't take this currency.": "Pasar Loak tidak menerima mata uang ini.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "Perlengkapanmu yang diasuransikan dari {location} sedang dicari. Nanti kukabari.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "Ini perlengkapan yang kamu asuransikan dan hilang pada {date} pukul {time}. Ambil sebelum waktu penyimpanannya habis.",
+  "None of the gear you insured could be found on {location}.": "Tidak ada satu pun perlengkapan yang kamu asuransikan ditemukan di {location}.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "Tidak ada yang kembali dari {location} membawa perlengkapan yang diasuransikan. Semuanya sudah hilang.",
+  "The storage time of your insured gear is over.": "Waktu penyimpanan perlengkapanmu yang diasuransikan sudah habis.",
+  "The insurance from {date} at {time} is settled.": "Asuransi dari {date} pukul {time} sudah diselesaikan."
+}

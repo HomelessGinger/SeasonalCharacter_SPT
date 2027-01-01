@@ -23,6 +23,10 @@ public static class CustomEffects
 
     internal static IEnumerable<JsonObject> Of(PerkManager? perks, string effectId) => Active(perks).Where(e => (string?)e["effectId"] == effectId);
 
+    /// <summary>Whether a modifier has the effect, also if the character doesn't have the modifier.</summary>
+    internal static bool Has(string modifierId, string effectId) =>
+        Load().TryGetValue(modifierId, out var effects) && effects.Any(e => (string?)e["effectId"] == effectId);
+
     internal static void WarnAboutMissing()
     {
         Load();

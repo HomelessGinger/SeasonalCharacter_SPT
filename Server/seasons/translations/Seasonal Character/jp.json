@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Japanese. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "アドオンのルールです。",
+  "The season's rules.": "このシーズンのルールです。",
+  "The seasons' rules.": "これらのシーズンのルールです。",
+  "Click one with a checkbox to switch it off for this character.": "チェックボックス付きのルールは、クリックするとこのキャラクターでは無効になります。",
+  "Click one to switch it off for this character.": "ルールをクリックすると、このキャラクターでは無効になります。",
+  "You can change this later in Character > Skills > Modifiers.": "後から「キャラクター > スキル > モディファイア」で変更できます。",
+  "This can't be changed later.": "後から変更することはできません。",
+  "ADD-ONS": "アドオン",
+  "Deadline missed": "期限切れ",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "選択できるモディファイアがありません。このまま続けるか、戻ってシーズンを選択してください。",
+  "You selected zero seasons.": "シーズンは選択されていません。",
+  "You selected {0} as your only season.": "選択したシーズンは「{0}」のみです。",
+  "You selected {0}.": "選択したシーズン：{0}。",
+  "Only modifiers from your add-ons will appear in the selection screen.": "選択画面にはアドオンのモディファイアのみが表示されます。",
+  "No modifiers will be applied.": "モディファイアは適用されません。",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "選択画面にはこのシーズンとアドオンのモディファイアのみが表示されます。",
+  "Only modifiers from this season will appear in the selection screen.": "選択画面にはこのシーズンのモディファイアのみが表示されます。",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "選択画面にはこれらすべてのシーズンとアドオンのモディファイアが表示されます。",
+  "Modifiers from all these seasons will appear in the selection screen.": "選択画面にはこれらすべてのシーズンのモディファイアが表示されます。",
+  "YOUR SEASONS": "あなたのシーズン",
+  "YOUR SEASON": "あなたのシーズン",
+  "CONTINUE": "コンティニュー",
+  "BACK": "戻る",
+  "CHOOSE A SEASON": "シーズンを選択",
+  "Pick one to play it as it was, or several to mix them.": "1つ選べば当時のまま、複数選べば組み合わせてプレイできます。",
+  "{0} common and {1} personal modifiers": "コモンモディファイア {0} 個、パーソナルモディファイア {1} 個",
+  "SEASON {0}": "シーズン {0}",
+  "CUSTOM SEASON": "カスタムシーズン",
+  "Always available": "いつでも利用可能",
+  "No season selected.": "シーズンが選択されていません。",
+  "{0}, with its own values.": "{0}（本来の数値）。",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "シーズンの組み合わせ。シーズンによって異なるモディファイアは、どちらを使うか選べます。",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "「{0}」は外せないため、キャラクターは「{1}」を維持する必要があります。",
+  "Season stays": "シーズンは維持されます",
+  "You can't remove this again later: {0}.": "次のモディファイアは後から外せません：{0}。",
+  "Save anyway?": "それでもセーブしますか？",
+  "Permanent modifier": "永続モディファイア",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "問題が発生しました。詳細は BepInEx/LogOutput.log を確認してください。プレイを続ける前にゲームを再起動してください。",
+  "Modifiers not saved": "モディファイアはセーブされていません",
+  "POINTS LEFT: {0}": "ポイント：{0}",
+  "EDIT": "編集",
+  "SAVE": "保存",
+  "CANCEL": "キャンセル",
+  "SEASONS": "シーズン",
+  "{0} common, {1} personal": "コモン {0} 個、パーソナル {1} 個",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "ピッキング中 {0:F1}",
+  "Pick the lock": "ピッキングする",
+
+  // The Scav side
+  "This character can't play as a Scav": "このキャラクターは Scav としてプレイできません",
+
+  // On the cards
+  "Always on": "常に有効",
+  "Add-on": "アドオン",
+  "Can't be removed later": "後から外せません",
+  "Restart the game to get its tasks": "タスクの追加にはゲームの再起動が必要です",
+  "Ending reached in time. This character is safe": "期限内にエンディングに到達しました。このキャラクターは安全です",
+  "Missed. This is a backup, so it won't be wiped again": "期限切れ。これはバックアップなので、再びワイプされることはありません",
+  "Time ran out. This character is wiped at the next game start": "時間切れ。このキャラクターは次回のゲーム起動時にワイプされます",
+  "Deadline: {0} ({1})": "期限：{0}（{1}）",
+  "The Flea Market is open": "フリーマーケットは解放されています",
+  "Stays closed because of another modifier": "別のモディファイアにより閉鎖中のままです",
+  "Opens by {0} ({1})": "{0} までに解放（{1}）",
+  "Restart the game for its task.": "タスクの追加にはゲームの再起動が必要です。",
+  "{0} of {1} liters.": "{0} / {1} リットル。",
+  "MMMM d, yyyy, HH:mm": "yyyy/MM/dd HH:mm",
+  "{0} days left": "残り {0} 日",
+  "{0} hours left": "残り {0} 時間",
+  "{0} minutes left": "残り {0} 分",
+  "about a minute left": "残り約 1 分",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "サーバーが認識できないリクエストがゲームから送信されました。MOD のクライアント側とサーバー側は同じバージョンですか？",
+  "This profile has no character yet.": "このプロファイルにはまだキャラクターがいません。",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "一部のモディファイアはサーバーにもう存在しません。ゲームを再起動してください。",
+  "{0} can't be removed.": "「{0}」は外せません。",
+  "{0} is always on in {1}.": "「{0}」は「{1}」では常に有効です。",
+  "{0} is from {1}, so the character has to keep that season.": "「{0}」は「{1}」のものなので、キャラクターはそのシーズンを維持する必要があります。",
+  "{0} can only be picked for a new character.": "「{0}」は新しいキャラクターでのみ選択できます。",
+  "{0} is from a season this character doesn't have.": "「{0}」は、このキャラクターにないシーズンのものです。",
+  "{0} needs {1}.": "「{0}」には「{1}」が必要です。",
+  "You can only have one version of {0}.": "「{0}」は1つのバージョンしか選択できません。",
+  "The modifiers cost {0} more points than you have.": "モディファイアのコストが所持ポイントを {0} ポイント超えています。",
+  "{0} and {1} can't be combined.": "「{0}」と「{1}」は同時に選択できません。",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0} は期限までにエンディングに到達できず、ワイプされました。バックアップがあります。もう一度 {0} でプレイするには、ゲームとサーバーを終了し、ファイルを {1} から {2} にコピーしてください。新しいキャラクターは置き換えられます。",
+  "Traders don't repair anything for this character.": "このキャラクターはトレーダーにアイテムを修理してもらえません。",
+  "The Flea Market is open to you.": "フリーマーケットが解放されました。",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "他の連中が十分な燃料を持ってきた。トラックは走り出したし、フリーマーケットもお前に解放されたぞ。",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}：{1} リットル",
+  "a day": "1 日",
+  "{0} days": "{0} 日",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "今、フリーマーケットでは誰も取引していない。物資を運んでいたトラックは俺たちのものだが、今は止まったままだ。燃料を {0} リットル持ってきてくれれば、また走り出す。",
+  "{0}. Only full tanks count, and you can mix them.": "{0}。満タンの燃料タンクだけが対象だ。種類は混ぜても構わない。",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "集めているのはお前だけじゃない。待つ方がいいなら、お前がここに来てから {0}後には他の連中が十分な量を集めているだろう。",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "満タンの燃料タンクで {0} リットルだ。ドライバーたちに準備するよう伝えておく。",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "これで {0} リットルだ。トラックは走り出したし、フリーマーケットもお前に解放されたぞ。",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "{0} を渡す（リソース 100%、1 個あたり {1} リットル）",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "トレーダーの再入荷まで、このアイテムは {0} 個までしか購入できません。",
+  "The Flea Market isn't open to this character yet.": "このキャラクターにはまだフリーマーケットが解放されていません。",
+  "The Flea Market doesn't take this currency.": "フリーマーケットではこの通貨を使用できません。",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "{location} で失くした保険付きの装備を捜索中だ。追って連絡する。",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "{date} の {time} に失くした保険付きの装備だ。保管期限が切れる前に受け取ってくれ。",
+  "None of the gear you insured could be found on {location}.": "お前が保険を掛けた装備は、{location} では一つも見つからなかった。",
+  "Nobody comes back from {location} with insured gear. It's gone.": "{location} から保険付きの装備を持ち帰れる奴はいない。もう戻ってこないぞ。",
+  "The storage time of your insured gear is over.": "保険付きの装備の保管期限が切れた。",
+  "The insurance from {date} at {time} is settled.": "{date} の {time} の保険は処理が済んだ。"
+}

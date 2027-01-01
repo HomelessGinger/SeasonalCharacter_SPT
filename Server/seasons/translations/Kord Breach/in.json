@@ -1,0 +1,294 @@
+{
+  // The tasks and modifiers of Kord Breach in Indonesian. Most of the modifiers have the game's own texts. The rest is machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Tanpa Asuransi",
+  "69c41a19cd28c936320a7523 description": "• Barang tidak bisa diasuransikan sebelum raid",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Tukang",
+  "69c41a86383fc5c9ad03f3d5 description": "• Waktu perakitan barang berkurang 50%\n• Keahlian Perakitan dimulai dari level 51",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "PMC Berpengalaman",
+  "69c41adf883efd5e3b09ccae description": "• Karaktermu mendapatkan 25% lebih banyak pengalaman",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Kelangkaan Armor",
+  "69ce5d9296f3b267fa08f137 description": "• Para pedagang di seluruh Tarkov mengalami kelangkaan armor",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• Operatif Black Division dapat ditemui di lokasi tertentu",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Tugas Kord Breach",
+  "3341473f14047c8323e617a0 description": "• Tugas-tugas musim ini tersedia, dimulai dengan Uninvited Guests - Part 1 dari Prapor\n• Membutuhkan Black Division",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Tanpa FiR untuk Persembunyian",
+  "69ce5eb3e4b79de94a0d78c8 description": "• Barang di area Persembunyian tidak harus berstatus Ditemukan saat Raid",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofilia",
+  "69c3cd003ffdba4e68086bd7 description": "• Kemungkinan pendarahan meningkat 25%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporosis",
+  "69c3cddcfb79911cf20022d6 description": "• Kemungkinan patah tulang meningkat 25%\n• Kerusakan akibat jatuh dari ketinggian meningkat 20%",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Aduh, Sakit!",
+  "69c3d036042c81ad9209eeae description": "• Setiap penggunaan perlengkapan medis menghabiskan 25% lebih banyak sumber daya",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Tidak Kompeten",
+  "69c3d21749d7d7c520026425 description": "• Semua keahlian karakter naik level 25% lebih lambat (Kecuali keahlian Senapan Bolt-action)\n• Level semua keahlian karakter dibatasi hingga 30 (Kecuali Perakitan)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipsia",
+  "69c3d2acfe3c5632e4045fe8 description": "• Hidrasi berkurang 15% lebih cepat",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Sindrom Kelelahan Kronis",
+  "69c3d35feaf97663fb0bb367 description": "• Energi berkurang 20% lebih cepat",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Kekosongan Kepribadian",
+  "69c3d43030f896ebef0ed357 description": "• Keahlian Karisma tidak dapat ditingkatkan\n• Semua barang pedagang 20% lebih mahal",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Setelah terkena kondisi Luka Baru, kondisi ini tidak dapat dihilangkan hingga raid berakhir",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alergi",
+  "69c3d6a9af28f094100fe128 description": "• Menjadi alergi terhadap 3 item acak dari kategori Perbekalan atau Obat-obatan",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Tanpa Pasar Loak",
+  "69c3da8fc0e4deb02605f3c9 description": "• Perdagangan antarpemain di Pasar Loak dinonaktifkan",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Pelari Maraton",
+  "69c3e8d8af28f094100fe130 description": "• Stamina lengan dan kaki berkurang 20% lebih lambat",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Penghuni Semak",
+  "69c405a9d7a7b2ca660e0c56 description": "• Suara yang dihasilkan dan perlambatan gerakan saat berjalan di antara vegetasi berkurang 75%",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Saatnya Minum Jus",
+  "69c406731d8aec4a2b0551bd description": "• Meminum jus memberikan efek pereda nyeri selama 60 detik",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Upeti Jalanan",
+  "69c40cb782362c4aff041510 description": "• Seminggu sekali, beberapa Scav membayar uang perlindungan kepadamu",
+  "69c40cb782362c4aff041510 mail": "Beberapa Scav setempat menitipkan ini untukmu. Katanya demi menjaga perdamaian.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Penembak Tarkov",
+  "69c40e131f8903ce7a06984c description": "• Kecepatan peningkatan level keahlian Senapan Bolt-action meningkat 100%\n• Keahlian Senapan Bolt-action dimulai dari level 25",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Diet",
+  "69c40f9f9b5263783d0fe51d description": "• Semua perbekalan menghabiskan 50% lebih sedikit sumber daya",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofilia",
+  "69c4116a383fc5c9ad03f3d1 description": "• Kemungkinan pendarahan berkurang 25%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hipodipsia",
+  "69c411d8883efd5e3b09ccab description": "• Hidrasi berkurang 20% lebih lambat",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifagia",
+  "69c412519b5263783d0fe520 description": "• Energi berkurang 20% lebih lambat",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Tulang Kuat",
+  "69c41632d7a7b2ca660e0c59 description": "• Kemungkinan patah tulang berkurang 25%\n• Kerusakan akibat jatuh dari ketinggian berkurang 20%",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Kaki Ketiga",
+  "69ce62886e199f4bbe0ab19b description": "• Kecepatan gerak berkurang 1%\n• Harga barang di Therapist 5% lebih murah",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protokol Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Langsung mendapatkan Kontainer Pengaman Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protokol Kappa: kontainer pengamanmu terlampir. Jangan sampai hilang.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Berbakat",
+  "6a578102e7737aa469066518 description": "• Pengalaman keahlian yang diperoleh meningkat 30%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Beruntung",
+  "6a5789f713792e2c7c0d2a5b description": "• Keberuntungan berpihak pada mereka yang berani!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Sial",
+  "6a578ac032cea863f505beed description": "• Kesialanmu terkadang bisa berakibat sangat buruk",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Kelelahan",
+  "69c3ce913ffdba4e68086bdb description": "• Stamina lengan dan kaki pulih 20% lebih lambat\n• Stamina lengan dan kaki berkurang 10",
+  // Safecracker
+  "69c405332f253132020be099 name": "Pembobol Brankas",
+  "69c405332f253132020be099 description": "• Kunci mekanis memiliki peluang 25% untuk tidak kehilangan daya tahan saat digunakan",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Nostalgia Pelaut",
+  "69c40ae21d8aec4a2b0551c2 description": "• Memakan ikan kaleng memberikan efek regenerasi kesehatan (+2) selama 30 detik",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Masa Muda",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Energi berkurang 20% lebih lambat\n• Stamina lengan dan kaki meningkat 10",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Hercules",
+  "69c410831f8903ce7a06984f description": "• Keahlian Kekuatan dan Daya Tahan dimulai dari level 15",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Pelari Cepat",
+  "69c41111cd28c936320a7520 description": "• Kecepatan berlari meningkat 5%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Rata-Rata",
+  "69ce64064e0a1c7ca20781d3 description": "• Semua keahlian karakter ditetapkan pada level 25 dan tidak bisa dinaikkan lagi (Kecuali keahlian Perakitan)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Kuda Hitam",
+  "6a578b8c5372fb646802e5fa description": "• Kamu memulai musim lebih lambat daripada yang lain, tetapi belum saatnya menganggapmu kalah.\n• +4 Poin Modifier tambahan.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Kontainer Pengaman Rusak",
+  "69c3da13eaf97663fb0bb36d description": "• Kontainer pengaman hanya dapat diisi dengan uang tunai, kunci, dogtag, perlengkapan khusus, kontainer tertentu, dan dokumen Battle Pass",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Poin Gratis",
+  "8ed9fdc437c1844129fcff30 description": "• Cheat: memberikan 10000 poin dan tidak ada efek lainnya",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "Ah, kau rupanya. Senang melihatmu masih hidup... Ada yang menghabisi orang-orangku, satu regu sekaligus, paham? Mereka lenyap begitu saja. Dan tidak ada yang mengajukan tuntutan apa pun! Bajingan yang bertanggung jawab pasti akan kutemukan, jangan ragukan itu. Tapi sekarang aku punya urusan yang tidak bisa ditunda. Bisa bantu aku? Yang paling mendesak adalah sebuah peralatan teknis yang harus kukirim dari pesisir ke seorang klien di utara. Rencananya, anak buahku mengambilnya dari seorang kontak di pelabuhan lalu menyerahkannya ke sopir BTR. Tapi tidak ada kabar dari mereka! Bisa kau cari anak buahku, atau setidaknya paketnya? Kurasa mereka diserang di suatu tempat di sepanjang pantai, jadi mulailah mencari dari sana.",
+  "6a4f528221e50974ab006f6f finishMessage": "Terima kasih sudah menuntaskan pekerjaannya. Klien itu sudah lama menunggu peralatannya. Sekarang kita bisa lanjut ke bagian kedua dari kekacauan ini dan mencari tahu siapa yang memburu anak buahku.",
+  "6a4f536ffbc8e969860a978a": "Temukan Case with military equipment di Shoreline",
+  "43384ffe92152c7b498be62e": "Periksa gubuk di dekat menara Sordi di Shoreline",
+  "807bed5ed66e720e558e2701": "Periksa lantai dua stasiun cuaca di Shoreline",
+  "d700eb38581b05048f9afceb": "Periksa pembangkit listrik tenaga air di Shoreline",
+  "b15d5ea68b9bec9b2a795ef6": "Bawa Case with military equipment ke BTR Driver",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Anak muda. Anda pasti sudah mendengar bahwa sebuah tim spesialis dari PMC yang tidak dikenal mulai beroperasi di Tarkov. Menurut informasi saya, mereka tidak berafiliasi dengan faksi lokal mana pun, sehingga mereka berpotensi berguna. Saya ingin menjalin kontak dengan mereka mengenai suatu urusan. Saya tidak bisa mengungkapkan detailnya, dan saya tidak akan meminta Anda bernegosiasi. Saya hanya perlu Anda mengantarkan surat berisi tawaran saya. Tinggalkan surat itu di meja resepsionis di lantai dua kantor pusat TerraGroup. Usahakan jangan menarik perhatian. Dalam keadaan apa pun, jangan menggunakan suar sinyal atau berpapasan dengan sopir Skier! Pilihan terbaik Anda adalah pergi melalui lorong bawah tanah di bawah gedung tinggi di dekat sana, atau lewat bekas pos pemeriksaan darurat Emercom. Dan tentu saja, isi surat itu rahasia. Saya akan tahu kalau Anda mencoba membukanya.",
+  "6a4f83001b7350af050b2e1f finishMessage": "Anda meninggalkan surat itu di tempat yang benar, bukan? Belum ada yang menghubungi saya... Tapi itu bukan lagi urusan Anda. Ini imbalan Anda.",
+  "e11c872b9d943ead62ce13d4": "Sembunyikan surat Therapist di meja resepsionis di lantai dua kantor TerraGroup di Ground Zero (Dalam satu raid)",
+  "33b5da213c796b5334f98eab": "Keluar dari lokasi melalui titik ekstraksi Tangga Basement Nakatani atau Pos Pemeriksaan Darurat (Dalam satu raid)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "Prapor sudah menjelaskan semuanya padamu. Aku mendengar banyak tembakan dari arah pantai, jadi aku tidak akan terlalu berharap anak buahnya selamat. Aku menunggumu membawa peti itu. Ini kiriman penting!",
+  "6a4f53f6be2cd3a87c0b708d finishMessage": "Terima kasih bantuannya. Kalau bukan karena kau, aku pasti masih berusaha membereskan urusan dengan klien itu...",
+  "6a4f54977f8bf26ebdf5efd0": "Dapatkan dan serahkan Case with military equipment",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Baiklah, saatnya mengumpulkan informasi soal bangsat-bangsat pengisap kontol ini. Kau sendiri belum pernah bertemu mereka di lapangan, kan? Ah, lupakan. Mungkin juga tidak banyak yang bisa kau ceritakan. Yang aku tahu, mereka bukan BEAR atau USEC, dan mereka terutama mengincar fasilitas-fasilitas TerraGroup. Tapi semua itu perlu kupastikan. Bisa kau pasang pengawasan di sepanjang rute yang kemungkinan mereka pakai? Dari yang kudengar, mereka menghindari area terbuka, jadi pergilah ke kota dulu. Peluangmu menemukan sesuatu lebih besar di sana. Dan periksa pantai juga. Entah bagaimana, para bajingan itu berhasil menyergap timku di sana...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "Sudah pilih tempat yang bagus? Yah, semoga saja ada yang terpancing. Satu lagi timku dari kota baru saja hilang kontak, jadi kuperintahkan semua yang lain untuk tiarap dulu. Sekarang kita cuma bisa menunggu dan melihat apa yang tertangkap kameramu.",
+  "9701faf1cae457c0831ac231": "Pasang Kamera WI-FI di truk Ural di dekat pembangkit listrik tenaga air di Shoreline",
+  "3f957c309e835aced460c597": "Pasang Kamera WI-FI di ekskavator di tepi sungai kecil dekat markas penyelundup di Shoreline",
+  "bcee43762846c3c9313c161a": "Pasang Kamera WI-FI di kabin truk kargo di dekat Jalan Mira di Ground Zero",
+  "2e9c4cbd357ef2a577373b10": "Pasang Kamera WI-FI di bus kuning di dalam terowongan bawah tanah di Ground Zero",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "Akhirnya ada kabar baik, anjing! Para keparat itu tertangkap beberapa kamera di kota. Satu regu penuh berpakaian hitam, perlengkapannya jelas bukan buatan Rusia, tapi kelihatannya juga bukan perlengkapan USEC. Artinya ada yang memasukkan mereka lewat perbatasan, dan sudah pasti mereka tidak datang ke sini dengan niat baik. Kita harus melawan balik sebelum mereka memutus semua rute kita. Bisa kau bawakan aku sebagian perlengkapan mereka? Aku punya teman yang paham barang-barang begini. Mungkin dia bisa memberi tahu dengan siapa kita akan berperang. Aku butuh pelindung tubuh atau rig dada mereka.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Kerja bagus. Kurasa saat ini tidak ada orang selain kau yang sanggup menjatuhkan petarung seperti itu. Makin cepat kita tahu di mana tentara macam ini dilatih, dan bajingan mana yang memutuskan mengirim mereka ke Tarkov, makin baik... Siapa pun dalang di balik ini punya banyak sumber daya dan ambisi yang lebih besar lagi.",
+  "2d440023af8086eaf7206d6e": "Serahkan plate carrier Black Division apa pun",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "Kau tidak memburu orang-orang berbaju hitam itu lagi, kan? Kita sudah terbenam dalam tai... Begitu perlengkapan mereka kuserahkan, aku langsung ditelepon. Dari petinggi paling atas. Mereka menyuruhku tidak ikut campur, tidak menyerang unit itu, dan mencopot semua titik pengamatan. Lalu siapa yang akan bertanggung jawab atas orang-orangku yang tewas, hah? Coba bilang, apa tikus-tikus garis belakang itu mau turun tangan menggantikan yang mati? Tapi aku tidak bisa berbuat apa-apa, bangsat! Kalau kita terus menggali, akan ada akibatnya. Mereka mengatakannya dengan sangat jelas. Mereka bisa melenyapkanku beserta semua yang sudah kubangun, lalu mengunyahmu sekalian sebagai camilan. Jangan ragukan itu sedetik pun. Jadi kamera-kamera itu harus dicopot. Bisa kau urus?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "Semua ini jadi berantakan setengah mati, tapi mau bagaimana lagi. Tetap merunduk dan tetap hidup. Dengan adanya para tamu ini, Tarkov baru saja menjadi jauh lebih berbahaya.",
+  "2cc00f0e2608d1376c4da18c": "Ambil kembali Kamera WI-FI dari truk Ural di dekat pembangkit listrik tenaga air di Shoreline",
+  "41a3c9245c20c115c5f97930": "Serahkan kamera",
+  "597820c48cd85c65eb5801d8": "Ambil kembali Kamera WI-FI dari ekskavator di tepi sungai kecil dekat markas penyelundup di Shoreline",
+  "a941ca3d691f19b368fe1ff7": "Serahkan kamera",
+  "e6e92d21587a2029cfae1e2c": "Ambil kembali Kamera WI-FI dari kabin truk kargo di dekat Jalan Mira di Ground Zero",
+  "a26b040febcd3dbb08a2fbb2": "Serahkan kamera",
+  "0970c1d42ad446ba3262f52d": "Ambil kembali Kamera WI-FI dari bus kuning di dalam terowongan bawah tanah di Ground Zero",
+  "73ed6fc3ac62ebf0e60bd1ba": "Serahkan kamera",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "Halo, saudaraku! Aku bahkan tidak akan bertanya apa kau sudah bertemu para \"tamu\" berseragam hitam itu. Kuduga kau datang ke sini bukan kebetulan. Kau tahu aku bakal punya pekerjaan untukmu soal ini, kan? Dari setiap contoh yang sampai ke tanganku, jelas orang-orang ini bukan main-main. Jadi tidak heran aku kebanjiran orang yang mencari perlengkapan dengan fitur yang sama, atau setidaknya kamuflase yang sama... Bodoh sekali kalau kesempatan seperti ini kulewatkan. Aku butuh koleksi lengkap dari semua yang mereka pakai. Kalau itu sudah ada, aku bisa membuat versiku sendiri, atau mungkin bahkan membuat salinan persis dari seluruh perlengkapan mereka. Dan jangan khawatir, kau yang pertama kali bakal mendapatkannya! Asal jangan kecewakan aku, oke?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "Nah, ini baru mantap! Meskipun agak aneh pelat pelindungnya tidak ada... tapi itu cuma detail kecil. Yang penting kau membawakan semua yang kubutuhkan. Terima kasih! Sekarang giliranku bekerja. Mampirlah lagi nanti, aku akan punya sesuatu yang baru untukmu.",
+  "e534660821534451853aebb2": "Serahkan barang yang ditemukan dalam raid: Pembawa Plat M.A.S.S. Pertama yang Dioptimalkan Spear Siege-R (Divisi Hitam)",
+  "ce00911289ec8df9089e8ca4": "Serahkan barang yang ditemukan dalam raid: Pembawa Pelat Spiritus Systems LV-119 (Divisi Hitam V2)",
+  "746a15b17a648b33b001fd52": "Serahkan barang yang ditemukan dalam raid: Pembawa Pelat FCPC V5 Ferro Concepts (Divisi Hitam)",
+  "6aa3298a1eb459458d3a6146": "Serahkan barang yang ditemukan dalam raid: Pembawa Pelat Spiritus Systems LV-119 (Divisi Hitam V1)",
+  "bc4c612bb38b06f356062ea4": "Serahkan barang yang ditemukan dalam raid: Tas Ransel Modular Tasmanian Tiger 45 Plus (MultiCam Hitam)",
+  "0d6a133957c64933c0a37b02": "Serahkan barang yang ditemukan dalam raid: Paket Serangan 2 Hari Mystery Ranch (Hitam)",
+  "bcd585f6a4836f5fb909cf38": "Serahkan barang yang ditemukan dalam raid: Mystery Ranch NICE Frame Load Sling",
+  "e60d28d93dbdd9295d743ffc": "Serahkan barang yang ditemukan dalam raid: Masker gas Avon M53A1",
+  "36d35905b8ff8bbda1fffd41": "Serahkan barang yang ditemukan dalam raid: Respirator SOTR Gentex Ops-Core",
+  "383f1df1b09f18b7f2e9e68e": "Serahkan barang yang ditemukan dalam raid: Kacamata balistik Gatorz Specter MILSPEC",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Kau pasti sudah dengar soal pemain baru dalam konflik kecil di Tarkov. Pekerjaan macam ini tidak akan kutawarkan ke sembarang orang, tapi unit itu menarik perhatianku, dan aku mau informasi langsung dari sumbernya. Di situlah kau dibutuhkan. Sejauh ini, orang-orangku belum berhasil mencegat satu pun petarung mereka. Seolah-olah mereka selalu berada di posisi yang lebih kuat, dan tidak pernah bisa disergap saat lengah... Artinya risiko buatmu akan lebih tinggi dari biasanya. Tapi aku mau tahu lebih banyak soal tujuan dan rencana mereka, dan beda dengan Prapor, tidak ada yang bisa menyuruhku mundur. Hal pertama yang kita butuhkan adalah menyadap komunikasi mereka. Untuk itu, aku perlu kunci enkripsi terbaru yang dibawa para pemimpin regunya. Menurutmu kau bisa mendapatkannya?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "Sudah berapa lama kau membawa-bawa itu? Sebentar lagi juga kedaluwarsa. Serahkan. Akan kupanggil kau setelah aku mengumpulkan lebih banyak informasi.",
+  "622bbb73975c1f929ffe0461": "Dapatkan Black Division encryption keys",
+  "bf0f91f318d9dfec67f4430e": "Serahkan barang yang ditemukan",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "Kode-kodemu ternyata berguna, jadi kau pantas dapat sedikit imbalan. Operator radio mereka cukup cepat menyadari ada sinyal tak berizin, lalu mereka menghentikan semua komunikasi radio. Tapi setidaknya sekarang ada yang bisa kita kerjakan. Unit itu menjalankan beberapa operasi sehari. Setiap operasi yang kita sadap berkaitan dengan pengangkutan dokumen dan material TerraGroup. Mereka juga membahas penghancuran beberapa fasilitas yang keberadaannya bahkan tidak kuketahui. Tapi bisa jadi saat itu mereka sudah menemukan penyadapannya dan menyuapi kita omong kosong. Bagaimanapun, sekarang aku butuh sampel dari material yang mereka coba bawa keluar dari kota. Kita perlu tahu apakah data ini memang layak dibayar dengan sumber daya kita. Bawakan aku sesuatu yang berharga, dan kau tidak akan kecewa dengan imbalannya.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Jadi tas macam ini yang mereka pakai untuk memindahkan dokumen rahasia? Sepertinya mereka mengangkut begitu banyak material sampai kontainer aman pun tidak cukup lagi. Atau mungkin mereka pikir tas ini memberi peluang lebih besar untuk menyelundupkan sebagian data lewat perbatasan. Mana kutahu, anjing. Jangan menghilang. Masih banyak pekerjaan untukmu.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Temukan Briefcase with documents dalam raid",
+  "196db518c2a763fcf0be5674": "Serahkan barang yang ditemukan",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Aku suka dokumen yang kau bawakan. Tapi di perangkat penyimpanan digital pasti ada jauh lebih banyak informasi, dan perangkat itu pasti ikut dievakuasi bersama map-map kecil itu. Mungkin malah diberi label atau disegel. Untuk saat ini aku belum mau mempertaruhkan orang-orangku sendiri, jadi pekerjaan ini milikmu. Kurasa peluangmu menemukan kamp mereka tidak besar, jadi rencananya tetap sama: cegat mereka di area yang sudah kau kenal, dan berharaplah dapat tangkapan bagus. Bawakan aku setiap hard drive berisi data yang kau temukan. Ada pertanyaan?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "Cukup untuk sekarang. Jadi bertanya-tanya, apa masih ada yang tersisa di fasilitas-fasilitas TerraGroup setelah para operator itu selesai menjarahnya. Dengan data sebanyak ini, jelas mereka sudah punya informasi terperinci soal setiap fasilitas TerraGroup: lokasi, kode akses, dan semua yang lain. Hal-hal yang aku pun tidak punya. Dan rumor soal fasilitas tak dikenal di wilayah ini? Ternyata bukan omong kosong.",
+  "dc0650d0b2509bcdcfbae996": "Dapatkan beberapa 14-4 KORD SSD",
+  "acce49e5f6c8740328a5d758": "Serahkan informasi intelijen yang ditemukan",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "Saatnya pekerjaan serius. Aku berhasil menentukan lokasi salah satu fasilitas yang tidak diketahui siapa pun kecuali para operator itu. Dan kalau perhitunganku benar, mereka sendiri belum ke sana. Aku mengirim orang-orangku sendiri ke fasilitas itu. Kau tidak benar-benar mengira aku akan membiarkanmu masuk ke dalam operasiku, kan? Jangan khawatir, aku tetap punya pekerjaan untukmu. Ambil saja, kau tidak akan menyesal. Supaya anak buahku bisa masuk dan keluar dengan mulus, kita harus mengalihkan perhatian para operator itu dan membuat sedikit kekacauan. Kurasa sekarang kau sudah mengumpulkan cukup banyak perlengkapan mereka? Pakai itu untuk mengacaukan operasi mereka.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Itu persis yang kubutuhkan. Orang-orangku sudah bergerak, tapi bagianmu sudah kusisihkan sejak awal, jadi silakan ambil. Satu hal lagi. Anak buahku mungkin butuh seseorang untuk menjaga punggung mereka, jadi sebaiknya kau tetap bisa dihubungi.",
+  "f8e9707d2ac1adeb9fe83707": "Bunuh operator Black Division sambil mengenakan plate carrier Black Division",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "Untung kau tidak menghilang. Meski sudah kau bantu, entah bagaimana mereka tetap memergoki orang-orangku. Semuanya terbunuh dalam perjalanan pulang, saat melintasi bagian rute yang melewati jantung pusat kota. Tapi sebelum itu terjadi, timku melaporkan bahwa mereka menemukan laptop tangguh yang dilindungi pengamanan serius. Saat diserang, anak buahku seharusnya menyembunyikannya di salah satu tempat penyimpanan rahasia di pusat kota itu. Aku tidak punya alasan untuk meragukan mereka, jadi perangkat itu seharusnya masih di sana. Periksa tempat-tempat penyimpanan itu, temukan laptopnya, dan bawa kepadaku. Apa pun yang tersimpan di fasilitas TerraGroup yang disegel seperti itu pasti sangat berharga, meskipun tidak secara langsung.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "Kau tidak melihat mayat orang-orangku di dekat tempat penyimpanan itu? Berarti mereka berhasil memancing para operator itu menjauh sebelum tumbang. Itu bagus. Aku bukan penipu murahan. Kalau aku membuat kesepakatan, aku menepatinya. Imbalanmu sudah menunggu. Ambil sana.",
+  "6a4f64f1ca96a0831f08433a failMessage": "Untung aku tidak pernah menaruh kepercayaan pada orang luar. Kau punya kesempatan langka untuk bekerja denganku, dan kau mengacaukannya gara-gara omong kosong naif yang dicekokkan Mechanic padamu. Seharusnya sudah kuduga. Enyah kau, tentara bayaran.",
+  "b90d51bef00228bca2339d1a": "Temukan laptop di tempat penyimpanan rahasia Fence di Streets of Tarkov",
+  "0a8398bd9116a29b5e1e703d": "Serahkan barang yang ditemukan",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Halo. Aku tahu belakangan ini kamu bekerja dengan Fence. Aku tidak akan menceramahimu soal risiko berurusan dengannya, tapi ada sesuatu yang harus kusampaikan. Entah bagaimana, dia berhasil menemukan lokasi fasilitas TerraGroup yang tidak pernah disebutkan di mana pun, dan sekarang dia mengangkut material dan peralatan dari sana. Pikirkan apa yang mungkin tersembunyi di tempat seperti itu, kalau eksperimen pada manusia dan virus mematikan saja lebih mudah terungkap daripada fasilitas rahasia ini. Fence sudah lama berhenti peduli pada dunia luar, dan jujur saja, aku sendiri juga tidak lagi merasa menjadi bagian darinya. Tapi bukan berarti akal sehat boleh dibuang. Menyerahkan material seperti ini ke tangan orang yang akan menjualnya kepada siapa pun yang mau membayar adalah risiko yang sangat besar. Kalau mau, baca dulu dokumen-dokumen itu sendiri. Aku akan memberimu kunci-kunci untuk mencoba membobol enkripsinya. Kuharap kamu akan membuat pilihan yang tepat dan membawa laptop itu kepadaku.",
+  "6a4f658002d214b87f065c47 finishMessage": "Aku senang kamu ada di pihakku. Sempat kukira kamu benar-benar akan menjual data itu ke Fence. Jujur saja, aku tidak akan heran, melihat ke mana arah dunia ini... Tapi orang-orang sepertimu memberiku harapan bahwa kita mungkin masih bisa memperbaiki sebagian dari semua ini tanpa saling membunuh dalam prosesnya.",
+  "6a4f658002d214b87f065c47 failMessage": "Aku tidak percaya kamu membuat pilihan itu dengan sadar. Mungkin kamu terburu-buru, atau mungkin kamu meremehkan akibatnya. Sekarang kita hanya bisa berharap fasilitas itu dan data di dalamnya dirahasiakan karena alasan lain, bukan karena betapa berbahaya atau pentingnya semua itu. Meskipun, sejujurnya, aku sendiri tidak memercayainya...",
+  "229d1a927bbc1d087b6cf9d5": "Dekripsi data dari laptop fasilitas rahasia",
+  "40c8444efce3b3feaccd4de1": "Baca data yang dipulihkan dari laptop Fence",
+  "877b551afd428c25d30b94ba": "Serahkan laptop",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Halo. Aku tidak bisa mengabaikan ini lagi. Belum lama ini kita membicarakan material yang dibawa keluar Black Division dari Tarkov. Waktu itu kamu sudah mengambil keputusan, tapi sekali lagi aku meminta bantuanmu. Menurut informasiku, para operator ini sudah mengusir semua pasukan lain dari laboratorium TerraGroup, dan sekarang mereka rutin kembali ke sana. Mungkin mereka mencari sesuatu, atau mungkin mereka menguras habis tempat itu. Yang mana pun, bagi kita itu hanyalah risiko. Bagaimana kalau satu-satunya alasan kota ini belum rata dengan tanah adalah sebuah map abu-abu biasa berisi rumus kimia? Aku lebih suka tidak menguji teori itu secara langsung. Kita harus membersihkan fasilitas itu, atau setidaknya memperlambat operasi Black Division. Aku akan menyediakan sumber daya apa pun yang kubisa, tapi aku perlu kamu terlibat langsung.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Aku tidak tahu seberapa besar kita mengubah keseimbangan kekuatan secara keseluruhan. Yang jelas, ini bukan saatnya lengah. Aku akan berusaha sebaik mungkin mencari tahu lebih banyak tentang bagaimana pasukan mereka dikoordinasikan. Kamu akan kukabari begitu aku menemukan petunjuk yang menjanjikan.",
+  "40180d6f502dd8d90f687a9d": "Bunuh operator Black Division di The Lab",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Mari, duduklah, tidak ada gunanya berdiri saja... Kau tidak bertemu tentara berbaju hitam itu dalam perjalanan ke sini, kan? Bagus. Belum lama ini Partisan berpapasan dengan mereka saat mundur, nyaris tidak selamat. Harus ada yang dilakukan terhadap mereka, kalau tidak ini akan berakhir buruk. Dan aku bukan bicara soal penjarahan seperti yang dilakukan para Scav. Ini ancaman yang jauh lebih serius. Tentara-tentara itu lebih berbahaya daripada siapa pun yang pernah kita hadapi. Justru karena itu, menghadapi mereka secara langsung adalah kesalahan. Bukan tanpa alasan pemburu memasang jebakan, alih-alih menyerbu serigala dengan pisau. Tentara-tentara ini terus menyisir sekitar resor kesehatan kita di sini. Di sanalah kita akan menghantam mereka. Aku perlu kau memasang bahan peledak TNT di setiap pintu masuk ke area itu. Partisan akan mengambil posisi di hutan terdekat dan menghabisi kelompok itu setelah ledakannya menuntaskan tugasnya.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "Sepertinya aku sendiri mendengar beberapa ledakan itu. Kedengarannya Partisan sudah membalas perbuatan mereka yang menyerangnya waktu itu. Kau harus mengenal musuhmu, dan kau harus tahu batas dirimu sendiri. Kali ini berhasil, tapi ini belum akan berakhir. Jadi berhati-hatilah, dan jangan cari masalah.",
+  "313fd1ce1f0b5a2f57b83810": "Pasang Batu bata TP-200 TNT di celah pagar barat Resor Kesehatan di Shoreline",
+  "e3b1f2de749b1faa0cf54833": "Pasang Batu bata TP-200 TNT di celah pagar utara Resor Kesehatan di Shoreline",
+  "e665588f840c29b786b9a306": "Pasang Batu bata TP-200 TNT di celah pagar timur Resor Kesehatan di Shoreline",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Kembali ke operasi kita. Aku sudah menemukan sumber transmisi radionya. Titik-titik sinyal itu sebelumnya tidak ada, dan penempatannya menunjukkan bahwa seseorang telah membangun seluruh jaringan stasiun relai untuk menjangkau wilayah yang luas secara penuh. Aku belum melihat relai-relai itu dengan mata kepala sendiri, tapi aku yakin itu bagian dari infrastruktur Black Division. Mereka memakainya untuk mengoordinasikan operasi dan menjaga agar seluruh regunya selalu memahami situasi secara menyeluruh. Di Tarkov, itu memberi mereka keunggulan yang sangat besar, dan itu keunggulan yang bisa kita rebut. Maukah kamu membantu? Periksa dataran tinggi dan perhatikan baik-baik struktur yang paling tinggi: antena, menara, cerobong asap, dan semacamnya. Di suatu tempat di atas sana, Black Division memasang stasiun relai mereka. Bawalah teropong bidik dan cari dua radio yang dipasang bersama menjadi satu unit. Setelah menemukannya, hancurkan.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Kerja bagus, kawan. Semoga ini memperlambat mereka, setidaknya untuk sementara.",
+  "6a6005143f5f3400df29df08": "Hancurkan pemancar di cerobong pabrik dekat lokasi konstruksi yang belum selesai di Bea cukai",
+  "6a6005291934f2a1dc8149fe": "Hancurkan pemancar di menara listrik di Bea cukai",
+  "6a600538ae3ecd4fe4cd0dc3": "Hancurkan pemancar di puncak gunung di Hutan",
+  "6a60053cfb7fdb4890ce1cf6": "Hancurkan pemancar di menara seluler di Hutan",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Kurasa aku sudah tahu apa yang mereka cari. Setiap laptop yang dikumpulkan Black Division dari fasilitas TerraGroup berisi potongan-potongan semacam kode akses... Bisa jadi itu kunci universal, atau mungkin perintah untuk mengaktifkan protokol khusus. Polanya baru terlihat setelah tahap dekripsi awal, itu pun hanya di sebagian laptop. Aku benar-benar tidak punya waktu untuk memproses cukup banyak data sendirian, jadi aku tidak bisa melakukannya tanpa bantuanmu. Kalau kamu ingin tahu apa yang sebenarnya diincar Black Division, carilah laptop yang memiliki segel mereka. Aku perlu kamu melakukan dekripsi awal, pada dasarnya menerapkan beberapa \"kunci\" pertama, sebelum aku mengambil alih bagian utama peretasannya. Aku akan memberimu petunjuknya. Setelah selesai, pindahkan datanya ke perangkat penyimpanan apa pun yang cocok dan bawa kepadaku. Aku akan membayar pekerjaanmu, entah nantinya kita menemukan semua jawabannya atau tidak.",
+  "6a4f7a63e41198323708563b finishMessage": "Terima kasih sudah membawakan drive-drive ini. Aku sudah menganalisis data dari beberapa laptop yang kita dapatkan dan membahasnya dengan Elektronik. Aku keliru soal protokol itu. Kurasa ini hanyalah basis data terdistribusi. Tapi tidak seperti sistem komersial di dunia IT, basis data ini dibangun dengan cara yang sangat berbeda. TerraGroup jelas mengorbankan performa dan kemudahan akses demi keamanan berlapis dan sistem kontrol akses yang ekstensif. Seakan-akan mereka lebih memilih kehilangan datanya untuk selamanya daripada membiarkannya jatuh ke tangan orang lain. Jadi sayangnya belum ada hal menarik yang bisa kuceritakan padamu sampai aku sempat menggali jauh lebih dalam ke laptop-laptop ini.",
+  "12632684c21f7e8c5d232e9f": "Serahkan data dari Black Division rugged laptop",
+
+  // Price for Information (Lightkeeper)
+  "6a4f8263880234875007d5fa description": "Tentu saja. Mereka bukan tentara bayaran biasa. Mereka memainkan peran penting dalam apa yang terjadi sekarang dan apa yang akan terjadi nanti.\n\nTapi aku tidak akan memberitahumu lebih dari yang perlu kau ketahui. Kau sudah pernah berhadapan dengan mereka. Jelas kau ingin memengaruhi sesuatu. Tapi kau tidak akan mengubah apa pun dengan cara ini. Kau hanya akan menjadi satu lagi target mereka.\n\nKuusulkan kesepakatan yang berbeda. Perbaiki kesalahanmu dengan tanganmu sendiri, dan mungkin aku akan membagikan informasi yang kau cari.\n\nPertama, kita perlu membersihkan satu rute. Ikuti rute dari pesisir ke hutan melalui pangkalan militer dan singkirkan setiap potensi ancaman di sepanjang jalan. Tapi kalau kau melihat Black Division, jangan menyerang mereka dalam keadaan apa pun.",
+  "6a4f8263880234875007d5fa finishMessage": "Apa kau sungguh masih belum paham, atau kau hanya menolak percaya pada apa yang kau lihat? Sejak awal, USEC adalah alat bagi TerraGroup. Dan seperti alat mana pun, mereka kehilangan nilainya setelah tujuannya terpenuhi. Tapi tidak seperti mereka, Black Division bertanggung jawab langsung kepada mereka yang menentukan jalannya peristiwa di dunia. Dan yang kumaksud bukan para manajer TerraGroup.\n\nFasilitas korporasi itu di Tarkov tidak lagi membutuhkan perlindungan. Kota ini memerlukan instrumen yang lebih presisi untuk mengangkat, seperti dalam pembedahan, segala sesuatu yang tidak memiliki tempat di sini. Dan kusarankan kau tidak mencampuri operasi itu.",
+  "a5b9dd7702fe93d59a6ecdb5": "Gunakan transit dari Shoreline ke Lighthouse (Dalam satu raid)",
+  "daa0a73915a25ad6a5107c0b": "Gunakan transit dari Lighthouse ke Reserve (Dalam satu raid)",
+  "d4ac418897df5e5c2ba40bce": "Gunakan transit dari Reserve ke Hutan (Dalam satu raid)",
+  "3e752f0963c137ebc42dd735": "Habisi 10 target mana pun kecuali Black Division sambil menyelesaikan objektif lainnya",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "Kau ingin melihat gambaran utuhnya, tapi kau lupa bahwa kau masih sekadar alat. Untuk tahu lebih banyak, kau harus berdiri di atas keadaan dan melupakan pihak-pihak dalam konflik yang selama ini kau kenal. Kau yakin sudah siap untuk itu? Kalau begitu, dengarkan baik-baik tugasmu berikutnya. Kau harus mengikuti instruksinya dengan tepat. Pertama, ambil objek dari Container 14 di garasi parkir Ultra. Untuk itu, pulihkan listrik di stasiun listrik, lalu naik ke Burger Spot dan temukan panel tersembunyi di toilet. Gunakan kartu bertanda #11SR pada panel itu, lalu turun ke ruang aman TerraGroup di garasi parkir. Letaknya di samping eskalator dari OLI dan lubang di dinding garasi parkir. Di dalamnya ada tuas yang akan membuka Container 14. Kontainernya sendiri berada di garasi parkir di bawah IDEA, di dekat pintu keluar ke arah stasiun listrik. Cari kontainer hijau bertanda TerraGroup. Setelah mengambil kopernya, pergilah ke pusat kota. Datangi restoran di lantai tiga Hotel Pinewood. Tinggalkan koper itu di balkon. Setelah itu, tembakkan suar sinyal kuning di dekat trem yang ambles ke bawah tanah. Dan ingat: tidak boleh ada saksi. Jalankan operasinya pada malam hari dan jangan biarkan hidup siapa pun yang mungkin melihatmu. Setelah semuanya selesai, kembalilah kepadaku.",
+  "6a4f82d2c871d92f960543c6 finishMessage": "Kalau kuberi tahu apa isinya, kau tidak akan menyetujui pekerjaan ini. Tapi jangan khawatir, di dalamnya tidak ada virus maupun radiasi.\n\nKau benar soal satu hal. Black Division memang punya tugas selain membersihkan fasilitas. Di Tarkov masih ada sampel yang baru bisa didapatkan pesaing terdekat TerraGroup setelah sedikitnya sepuluh tahun. Aku tidak akan memberitahumu apa itu atau apa kegunaannya.\n\nAda hal-hal yang lebih berharga daripada seluruh kota ini dan semua orang yang hidup di dalamnya. Manusia boleh mati, tapi karunia itu harus bertahan sampai ke dunia baru. Setelah operasi Black Division di Tarkov, tidak akan ada lagi yang menghalangi rencana itu.",
+  "77290e11928c2ae37676e2a9": "Bunuh target mana pun antara pukul 20:00 dan 08:00 di Interchange (Dalam satu raid)",
+  "866bf719f6365b5196afb0b3": "Temukan panel kartu akses tersembunyi di toilet Burger Spot di Interchange (Dalam satu raid)",
+  "bb79b288bb6be0e773534022": "Temukan ruang aman TerraGroup yang tersembunyi di Interchange (Dalam satu raid)",
+  "54bd37365a37aa668bf6ad49": "Temukan dan akses Container 14 di Interchange (Dalam satu raid)",
+  "08ef80dd2e1fe09de81d30db": "Ambil Carbon fiber case dari Container 14 (Dalam satu raid)",
+  "14b2e6fd6c15ae04b0ecd15e": "Gunakan transit dari Interchange ke Streets of Tarkov (Dalam satu raid)",
+  "7002d9c7e7322c1851882c6d": "Bunuh target mana pun antara pukul 20:00 dan 08:00 di Streets of Tarkov (Dalam satu raid)",
+  "befcb03860765559ce0263ae": "Sembunyikan Carbon fiber case di balkon lantai 3 restoran Hotel Pinewood di Streets of Tarkov (Dalam satu raid)",
+  "512a0cfeadf04665648d276a": "Tembakkan suar sinyal kuning di trem yang ambles ke saluran pembuangan di Streets of Tarkov (Dalam satu raid)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "Kau ingin melihat gambaran utuhnya, tapi kau lupa bahwa kau masih sekadar alat. Untuk tahu lebih banyak, kau harus berdiri di atas keadaan dan melupakan pihak-pihak dalam konflik yang selama ini kau kenal. Kau yakin sudah siap untuk itu? Kalau begitu, dengarkan baik-baik tugasmu berikutnya. Kau harus mengikuti instruksinya dengan tepat. Pertama, ambil objek dari Container 14 di garasi parkir Ultra. Untuk itu, pulihkan listrik di stasiun listrik, lalu naik ke Burger Spot dan temukan panel tersembunyi di toilet. Gunakan kartu bertanda #11SR pada panel itu, lalu turun ke ruang aman TerraGroup di garasi parkir. Letaknya di samping eskalator dari OLI dan lubang di dinding garasi parkir. Di dalamnya ada tuas yang akan membuka Container 14. Kontainernya sendiri berada di garasi parkir di bawah IDEA, di dekat pintu keluar ke arah stasiun listrik. Cari kontainer hijau bertanda TerraGroup. Setelah mengambil kopernya, pergilah ke pusat kota. Datangi restoran di lantai tiga Hotel Pinewood. Tinggalkan koper itu di balkon. Setelah itu, tembakkan suar sinyal kuning di dekat trem yang ambles ke bawah tanah. Dan ingat: tidak boleh ada saksi. Jalankan operasinya pada malam hari dan jangan biarkan hidup siapa pun yang mungkin melihatmu. Setelah semuanya selesai, kembalilah kepadaku.",
+  "6a8d4ea68a0ba8e3c5036b95 finishMessage": "Kalau kuberi tahu apa isinya, kau tidak akan menyetujui pekerjaan ini. Tapi jangan khawatir, di dalamnya tidak ada virus maupun radiasi.\n\nKau benar soal satu hal. Black Division memang punya tugas selain membersihkan fasilitas. Di Tarkov masih ada sampel yang baru bisa didapatkan pesaing terdekat TerraGroup setelah sedikitnya sepuluh tahun. Aku tidak akan memberitahumu apa itu atau apa kegunaannya.\n\nAda hal-hal yang lebih berharga daripada seluruh kota ini dan semua orang yang hidup di dalamnya. Manusia boleh mati, tapi karunia itu harus bertahan sampai ke dunia baru. Setelah operasi Black Division di Tarkov, tidak akan ada lagi yang menghalangi rencana itu.",
+  "0638b515eaf091c77466060b": "Melapor kepada Lightkeeper",
+
+  // Historical Prospects (Lightkeeper)
+  "6a4f82e11b7350af050b2e1c description": "Lebih baik kau membicarakan itu dengan Para Saksi. Mereka rela melakukan apa saja demi melihat dunia baru.\n\nSebagian besar tidak akan pernah menonjol di bawah aturan baru. Tapi tindakan dan peristiwa sekecil apa pun akan menjadi fondasi yang diandalkan umat manusia setelah peralihan itu.\n\nMungkin kau tidak akan memahami hakikat proses yang sudah menjadikanmu bagian darinya hanya karena kau berada di Tarkov. Black Division punya peran khusus, tapi mereka pun tidak ditakdirkan untuk terlahir kembali.\n\nMereka akan membuka jalan, jalan yang hanya boleh dilalui segelintir orang terpilih. Kalau kau melawan yang tak terelakkan, Black Division akan datang untukmu juga. Lebih bijak untuk menerima kenyataan.\n\nPara Saksi melaporkan bahwa sekelompok PMC mengganggu operasi malam Black Division. Akhiri itu, dan bawa dogtag mereka yang kau bunuh ke tempat-tempat ritual sebagai bukti.",
+  "6a4f82e11b7350af050b2e1c finishMessage": "Kau mencoba terlalu menyederhanakan keadaan. Aku belum pernah bertemu Thomas secara langsung, tapi aku paham bagaimana dia memandang dunia. Bertahun-tahun mengabdi di SAS sudah membentuknya, dan setelah insiden yang membuatnya dikeluarkan dari dinas aktif... Tidak ada yang mengejutkanku.\n\nDi Black Division, dia bertugas dalam operasi pembersihan fasilitas dan penyingkiran target, dan kemungkinan besar dia tidak akan menemukan tempat lain yang lebih cocok untuk dirinya. Wedge menjadi, atau lebih tepatnya menjadikan dirinya, alat yang sangat cocok untuk tugas tertentu, tapi tidak lagi berguna untuk hal lain.\n\nTentu saja, dia tidak percaya pada kelahiran kembali atau tatanan baru yang akan datang sesudahnya. Tapi sejarah tidak pernah bergantung pada keyakinan atau pendapat orang-orang yang terjepit di antara batu gilingnya.",
+  "c984ee1ad51886a001e712a5": "Habisi 3 operator PMC pada pukul 22:00-08:00 di Bea cukai",
+  "d6eadd47466a63949ea6910f": "Sembunyikan 3 Dogtag PMC di ruangan bertanda di Bea cukai",
+  "7438c8bd06323dcf6965cb2b": "Habisi 3 operator PMC pada pukul 22:00-08:00 di Hutan",
+  "164510d8d6dbd6acdd2702f5": "Sembunyikan 3 Dogtag PMC di lingkaran bertanda di desa terbengkalai di Hutan",
+  "2184c8dcf015e8ba1b5b283a": "Habisi 3 operator PMC pada pukul 22:00-08:00 di Streets of Tarkov",
+  "acac7fc973280b7042c80363": "Sembunyikan 3 Dogtag PMC di lingkaran bertanda di apartemen lantai dua Nikitskaya St. 8 di Streets of Tarkov"
+}

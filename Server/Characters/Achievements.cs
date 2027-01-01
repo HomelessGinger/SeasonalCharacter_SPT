@@ -9,6 +9,7 @@ using SPTarkov.Server.Core.Callbacks;
 using SPTarkov.Server.Core.Helpers.Commerce;
 using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Eft.Seasons;
+using SPTarkov.Server.Core.Models.Enums;
 using SPTarkov.Server.Core.Models.Spt.Tables;
 using SPTarkov.Server.Core.Servers;
 using SPTarkov.Server.Core.Servers.Ws;
@@ -27,8 +28,9 @@ public sealed class Achievements(SeasonData data, TemplateTable templates, SaveS
     /// <summary>When an achievement is earned.</summary>
     /// <param name="Uncounted">Modifiers that don't count for the two limits, by ID or name.</param>
     /// <param name="Needed">Modifiers the character has to have, by ID or name.</param>
+    /// <param name="Tasks">Tasks of which one has to be finished. The character needs no modifiers for these.</param>
     private sealed record Rule(MongoId Id, string? Season, string Name, int Level, int? MostPositive, int? LeastNegative,
-        List<string> Uncounted, List<string> Needed);
+        List<string> Uncounted, List<string> Needed, List<string> Tasks);
 
     private static readonly FieldInfo? Sockets = typeof(LobbySocketChannel).GetField("_sessionSockets", BindingFlags.Instance | BindingFlags.NonPublic);
 
@@ -62,7 +64,8 @@ public sealed class Achievements(SeasonData data, TemplateTable templates, SaveS
             source["positiveAtMost"]?.GetValue<int>(),
             source["negativeAtLeast"]?.GetValue<int>(),
             Names("notCounting"),
-            Names("modifiers"));
+            Names("modifiers"),
+            Names("tasks"));
         return null;
 
         List<string> Names(string key) => [.. (source[key] as JsonArray ?? []).Select(x => x!.GetValue<string>())];
@@ -106,13 +109,17 @@ public sealed class Achievements(SeasonData data, TemplateTable templates, SaveS
     {
         var profile = saves.GetProfile(sessionId);
         var pmc = profile.CharacterData?.PmcData;
-        if (pmc is not { Info.Level: { } level, Achievements: { } earned, SeasonalPerks: { Count: > 0 } perks }) return;
+        if (pmc is not { Info.Level: { } level, Achievements: { } earned }) return;
 
-        var modifiers = perks.Select(p => p.ToString()).ToHashSet();
+        var modifiers = (pmc.SeasonalPerks ?? []).Select(p => p.ToString()).ToHashSet();
+        var finished = (pmc.Quests ?? []).Where(q => q.Status == QuestStatusEnum.Success).Select(q => q.QId.ToString()).ToHashSet();
         var seasons = data.Seasons.Of(profile);
         var newlyEarned = _rules.Values
-            .Where(r => !earned.ContainsKey(r.Id) && level >= r.Level && data.Seasons.IsIn(r.Season, seasons) && Fits(r, modifiers))
+            .Where(r => !earned.ContainsKey(r.Id) && level >= r.Level && data.Seasons.IsIn(r.Season, seasons) && IsEarned(r))
             .ToList();
+        // A character without modifiers may be one from before the season.
+        bool IsEarned(Rule rule) => rule.Tasks.Count > 0 ? rule.Tasks.Any(finished.Contains) : modifiers.Count > 0 && Fits(rule, modifiers);
+
         foreach (var rule in newlyEarned)
         {
             rewards.AddAchievementToProfile(profile, rule.Id);

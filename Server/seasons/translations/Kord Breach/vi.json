@@ -1,0 +1,294 @@
+{
+  // The tasks and modifiers of Kord Breach in Vietnamese. Machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Không bảo hiểm",
+  "69c41a19cd28c936320a7523 description": "• Không thể bảo hiểm vật phẩm trước cuộc đột kích",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Thợ khéo tay",
+  "69c41a86383fc5c9ad03f3d5 description": "• Thời gian chế tạo vật phẩm giảm 50%\n• Kỹ năng Chế tạo bắt đầu ở cấp 51",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "PMC dày dạn",
+  "69c41adf883efd5e3b09ccae description": "• Nhân vật của bạn nhận thêm 25% kinh nghiệm",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Khan hiếm giáp",
+  "69ce5d9296f3b267fa08f137 description": "• Các thương nhân khắp Tarkov đang thiếu hụt giáp",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• Có thể chạm trán đặc nhiệm Black Division ở một số địa điểm",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Nhiệm vụ Kord Breach",
+  "3341473f14047c8323e617a0 description": "• Các nhiệm vụ của mùa đã mở, bắt đầu từ Uninvited Guests - Part 1 của Prapor\n• Cần có Black Division",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Nơi ẩn náu không cần FiR",
+  "69ce5eb3e4b79de94a0d78c8 description": "• Các khu của Nơi ẩn náu không yêu cầu trạng thái Tìm thấy trong cuộc đột kích",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Máu khó đông",
+  "69c3cd003ffdba4e68086bd7 description": "• Tỷ lệ bị chảy máu tăng 25%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Loãng xương",
+  "69c3cddcfb79911cf20022d6 description": "• Tỷ lệ gãy tay chân tăng 25%\n• Sát thương khi rơi từ trên cao tăng 20%",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Ui, đau thế!",
+  "69c3d036042c81ad9209eeae description": "• Mỗi lần dùng bộ cứu thương tốn thêm 25% tài nguyên",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Bất tài",
+  "69c3d21749d7d7c520026425 description": "• Mọi kỹ năng nhân vật lên cấp chậm hơn 25% (Trừ Súng trường bắn tỉa)\n• Mọi kỹ năng nhân vật chỉ có thể tăng tối đa đến cấp 30 (Trừ Chế tạo)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Chứng khát nhiều",
+  "69c3d2acfe3c5632e4045fe8 description": "• Sự ngậm nước giảm nhanh hơn 15%",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Hội chứng mệt mỏi mạn tính",
+  "69c3d35feaf97663fb0bb367 description": "• Năng lượng giảm nhanh hơn 20%",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Nhạt như nước ốc",
+  "69c3d43030f896ebef0ed357 description": "• Không thể tăng kỹ năng Sự lôi cuốn\n• Mọi vật phẩm của thương nhân đắt hơn 20%",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Khi đã bị Vết thương mới, không thể loại bỏ trạng thái này cho đến hết cuộc đột kích",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Dị ứng",
+  "69c3d6a9af28f094100fe128 description": "• Bị dị ứng với 3 vật phẩm ngẫu nhiên thuộc danh mục Provisions hoặc Medication",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Không có Chợ trời",
+  "69c3da8fc0e4deb02605f3c9 description": "• Không thể giao dịch với người chơi khác trên Chợ trời",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Chân chạy marathon",
+  "69c3e8d8af28f094100fe130 description": "• Thể lực tay và chân tiêu hao chậm hơn 20%",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Con của bụi rậm",
+  "69c405a9d7a7b2ca660e0c56 description": "• Tiếng ồn và mức bị làm chậm khi đi qua cây cỏ giảm 75%",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Đến giờ nước ép",
+  "69c406731d8aec4a2b0551bd description": "• Uống nước ép mang lại hiệu ứng Giảm đau trong 60 giây",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Tiền bảo kê",
+  "69c40cb782362c4aff041510 description": "• Mỗi tuần một lần, một số Scav nộp tiền bảo kê cho bạn",
+  "69c40cb782362c4aff041510 mail": "Vài Scav địa phương để lại thứ này cho bạn. Họ nói là để giữ hòa khí.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Xạ thủ Tarkov",
+  "69c40e131f8903ce7a06984c description": "• Tốc độ lên cấp kỹ năng Súng trường bắn tỉa tăng 100%\n• Kỹ năng Súng trường bắn tỉa bắt đầu ở cấp 25",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Ăn kiêng",
+  "69c40f9f9b5263783d0fe51d description": "• Tài nguyên tiêu hao của mọi đồ ăn thức uống giảm 50%",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Chứng tăng đông máu",
+  "69c4116a383fc5c9ad03f3d1 description": "• Tỷ lệ bị chảy máu giảm 25%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Chứng ít khát",
+  "69c411d8883efd5e3b09ccab description": "• Sự ngậm nước giảm chậm hơn 20%",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Chứng ăn nhiều",
+  "69c412519b5263783d0fe520 description": "• Năng lượng giảm chậm hơn 20%",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Xương chắc khỏe",
+  "69c41632d7a7b2ca660e0c59 description": "• Tỷ lệ gãy tay chân giảm 25%\n• Sát thương khi rơi từ trên cao giảm 20%",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Chân thứ ba",
+  "69ce62886e199f4bbe0ab19b description": "• Tốc độ di chuyển giảm 1%\n• Mua vật phẩm của Therapist rẻ hơn 5%",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Giao thức Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Nhận ngay Container an toàn Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Giao thức Kappa: container an toàn của bạn được gửi kèm. Đừng làm mất nó.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Thần đồng",
+  "6a578102e7737aa469066518 description": "• Kinh nghiệm kỹ năng nhận được tăng 30%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "May mắn",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Xui xẻo",
+  "6a578ac032cea863f505beed description": "• Vận xui của bạn đôi khi có thể gây hậu quả nghiêm trọng",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Kiệt sức",
+  "69c3ce913ffdba4e68086bdb description": "• Thể lực tay và chân hồi phục chậm hơn 20%\n• Thể lực tay và chân giảm 10",
+  // Safecracker
+  "69c405332f253132020be099 name": "Thợ phá két",
+  "69c405332f253132020be099 description": "• Chìa khóa cơ có 25% tỷ lệ không mất độ bền khi sử dụng",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Hoài niệm thủy thủ",
+  "69c40ae21d8aec4a2b0551c2 description": "• Ăn cá hộp mang lại hiệu ứng Tái tạo sức khỏe (+2) trong 30 giây",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Tuổi trẻ",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Năng lượng giảm chậm hơn 20%\n• Thể lực tay và chân tăng 10",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Hercules",
+  "69c410831f8903ce7a06984f description": "• Kỹ năng Sức mạnh và Sức bền bắt đầu ở cấp 15",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Chân chạy nước rút",
+  "69c41111cd28c936320a7520 description": "• Tốc độ chạy tăng 5%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Làng nhàng",
+  "69ce64064e0a1c7ca20781d3 description": "• Mọi kỹ năng nhân vật được đặt ở cấp 25 nhưng không thể tăng thêm (Trừ kỹ năng Chế tạo)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Kẻ cửa dưới",
+  "6a578b8c5372fb646802e5fa description": "• Bạn bắt đầu mùa giải muộn hơn mọi người, nhưng còn quá sớm để gạt bạn ra khỏi cuộc chơi.\n• +4 Điểm Modifier bổ sung.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Container an toàn hỏng",
+  "69c3da13eaf97663fb0bb36d description": "• Container an toàn chỉ có thể chứa tiền mặt, chìa khóa, thẻ bài, trang bị đặc biệt, một số loại container và tài liệu Battle Pass",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Điểm miễn phí",
+  "8ed9fdc437c1844129fcff30 description": "• Gian lận: cho 10000 điểm và không có tác dụng nào khác",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "À, anh đấy à. Mừng là anh vẫn còn sống... Có kẻ đang thịt người của tôi, từng tiểu đội một, anh hiểu không? Họ cứ thế biến mất tăm. Mà chẳng ai đưa ra yêu sách gì cả! Tôi sẽ tìm ra lũ khốn gây ra chuyện này, khỏi phải nghi ngờ. Nhưng ngay lúc này tôi có một vụ làm ăn không thể chờ được. Anh giúp tôi được không? Gấp nhất là một món thiết bị kỹ thuật mà tôi phải chuyển từ bờ biển đến cho một khách hàng ở phía bắc. Theo kế hoạch, người của tôi sẽ nhận hàng từ đầu mối ở cảng rồi giao lại cho tài xế BTR. Nhưng họ bặt vô âm tín! Anh tìm người của tôi, hoặc ít nhất là gói hàng đó, được chứ? Tôi đoán họ bị tấn công ở đâu đó dọc bờ biển, nên anh hãy bắt đầu tìm từ đó.",
+  "6a4f528221e50974ab006f6f finishMessage": "Cảm ơn anh đã làm xong việc. Khách hàng đợi món thiết bị đó mãi. Giờ chúng ta có thể chuyển sang phần hai của mớ hỗn độn này và tìm ra kẻ đang săn người của tôi.",
+  "6a4f536ffbc8e969860a978a": "Tìm Case with military equipment tại Bờ biển",
+  "43384ffe92152c7b498be62e": "Kiểm tra căn chòi cạnh tháp Sordi tại Bờ biển",
+  "807bed5ed66e720e558e2701": "Kiểm tra tầng hai của trạm khí tượng tại Bờ biển",
+  "d700eb38581b05048f9afceb": "Kiểm tra nhà máy thủy điện tại Bờ biển",
+  "b15d5ea68b9bec9b2a795ef6": "Mang Case with military equipment đến cho BTR Driver",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Anh bạn trẻ. Chắc hẳn anh đã nghe nói có một đội chuyên gia thuộc một PMC không rõ danh tính bắt đầu hoạt động ở Tarkov. Theo thông tin của tôi, họ không liên kết với bất kỳ phe phái nào tại đây, điều đó khiến họ có thể trở nên hữu ích. Tôi muốn liên lạc với họ về một vấn đề nhất định. Tôi không thể tiết lộ chi tiết, và tôi cũng sẽ không yêu cầu anh đàm phán. Tất cả những gì tôi cần là anh chuyển một lá thư có lời đề nghị của tôi. Hãy để lá thư ở quầy lễ tân trên tầng hai của trụ sở TerraGroup. Cố gắng đừng gây chú ý. Dù trong bất kỳ hoàn cảnh nào, anh cũng không được dùng pháo sáng tín hiệu hay chạm mặt tài xế của Skier! Tốt nhất là rời đi qua lối ngầm bên dưới tòa nhà cao tầng gần đó, hoặc qua trạm kiểm soát khẩn cấp cũ của Emercom. Và đương nhiên, nội dung lá thư là bí mật. Tôi sẽ biết nếu anh tìm cách mở nó ra.",
+  "6a4f83001b7350af050b2e1f finishMessage": "Anh đã để lá thư đúng chỗ rồi chứ? Vẫn chưa có ai liên lạc với tôi... Nhưng đó không còn là việc anh phải bận tâm nữa. Phần thưởng của anh đây.",
+  "e11c872b9d943ead62ce13d4": "Cất giấu lá thư của Therapist ở quầy lễ tân trên tầng hai của văn phòng TerraGroup tại Điểm số 0 (Trong một lần đột kích)",
+  "33b5da213c796b5334f98eab": "Rút khỏi khu vực qua lối thoát Cầu thang tầng hầm Nakatani hoặc Trạm kiểm soát khẩn cấp (Trong một lần đột kích)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "Prapor đã kể cho anh nghe rồi đấy. Tôi nghe thấy tiếng súng nổ liên hồi từ phía bờ biển, nên tôi chẳng dám trông mong người của ông ấy thoát được. Tôi đang đợi anh mang cái thùng đó tới. Chuyến hàng này quan trọng đấy!",
+  "6a4f53f6be2cd3a87c0b708d finishMessage": "Cảm ơn anh đã giúp. Không có anh thì giờ này tôi vẫn đang phải tìm cách làm lành với khách hàng...",
+  "6a4f54977f8bf26ebdf5efd0": "Tìm lấy và giao nộp Case with military equipment",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Được rồi, đến lúc thu thập tin tức về lũ chó đẻ này rồi. Anh chưa tự mình đụng phải bọn chúng ngoài thực địa, phải không? À, thôi bỏ đi. Dù sao chắc anh cũng chẳng có gì nhiều để kể. Điều tôi biết là bọn chúng không phải BEAR cũng chẳng phải USEC, và chủ yếu quan tâm đến các cơ sở của TerraGroup. Nhưng tôi cần xác minh tất cả những chuyện đó. Anh có thể bố trí giám sát dọc các tuyến đường mà bọn này có khả năng sử dụng không? Theo tôi nghe được thì chúng tránh những khu vực trống trải, nên hãy vào thành phố trước. Ở đó anh có nhiều cơ hội tìm được gì đó hơn. Và kiểm tra cả bờ biển nữa. Lũ khốn đó bằng cách nào đấy đã phục kích được đội của tôi ở đó...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "Chọn được chỗ ngon chưa? Được rồi, hy vọng sẽ có con cá nào cắn câu. Tôi lại vừa có thêm một đội trong thành phố mất liên lạc, nên tôi đã ra lệnh cho tất cả những người còn lại tạm thời nằm im. Giờ chúng ta chỉ còn biết chờ xem camera của anh ghi được gì.",
+  "9701faf1cae457c0831ac231": "Đặt một Camera WI-FI trong chiếc Ural cạnh nhà máy thủy điện tại Bờ biển",
+  "3f957c309e835aced460c597": "Đặt một Camera WI-FI trong chiếc máy xúc bên con suối gần căn cứ của bọn buôn lậu tại Bờ biển",
+  "bcee43762846c3c9313c161a": "Đặt một Camera WI-FI trong cabin chiếc xe tải chở hàng cạnh Đại lộ Mira tại Điểm số 0",
+  "2e9c4cbd357ef2a577373b10": "Đặt một Camera WI-FI trong chiếc xe buýt màu vàng trong đường hầm dưới lòng đất tại Điểm số 0",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "Địt mẹ, cuối cùng cũng có tin tốt! Lũ khốn đó đã lọt vào vài cái camera trong thành phố. Cả tiểu đội mặc đồ đen, trang bị chắc chắn không phải của Nga, nhưng trông cũng không giống đồ của USEC. Nghĩa là có kẻ đã đưa bọn chúng qua biên giới, và chắc chắn chúng đến đây chẳng phải với ý định thân thiện gì. Chúng ta phải đánh trả trước khi chúng cắt đứt mọi tuyến đường của ta. Anh mang cho tôi ít trang bị của chúng được không? Tôi có một ông bạn rành mấy thứ này. Có khi ông ấy sẽ cho ta biết ta sắp phải đánh nhau với ai. Tôi cần áo giáp hoặc áo chiến thuật của chúng.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Làm tốt lắm. Tôi nghĩ lúc này ngoài anh ra chẳng ai hạ nổi những tay súng như thế. Ta càng sớm tìm ra nơi huấn luyện loại lính này, và thằng khốn nào đã quyết định đưa chúng vào Tarkov, thì càng tốt... Kẻ đứng sau chuyện này có rất nhiều nguồn lực, và tham vọng còn lớn hơn nữa.",
+  "2d440023af8086eaf7206d6e": "Giao nộp áo giáp plate carrier bất kỳ của Black Division",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "Anh chưa đi săn thêm thằng áo đen nào nữa đấy chứ? Chúng ta ngập trong cứt rồi... Tôi vừa giao trang bị của chúng đi thì nhận được một cuộc gọi. Từ cấp trên cao nhất. Họ bảo tôi đừng nhúng tay vào, không được giao chiến với đơn vị đó, và phải gỡ bỏ mọi điểm quan sát. Thế ai sẽ chịu trách nhiệm cho những người tôi đã mất, hả? Anh nói tôi nghe xem, lũ chuột cống hậu phương đó sẽ nhảy vào thế chỗ người chết chắc? Nhưng tôi đéo làm gì được cả. Nếu ta cứ tiếp tục đào sâu thì sẽ có hậu quả. Họ đã nói rõ như ban ngày. Họ có thể xóa sổ tôi cùng mọi thứ tôi gây dựng, rồi tiện mồm nhai luôn cả anh. Đừng nghi ngờ điều đó dù chỉ một giây. Vậy nên mấy cái camera phải được gỡ xuống. Anh lo được không?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "Chuyện này thành ra một mớ bòng bong khốn kiếp, nhưng đành chịu vậy thôi. Cúi thấp đầu xuống và ráng mà sống. Có lũ khách này quanh đây, Tarkov vừa trở nên nguy hiểm hơn rất nhiều.",
+  "2cc00f0e2608d1376c4da18c": "Lấy lại Camera WI-FI từ chiếc Ural cạnh nhà máy thủy điện tại Bờ biển",
+  "41a3c9245c20c115c5f97930": "Giao nộp camera",
+  "597820c48cd85c65eb5801d8": "Lấy lại Camera WI-FI từ chiếc máy xúc bên con suối gần căn cứ của bọn buôn lậu tại Bờ biển",
+  "a941ca3d691f19b368fe1ff7": "Giao nộp camera",
+  "e6e92d21587a2029cfae1e2c": "Lấy lại Camera WI-FI từ cabin chiếc xe tải chở hàng cạnh Đại lộ Mira tại Điểm số 0",
+  "a26b040febcd3dbb08a2fbb2": "Giao nộp camera",
+  "0970c1d42ad446ba3262f52d": "Lấy lại Camera WI-FI từ chiếc xe buýt màu vàng trong đường hầm dưới lòng đất tại Điểm số 0",
+  "73ed6fc3ac62ebf0e60bd1ba": "Giao nộp camera",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "Chào người anh em! Tôi còn chẳng cần hỏi cậu đã đụng phải mấy vị \"khách\" mặc quân phục đen chưa. Tôi đoán cậu không phải tình cờ mà ghé đây. Cậu biết thể nào tôi cũng có việc cho cậu trong vụ này, đúng không? Cứ nhìn mọi mẫu đồ đến được tay tôi thì rõ là đám này là dân thứ thiệt. Nên chẳng có gì lạ khi người ta ùn ùn kéo đến hỏi mua trang bị có tính năng y như vậy, hoặc ít nhất là cùng kiểu ngụy trang... Để tuột mất cơ hội thế này thì tôi đúng là thằng ngốc. Tôi cần một bộ đầy đủ mọi thứ bọn họ mặc trên người. Có nó rồi, tôi có thể làm ra phiên bản của riêng mình, hoặc thậm chí làm hẳn một bản sao y hệt cả bộ đồ của họ. Và đừng lo, cậu sẽ là người đầu tiên được sờ vào nó! Chỉ cần đừng làm tôi thất vọng, được chứ?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "Phải thế chứ! Mặc dù hơi lạ là thiếu mấy tấm giáp... nhưng đó chỉ là chi tiết nhỏ thôi. Quan trọng là cậu đã mang đến mọi thứ tôi cần. Cảm ơn nhé! Giờ đến lượt tôi bắt tay vào việc. Hôm nào ghé lại nhé, tôi sẽ có thứ mới cho cậu.",
+  "e534660821534451853aebb2": "Giao nộp vật phẩm tìm thấy trong đột kích: Giáp bảo vệ M.A.S.S. được tối ưu hóa cho First Spear Siege-R (Black Division)",
+  "ce00911289ec8df9089e8ca4": "Giao nộp vật phẩm tìm thấy trong đột kích: Hệ thống Spiritus LV-119 Plate Carrier (Black Division V2)",
+  "746a15b17a648b33b001fd52": "Giao nộp vật phẩm tìm thấy trong đột kích: Giá đỡ tấm Ferro Concepts FCPC V5 (Khu vực màu đen)",
+  "6aa3298a1eb459458d3a6146": "Giao nộp vật phẩm tìm thấy trong đột kích: Hệ thống Spiritus LV-119 Plate Carrier (Black Division V1)",
+  "bc4c612bb38b06f356062ea4": "Giao nộp vật phẩm tìm thấy trong đột kích: Gói mô-đun Hổ Tasmania 45 Plus (Đen MultiCam)",
+  "0d6a133957c64933c0a37b02": "Giao nộp vật phẩm tìm thấy trong đột kích: Gói tấn công Mystery Ranch 2 ngày (Đen)",
+  "bcd585f6a4836f5fb909cf38": "Giao nộp vật phẩm tìm thấy trong đột kích: Dây đeo tải trọng khung NICE của Mystery Ranch",
+  "e60d28d93dbdd9295d743ffc": "Giao nộp vật phẩm tìm thấy trong đột kích: Mặt nạ phòng độc Avon M53A1",
+  "36d35905b8ff8bbda1fffd41": "Giao nộp vật phẩm tìm thấy trong đột kích: Mặt nạ phòng độc Gentex Ops-Core SOTR",
+  "383f1df1b09f18b7f2e9e68e": "Giao nộp vật phẩm tìm thấy trong đột kích: Kính chống đạn Gatorz Specter MILSPEC",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Tôi chắc anh đã nghe về tay chơi mới trong cuộc xung đột nho nhỏ ở Tarkov rồi. Loại việc này tôi không giao cho bất kỳ ai, nhưng đơn vị đó đã khiến tôi chú ý, và tôi muốn có thông tin thẳng từ nguồn. Đó là lúc cần đến anh. Đến giờ, người của tôi vẫn chưa chặn bắt được tay súng nào trong số đó. Cứ như thể chúng lúc nào cũng ở thế mạnh hơn, và chẳng bao giờ có thể đánh úp được chúng... Nghĩa là rủi ro cho anh sẽ cao hơn bình thường. Nhưng tôi muốn biết thêm về mục tiêu và kế hoạch của chúng, và khác với Prapor, chẳng ai có thể bảo tôi lùi lại. Thứ đầu tiên ta cần là nghe lén liên lạc của chúng. Để làm được, tôi cần những khóa mã hóa mới mà các tiểu đội trưởng mang theo người. Anh nghĩ mình lấy được không?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "Anh mang mấy thứ này trong người bao lâu rồi? Chúng sẽ sớm hết hạn thôi. Đưa đây. Tôi sẽ gọi anh khi thu thập được thêm thông tin.",
+  "622bbb73975c1f929ffe0461": "Lấy Black Division encryption keys",
+  "bf0f91f318d9dfec67f4430e": "Giao nộp vật phẩm tìm được",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "Mấy cái mã của anh hóa ra có ích, nên anh đã kiếm được một phần thưởng nho nhỏ. Lính vô tuyến của chúng phát hiện ra tín hiệu trái phép khá nhanh và đã tắt hết liên lạc. Dù sao thì giờ ta cũng có cái để làm việc. Đơn vị đó thực hiện vài chiến dịch mỗi ngày. Mọi vụ ta nghe lén được đều liên quan đến việc chuyển tài liệu và vật liệu của TerraGroup đi. Chúng còn bàn về việc phá hủy vài cơ sở mà tôi thậm chí không biết là có tồn tại. Mà cũng có thể lúc đó chúng đã phát hiện bị nghe lén và đang tuồn cho ta toàn chuyện nhảm nhí. Đằng nào thì giờ tôi cũng cần một mẫu trong số những thứ chúng đang tìm cách đưa ra khỏi thành phố. Ta cần biết đống dữ liệu này có đáng để tốn nguồn lực hay không. Mang cho tôi thứ gì có giá trị, và anh sẽ không thất vọng với phần thưởng đâu.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Vậy ra đây là loại cặp chúng dùng để chuyển tài liệu mật à? Có vẻ chúng đang chở ra nhiều thứ đến mức cả thùng bảo mật cũng không còn đủ nữa. Hoặc có lẽ chúng nghĩ mấy cái cặp này giúp chúng dễ tuồn một phần dữ liệu qua biên giới hơn. Đéo biết được. Đừng có biến mất đấy. Sẽ còn nhiều việc cho anh lắm.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Tìm một Briefcase with documents trong đột kích",
+  "196db518c2a763fcf0be5674": "Giao nộp vật phẩm tìm được",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Tôi thích đống tài liệu anh mang đến. Nhưng trong các thiết bị lưu trữ kỹ thuật số sẽ có nhiều tin tức hơn hẳn, và chắc chắn chúng cũng đang được sơ tán cùng mấy cái tập hồ sơ nhỏ đó. Có khi chúng còn được gắn nhãn hoặc niêm phong kiểu gì đó. Hiện tại tôi chưa muốn mạo hiểm người của mình, nên việc này là của anh. Tôi không nghĩ anh có nhiều cơ hội tìm ra trại của chúng, nên kế hoạch vẫn vậy: chặn chúng ở những khu vực anh đã biết, và hy vọng vớ được mẻ lớn. Mang cho tôi mọi ổ cứng có dữ liệu mà anh tìm được. Có câu hỏi gì không?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "Tạm thời thế là được rồi. Khiến người ta phải tự hỏi liệu có còn sót lại gì ở các cơ sở TerraGroup sau khi đám đặc nhiệm này càn quét xong không. Với ngần này dữ liệu thì rõ ràng chúng đã có sẵn thông tin chi tiết về mọi cơ sở của TerraGroup: vị trí, mã truy cập và mọi thứ khác. Những thứ mà ngay cả tôi cũng không có. Còn mấy lời đồn về những cơ sở bí ẩn trong vùng? Hóa ra không phải chuyện nhảm nhí.",
+  "dc0650d0b2509bcdcfbae996": "Lấy các ổ 14-4 KORD SSD",
+  "acce49e5f6c8740328a5d758": "Giao nộp tin tình báo tìm được",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "Đến lúc làm chuyện nghiêm túc rồi. Tôi đã xác định được vị trí của một cơ sở mà không ai biết đến ngoài đám đặc nhiệm này. Và nếu tôi tính không sai thì chính chúng cũng chưa tới đó. Tôi sẽ cử người của mình đến cơ sở đó. Anh không thật sự nghĩ tôi sẽ cho anh chen vào chiến dịch của tôi đấy chứ? Đừng lo, tôi vẫn có việc cho anh. Nhận đi, anh sẽ không hối hận đâu. Để người của tôi ra vào trót lọt, ta cần khiến đám đặc nhiệm đó phân tâm và gây chút hỗn loạn. Tôi đoán đến giờ anh đã gom được kha khá trang bị của chúng rồi? Dùng nó để làm rối tung hoạt động của chúng lên.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Đó chính xác là thứ tôi cần. Người của tôi đã lên đường rồi, nhưng tôi đã để riêng phần của anh từ trước, nên cứ đến mà lấy. Còn một chuyện nữa. Người của tôi có thể cần ai đó canh chừng sau lưng, nên tốt hơn hết là anh giữ liên lạc.",
+  "f8e9707d2ac1adeb9fe83707": "Hạ gục đặc nhiệm Black Division khi đang mặc áo giáp plate carrier của Black Division",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "May là anh không biến mất. Dù có anh giúp, bằng cách nào đó chúng vẫn phát hiện ra người của tôi. Tất cả đều bị giết trên đường về, khi đang đi qua đoạn đường cắt ngang khu trung tâm thành phố. Nhưng trước khi chuyện đó xảy ra, đội của tôi báo rằng đã tìm thấy một chiếc laptop siêu bền được bảo mật rất nghiêm ngặt. Khi bị tấn công, người của tôi phải giấu nó vào một trong những chỗ cất giấu bí mật ngay trong khu trung tâm. Tôi không có lý do gì để nghi ngờ họ, nên món đồ chắc vẫn còn ở đó. Kiểm tra mấy chỗ giấu đó, tìm chiếc laptop và mang nó về cho tôi. Bất cứ thứ gì được cất trong một cơ sở TerraGroup bị niêm phong như thế đều sẽ rất đáng giá, dù không phải theo cách trực tiếp.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "Anh không thấy xác người của tôi gần mấy chỗ giấu đó à? Vậy là họ đã kịp dụ đám đặc nhiệm đó đi chỗ khác trước khi ngã xuống. Thế là tốt. Tôi không phải loại con buôn rẻ tiền. Một khi đã thỏa thuận, tôi giữ lời. Phần thưởng của anh có sẵn rồi đấy. Đến mà lấy.",
+  "6a4f64f1ca96a0831f08433a failMessage": "May mà tôi không đặt lòng tin vào người ngoài. Anh đã có cơ hội hiếm hoi được làm việc với tôi, vậy mà anh phá hỏng nó chỉ vì mấy lời nhảm nhí ngây thơ mà Mechanic nhồi vào đầu anh. Đáng lẽ tôi phải đoán trước được. Cút đi, thằng lính đánh thuê.",
+  "b90d51bef00228bca2339d1a": "Tìm chiếc laptop trong chỗ giấu đồ của Fence tại Đường phố Tarkov",
+  "0a8398bd9116a29b5e1e703d": "Giao nộp vật phẩm tìm được",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Xin chào. Tôi biết dạo này anh làm việc với Fence. Tôi sẽ không lên lớp anh về rủi ro khi giao du với hắn, nhưng có một điều tôi phải nói. Bằng cách nào đó, hắn đã tìm ra vị trí của những cơ sở TerraGroup chưa từng được nhắc đến ở bất cứ đâu, và giờ hắn đang chuyển vật liệu cùng thiết bị ra khỏi đó. Hãy nghĩ xem những nơi như vậy có thể che giấu điều gì, khi mà ngay cả thí nghiệm trên người và virus chết người còn dễ bị phanh phui hơn các cơ sở bí mật này. Fence đã thôi quan tâm đến thế giới bên ngoài từ lâu rồi, và thành thật mà nói, tôi cũng không còn cảm thấy mình thuộc về nó nữa. Nhưng điều đó không có nghĩa là ta vứt bỏ lẽ thường. Để những tài liệu như thế rơi vào tay một kẻ sẵn sàng bán chúng cho bất cứ ai chịu trả tiền là một rủi ro khổng lồ. Nếu muốn, hãy tự mình đọc những tài liệu này trước đã. Tôi sẽ đưa anh các khóa để thử phá mã. Tôi hy vọng anh sẽ lựa chọn đúng và mang chiếc laptop đó đến cho tôi.",
+  "6a4f658002d214b87f065c47 finishMessage": "Tôi mừng vì anh đứng về phía tôi. Đã có lúc tôi nghĩ anh sẽ thật sự bán dữ liệu cho Fence. Thành thật mà nói, tôi cũng chẳng ngạc nhiên, xét theo hướng mà thế giới này đang đi... Nhưng những người như anh cho tôi hy vọng rằng chúng ta vẫn còn có thể sửa chữa được phần nào mà không phải giết hại lẫn nhau trong quá trình đó.",
+  "6a4f658002d214b87f065c47 failMessage": "Tôi không tin rằng anh đã lựa chọn như vậy một cách có ý thức. Có lẽ anh đã vội vàng, hoặc có lẽ anh đã đánh giá thấp hậu quả. Giờ tất cả những gì chúng ta có thể làm là hy vọng rằng cơ sở đó cùng dữ liệu bên trong được giữ bí mật vì những lý do khác, chứ không phải vì chúng nguy hiểm hay quan trọng đến mức nào. Dù nói thật thì chính tôi cũng không tin vào điều đó...",
+  "229d1a927bbc1d087b6cf9d5": "Giải mã dữ liệu từ chiếc laptop của cơ sở bí mật",
+  "40c8444efce3b3feaccd4de1": "Đọc dữ liệu khôi phục được từ chiếc laptop của Fence",
+  "877b551afd428c25d30b94ba": "Giao nộp chiếc laptop",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Xin chào. Tôi không thể làm ngơ chuyện này nữa. Cách đây không lâu chúng ta đã nói về những vật liệu mà Black Division đang đưa ra khỏi Tarkov. Khi đó anh đã quyết định rồi, nhưng tôi lại xin anh giúp đỡ một lần nữa. Theo thông tin của tôi, đám đặc nhiệm này đã đánh bật mọi lực lượng khác khỏi phòng thí nghiệm TerraGroup, và giờ chúng thường xuyên quay lại đó. Có thể chúng đang tìm kiếm thứ gì đó, hoặc có thể chúng đang vơ vét sạch nơi ấy. Dù thế nào thì với chúng ta đó cũng chỉ là rủi ro. Nếu lý do duy nhất khiến thành phố này chưa bị san thành bình địa lại là một tập hồ sơ màu xám tầm thường chứa một công thức hóa học thì sao? Tôi không muốn tự mình kiểm chứng giả thuyết đó. Chúng ta phải quét sạch cơ sở này, hoặc ít nhất là làm chậm chiến dịch của Black Division. Tôi sẽ cung cấp mọi nguồn lực có thể, nhưng tôi cần anh trực tiếp tham gia.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Tôi không biết chúng ta đã thay đổi cán cân lực lượng chung được bao nhiêu. Dù sao đi nữa, đây không phải lúc để lơ là cảnh giác. Tôi sẽ cố hết sức tìm hiểu thêm về cách lực lượng của chúng được điều phối. Tôi sẽ báo cho anh ngay khi tìm được manh mối khả quan.",
+  "40180d6f502dd8d90f687a9d": "Hạ gục đặc nhiệm Black Division tại Phòng thí nghiệm",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Vào đi, ngồi xuống đã, đứng làm gì cho mệt... Trên đường tới đây anh không đụng phải đám lính áo đen đó chứ? Tốt. Cách đây không lâu Partisan đã chạm trán chúng trong lúc rút lui, suýt nữa thì mất mạng. Phải làm gì đó với bọn chúng, không thì chuyện này sẽ có kết cục tồi tệ. Và tôi không nói đến kiểu cướp bóc như bọn Scav đâu. Đây là mối đe dọa nghiêm trọng hơn nhiều. Đám lính đó nguy hiểm hơn bất kỳ kẻ nào ta từng đối mặt. Chính vì thế mà đối đầu trực diện với chúng sẽ là sai lầm. Không phải vô cớ mà thợ săn đặt bẫy thay vì cầm dao lao vào bầy sói. Đám lính này cứ lùng sục quanh khu nghỉ dưỡng sức khỏe ở chỗ chúng ta. Ta sẽ đánh chúng ở đó. Tôi cần anh đặt thuốc nổ TNT ở mọi lối vào khuôn viên. Partisan sẽ chiếm vị trí trong khu rừng gần đó và kết liễu cả nhóm sau khi các vụ nổ đã làm xong phần việc của chúng.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "Hình như chính tôi cũng nghe thấy vài tiếng nổ. Có vẻ Partisan đã tính sổ xong với những kẻ tấn công ông ấy lần trước. Phải hiểu kẻ thù của mình, và phải biết giới hạn của chính mình. Lần này thì thành công, nhưng chuyện sẽ chưa dừng ở đây đâu. Vậy nên hãy cẩn thận, và đừng tự đi chuốc lấy rắc rối.",
+  "313fd1ce1f0b5a2f57b83810": "Đặt một Gạch TP-200 TNT ở lỗ thủng hàng rào phía tây của Khu nghỉ dưỡng sức khỏe tại Bờ biển",
+  "e3b1f2de749b1faa0cf54833": "Đặt một Gạch TP-200 TNT ở lỗ thủng hàng rào phía bắc của Khu nghỉ dưỡng sức khỏe tại Bờ biển",
+  "e665588f840c29b786b9a306": "Đặt một Gạch TP-200 TNT ở lỗ thủng hàng rào phía đông của Khu nghỉ dưỡng sức khỏe tại Bờ biển",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Quay lại với chiến dịch của chúng ta. Tôi đã xác định được các nguồn phát sóng vô tuyến. Những điểm phát tín hiệu đó trước đây không có, và cách bố trí cho thấy ai đó đã dựng lên cả một mạng lưới trạm chuyển tiếp để phủ sóng toàn bộ một khu vực rộng lớn. Tôi chưa tận mắt nhìn thấy những trạm này, nhưng tôi tin chắc chúng là một phần cơ sở hạ tầng của Black Division. Chúng dùng các trạm đó để phối hợp tác chiến và giúp mọi tiểu đội luôn nắm rõ toàn bộ tình hình. Ở Tarkov, điều đó mang lại cho chúng một lợi thế khổng lồ, và đó là lợi thế mà ta có thể tước đi. Anh sẽ giúp chứ? Hãy kiểm tra những nơi có địa thế cao và đặc biệt chú ý đến các công trình cao nhất: ăng-ten, tháp, ống khói, những thứ kiểu như vậy. Ở đâu đó trên ấy, Black Division đã lắp các trạm chuyển tiếp của chúng. Hãy mang theo ống ngắm và để ý tìm hai chiếc bộ đàm được gắn với nhau thành một khối. Khi tìm thấy thì phá hủy chúng.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Làm tốt lắm, anh bạn. Hy vọng việc này sẽ làm chúng chậm lại, ít nhất là trong một thời gian.",
+  "6a6005143f5f3400df29df08": "Phá hủy máy phát trên ống khói nhà máy gần công trường xây dựng dang dở tại Hải quan",
+  "6a6005291934f2a1dc8149fe": "Phá hủy máy phát trên cột điện cao thế tại Hải quan",
+  "6a600538ae3ecd4fe4cd0dc3": "Phá hủy máy phát trên đỉnh núi tại Rừng",
+  "6a60053cfb7fdb4890ce1cf6": "Phá hủy máy phát trên tháp di động tại Rừng",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Tôi nghĩ tôi đã hiểu ra chúng đang tìm gì. Mỗi chiếc laptop mà Black Division thu gom từ các cơ sở TerraGroup đều chứa các mảnh của một loại mã truy cập nào đó... Nó có thể là một khóa vạn năng, hoặc có lẽ là một lệnh dùng để kích hoạt một giao thức đặc biệt. Quy luật chỉ lộ ra sau bước giải mã ban đầu, mà ngay cả khi đó cũng chỉ thấy trên một số laptop. Đơn giản là tôi không có đủ thời gian để tự mình xử lý ngần ấy dữ liệu, nên tôi không thể làm việc này nếu thiếu anh giúp. Nếu anh muốn biết Black Division thật sự đang nhắm đến điều gì, hãy tìm những chiếc laptop mang dấu niêm phong của chúng. Tôi cần anh thực hiện bước giải mã ban đầu, về cơ bản là áp dụng vài \"khóa\" đầu tiên, trước khi tôi tiếp quản phần chính của vụ bẻ khóa. Tôi sẽ đưa anh hướng dẫn. Khi xong, hãy chuyển dữ liệu sang bất kỳ thiết bị lưu trữ nào phù hợp và mang nó đến cho tôi. Tôi sẽ trả công cho anh, dù cuối cùng chúng ta có tìm được mọi câu trả lời hay không.",
+  "6a4f7a63e41198323708563b finishMessage": "Cảm ơn anh đã mang những ổ này đến. Tôi đã phân tích dữ liệu từ vài chiếc laptop mà chúng ta thu được và đã trao đổi với Elektronik. Tôi đã nhầm khi cho rằng đó là một giao thức. Tôi nghĩ nó chỉ đơn giản là một cơ sở dữ liệu phân tán. Nhưng khác với các hệ thống thương mại trong giới IT, cơ sở dữ liệu này được xây dựng theo cách rất khác. Rõ ràng TerraGroup đã hy sinh hiệu năng và tính dễ truy cập để đổi lấy bảo mật nhiều lớp cùng một hệ thống kiểm soát truy cập chặt chẽ. Gần như là họ thà mất dữ liệu vĩnh viễn còn hơn để nó rơi vào tay kẻ khác. Vậy nên tôi e rằng tôi sẽ chưa có gì thú vị để kể cho anh cho đến khi tôi có thời gian đào sâu hơn nhiều vào những chiếc laptop này.",
+  "12632684c21f7e8c5d232e9f": "Giao nộp dữ liệu từ một chiếc Black Division rugged laptop",
+
+  // Price for Information (Lightkeeper)
+  "6a4f8263880234875007d5fa description": "Tất nhiên rồi. Họ không phải lính đánh thuê tầm thường. Họ đóng một vai trò quan trọng trong những gì đang diễn ra và những gì sẽ xảy ra sau này.\n\nNhưng tôi sẽ không kể cho anh nhiều hơn những gì anh cần biết. Anh đã chạm trán họ rồi. Rõ ràng anh muốn tác động đến điều gì đó. Nhưng anh sẽ chẳng thay đổi được gì theo cách này. Anh sẽ chỉ trở thành thêm một mục tiêu nữa của họ.\n\nTôi đề xuất một thỏa thuận khác. Hãy tự tay sửa chữa sai lầm của mình, và có lẽ tôi sẽ chia sẻ thông tin mà anh đang tìm kiếm.\n\nTrước hết, chúng ta cần dọn sạch một tuyến đường. Hãy đi theo tuyến từ bờ biển đến khu rừng, băng qua căn cứ quân sự, và loại bỏ mọi mối đe dọa tiềm tàng trên đường đi. Nhưng nếu thấy Black Division, tuyệt đối không được giao chiến với họ trong bất kỳ hoàn cảnh nào.",
+  "6a4f8263880234875007d5fa finishMessage": "Anh thật sự vẫn chưa hiểu, hay chỉ đơn giản là không chịu tin vào những gì mình đang thấy? Ngay từ đầu USEC đã là một công cụ của TerraGroup. Và như mọi công cụ, họ mất đi giá trị khi đã hoàn thành mục đích của mình. Nhưng khác với họ, Black Division nhận lệnh trực tiếp từ những người định hình dòng chảy sự kiện trên thế giới. Và tôi không nói đến các quản lý của TerraGroup.\n\nCác cơ sở của tập đoàn ở Tarkov không còn cần được bảo vệ nữa. Thành phố này đòi hỏi một công cụ chính xác hơn để cắt bỏ, như trong phẫu thuật, tất cả những gì không có chỗ ở đây. Và tôi khuyên anh không nên can thiệp vào chiến dịch.",
+  "a5b9dd7702fe93d59a6ecdb5": "Sử dụng điểm chuyển tiếp từ Bờ biển đến Ngọn hải đăng (Trong một lần đột kích)",
+  "daa0a73915a25ad6a5107c0b": "Sử dụng điểm chuyển tiếp từ Ngọn hải đăng đến Dự trữ (Trong một lần đột kích)",
+  "d4ac418897df5e5c2ba40bce": "Sử dụng điểm chuyển tiếp từ Dự trữ đến Rừng (Trong một lần đột kích)",
+  "3e752f0963c137ebc42dd735": "Tiêu diệt 10 mục tiêu bất kỳ, trừ Black Division, trong khi hoàn thành các mục tiêu nhiệm vụ khác",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "Anh muốn thấy toàn bộ bức tranh, nhưng anh quên rằng mình vẫn chỉ là một công cụ. Để biết nhiều hơn, anh sẽ phải đứng lên trên tình thế và quên đi những phe phái trong cuộc xung đột mà anh vẫn quen thuộc. Anh có chắc mình đã sẵn sàng cho điều đó chưa? Vậy thì hãy nghe kỹ nhiệm vụ tiếp theo. Anh phải làm theo chỉ dẫn một cách chính xác. Đầu tiên, hãy lấy vật thể từ Container 14 trong bãi đỗ xe Ultra. Để làm vậy, hãy khôi phục điện tại trạm điện, sau đó đi lên Burger Spot và tìm tấm bảng ẩn trong nhà vệ sinh. Dùng thẻ có ký hiệu #11SR trên tấm bảng, rồi đi xuống phòng an toàn của TerraGroup trong bãi đỗ xe. Nó nằm cạnh thang cuốn từ OLI và lỗ thủng trên tường bãi đỗ xe. Bên trong có một cần gạt để mở Container 14. Bản thân container nằm trong bãi đỗ xe bên dưới IDEA, cạnh lối ra về phía trạm điện. Hãy tìm container màu xanh lá có ký hiệu TerraGroup. Khi đã lấy được chiếc vali, hãy đến khu trung tâm thành phố. Tìm đường đến nhà hàng trên tầng ba của Khách sạn Pinewood. Để chiếc vali lại trên ban công. Sau đó, bắn một phát pháo sáng tín hiệu màu vàng gần chiếc xe điện bị sụp xuống lòng đất. Và hãy nhớ: không được có nhân chứng. Tiến hành chiến dịch vào ban đêm và không để bất kỳ ai có thể đã nhìn thấy anh sống sót. Khi mọi việc xong xuôi, hãy quay lại gặp tôi.",
+  "6a4f82d2c871d92f960543c6 finishMessage": "Nếu tôi nói cho anh biết bên trong có gì, anh đã không nhận việc này. Nhưng đừng lo, bên trong không có virus cũng chẳng có phóng xạ.\n\nAnh đã đúng một điều. Black Division có những nhiệm vụ vượt ra ngoài việc dọn sạch các cơ sở. Ở Tarkov vẫn còn những mẫu vật mà các đối thủ cạnh tranh sát nhất của TerraGroup phải mất ít nhất mười năm mới có được. Tôi sẽ không nói cho anh biết chúng là gì hay chúng làm được gì.\n\nCó những thứ đáng giá hơn cả thành phố này và tất cả những người sống trong đó. Con người có thể chết, nhưng những món quà phải tồn tại để bước vào thế giới mới. Sau chiến dịch của Black Division ở Tarkov, sẽ không còn gì cản đường kế hoạch nữa.",
+  "77290e11928c2ae37676e2a9": "Hạ gục mục tiêu bất kỳ trong khoảng thời gian từ 20:00 đến 08:00 tại Trao đổi (Trong một lần đột kích)",
+  "866bf719f6365b5196afb0b3": "Tìm bảng quẹt thẻ ẩn trong nhà vệ sinh Burger Spot tại Trao đổi (Trong một lần đột kích)",
+  "bb79b288bb6be0e773534022": "Tìm phòng an toàn ẩn của TerraGroup tại Trao đổi (Trong một lần đột kích)",
+  "54bd37365a37aa668bf6ad49": "Tìm và tiếp cận Container 14 tại Trao đổi (Trong một lần đột kích)",
+  "08ef80dd2e1fe09de81d30db": "Lấy Carbon fiber case từ Container 14 (Trong một lần đột kích)",
+  "14b2e6fd6c15ae04b0ecd15e": "Sử dụng điểm chuyển tiếp từ Trao đổi đến Đường phố Tarkov (Trong một lần đột kích)",
+  "7002d9c7e7322c1851882c6d": "Hạ gục mục tiêu bất kỳ trong khoảng thời gian từ 20:00 đến 08:00 tại Đường phố Tarkov (Trong một lần đột kích)",
+  "befcb03860765559ce0263ae": "Cất giấu Carbon fiber case trên ban công tầng 3 của nhà hàng Khách sạn Pinewood tại Đường phố Tarkov (Trong một lần đột kích)",
+  "512a0cfeadf04665648d276a": "Bắn một phát pháo sáng tín hiệu màu vàng tại chiếc xe điện bị sụp xuống cống ngầm tại Đường phố Tarkov (Trong một lần đột kích)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "Anh muốn thấy toàn bộ bức tranh, nhưng anh quên rằng mình vẫn chỉ là một công cụ. Để biết nhiều hơn, anh sẽ phải đứng lên trên tình thế và quên đi những phe phái trong cuộc xung đột mà anh vẫn quen thuộc. Anh có chắc mình đã sẵn sàng cho điều đó chưa? Vậy thì hãy nghe kỹ nhiệm vụ tiếp theo. Anh phải làm theo chỉ dẫn một cách chính xác. Đầu tiên, hãy lấy vật thể từ Container 14 trong bãi đỗ xe Ultra. Để làm vậy, hãy khôi phục điện tại trạm điện, sau đó đi lên Burger Spot và tìm tấm bảng ẩn trong nhà vệ sinh. Dùng thẻ có ký hiệu #11SR trên tấm bảng, rồi đi xuống phòng an toàn của TerraGroup trong bãi đỗ xe. Nó nằm cạnh thang cuốn từ OLI và lỗ thủng trên tường bãi đỗ xe. Bên trong có một cần gạt để mở Container 14. Bản thân container nằm trong bãi đỗ xe bên dưới IDEA, cạnh lối ra về phía trạm điện. Hãy tìm container màu xanh lá có ký hiệu TerraGroup. Khi đã lấy được chiếc vali, hãy đến khu trung tâm thành phố. Tìm đường đến nhà hàng trên tầng ba của Khách sạn Pinewood. Để chiếc vali lại trên ban công. Sau đó, bắn một phát pháo sáng tín hiệu màu vàng gần chiếc xe điện bị sụp xuống lòng đất. Và hãy nhớ: không được có nhân chứng. Tiến hành chiến dịch vào ban đêm và không để bất kỳ ai có thể đã nhìn thấy anh sống sót. Khi mọi việc xong xuôi, hãy quay lại gặp tôi.",
+  "6a8d4ea68a0ba8e3c5036b95 finishMessage": "Nếu tôi nói cho anh biết bên trong có gì, anh đã không nhận việc này. Nhưng đừng lo, bên trong không có virus cũng chẳng có phóng xạ.\n\nAnh đã đúng một điều. Black Division có những nhiệm vụ vượt ra ngoài việc dọn sạch các cơ sở. Ở Tarkov vẫn còn những mẫu vật mà các đối thủ cạnh tranh sát nhất của TerraGroup phải mất ít nhất mười năm mới có được. Tôi sẽ không nói cho anh biết chúng là gì hay chúng làm được gì.\n\nCó những thứ đáng giá hơn cả thành phố này và tất cả những người sống trong đó. Con người có thể chết, nhưng những món quà phải tồn tại để bước vào thế giới mới. Sau chiến dịch của Black Division ở Tarkov, sẽ không còn gì cản đường kế hoạch nữa.",
+  "0638b515eaf091c77466060b": "Báo cáo với Lightkeeper",
+
+  // Historical Prospects (Lightkeeper)
+  "6a4f82e11b7350af050b2e1c description": "Tốt hơn là anh nên bàn chuyện đó với các Nhân Chứng. Họ sẵn sàng làm bất cứ điều gì để được thấy thế giới mới.\n\nHầu hết sẽ không bao giờ vươn lên được dưới những luật lệ mới. Nhưng ngay cả những hành động và sự kiện nhỏ nhất cũng sẽ trở thành nền móng mà nhân loại dựa vào sau cuộc chuyển giao.\n\nCó lẽ anh sẽ không hiểu được bản chất của quá trình mà anh đã trở thành một phần, chỉ đơn giản vì anh có mặt ở Tarkov. Black Division có một vai trò đặc biệt, nhưng ngay cả họ cũng không được định sẵn để tái sinh.\n\nHọ sẽ mở đường, một con đường mà chỉ số ít người được chọn mới được phép bước đi. Nếu anh chống lại điều không thể tránh khỏi, Black Division cũng sẽ tìm đến anh. Khôn ngoan hơn là hãy chấp nhận thực tại.\n\nCác Nhân Chứng báo rằng một nhóm PMC đang cản trở các chiến dịch ban đêm của Black Division. Hãy chấm dứt chuyện đó, và mang dogtag của những kẻ anh giết đến các địa điểm nghi lễ để làm bằng chứng.",
+  "6a4f82e11b7350af050b2e1c finishMessage": "Anh đang cố đơn giản hóa tình hình quá mức. Tôi chưa từng gặp trực tiếp Thomas, nhưng tôi hiểu cách anh ta nhìn thế giới. Những năm tháng phục vụ trong SAS đã để lại dấu ấn, và sau sự cố khiến anh ta bị loại khỏi quân ngũ... Chẳng điều gì làm tôi ngạc nhiên nữa.\n\nTrong Black Division, anh ta tham gia các chiến dịch dọn sạch cơ sở và loại bỏ mục tiêu, và có lẽ anh ta cũng chẳng tìm được chỗ nào khác dùng mình tốt hơn. Wedge đã trở thành, hay đúng hơn là tự biến mình thành, một công cụ hoàn hảo cho những nhiệm vụ cụ thể, nhưng không còn hữu ích cho bất cứ việc gì khác.\n\nTất nhiên, anh ta không tin vào sự tái sinh hay trật tự mới sẽ đến sau đó. Nhưng lịch sử chưa bao giờ phụ thuộc vào niềm tin hay ý kiến của những người bị kẹt giữa hai thớt cối xay của nó.",
+  "c984ee1ad51886a001e712a5": "Tiêu diệt 3 lính PMC trong khoảng thời gian từ 22:00-08:00 tại Hải quan",
+  "d6eadd47466a63949ea6910f": "Cất giấu 3 Dogtag PMC trong phòng được đánh dấu tại Hải quan",
+  "7438c8bd06323dcf6965cb2b": "Tiêu diệt 3 lính PMC trong khoảng thời gian từ 22:00-08:00 tại Rừng",
+  "164510d8d6dbd6acdd2702f5": "Cất giấu 3 Dogtag PMC tại vòng tròn được đánh dấu ở ngôi làng bỏ hoang tại Rừng",
+  "2184c8dcf015e8ba1b5b283a": "Tiêu diệt 3 lính PMC trong khoảng thời gian từ 22:00-08:00 tại Đường phố Tarkov",
+  "acac7fc973280b7042c80363": "Cất giấu 3 Dogtag PMC trong vòng tròn được đánh dấu ở căn hộ tầng hai tại Nikitskaya St. 8 trên Đường phố Tarkov"
+}

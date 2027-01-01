@@ -23,7 +23,7 @@ internal sealed class SeasonRow
         var box = _section.GetComponentInChildren<GridLayoutGroup>(true);
         for (var i = box.transform.childCount - 1; i >= 0; i--) UnityEngine.Object.DestroyImmediate(box.transform.GetChild(i).gameObject);
         // The game shows a key it has no translation for as it is.
-        foreach (var heading in _section.GetComponentsInChildren<LocalizedText>(true)) heading.LocalizationKey = "SEASONS";
+        foreach (var heading in _section.GetComponentsInChildren<LocalizedText>(true)) heading.LocalizationKey = Words.Say("SEASONS");
 
         box.cellSize = new Vector2(box.cellSize.x, 56);
         foreach (var season in SeasonList.All) _cards[season.Id] = AddCard(box.transform.Cast<RectTransform>(), season, () => toggle(season.Id));
@@ -33,7 +33,7 @@ internal sealed class SeasonRow
     {
         var template = _list._commonPerkTemplate;
         var card = SeasonPageParts.Card(template, box, 0, 0, 0, 0);
-        var counts = $"  <size=13><color=#95a5a8>{season.Common} common, {season.Personal} personal</color></size>";
+        var counts = $"  <size=13><color=#95a5a8>{Words.Say("{0} common, {1} personal", season.Common, season.Personal)}</color></size>";
         SeasonPageParts.Text(template, card, season.Name.ToUpperInvariant() + counts, 18, template._name.color, TextAlignmentOptions.MidlineLeft, 24, 0);
         CommonToggles.Box(card, _list._personalPerkTemplate).onClick.AddListener(click);
         return card;

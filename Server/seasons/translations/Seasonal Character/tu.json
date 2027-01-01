@@ -1,0 +1,125 @@
+{
+  // The mod's own buttons, messages and letters in Turkish. Machine-translated for this mod, not official: corrections are welcome.
+  // Each line has the English text first, which has to stay as it is, and then the translation. Keep what's in { }.
+  // "MMMM d, yyyy, HH:mm" is how a date is written: d is the day, M the month as a number.
+
+  // Creating a character
+  "Rules from add-ons.": "Eklentilerden gelen kurallar.",
+  "The season's rules.": "Sezonun kuralları.",
+  "The seasons' rules.": "Sezonların kuralları.",
+  "Click one with a checkbox to switch it off for this character.": "Onay kutusu olan bir kurala tıklayarak onu bu karakter için kapatabilirsiniz.",
+  "Click one to switch it off for this character.": "Bir kurala tıklayarak onu bu karakter için kapatabilirsiniz.",
+  "You can change this later in Character > Skills > Modifiers.": "Bunu daha sonra Karakter > Yetenekler > Modifiers bölümünden değiştirebilirsiniz.",
+  "This can't be changed later.": "Bu daha sonra değiştirilemez.",
+  "ADD-ONS": "EKLENTİLER",
+  "Deadline missed": "Son tarih kaçırıldı",
+  "There are no modifiers to choose from. Continue without any, or go back and choose a season.": "Seçilebilecek modifier yok. Modifier olmadan devam edin ya da geri dönüp bir sezon seçin.",
+  "You selected zero seasons.": "Hiç sezon seçmediniz.",
+  "You selected {0} as your only season.": "Tek sezon olarak şunu seçtiniz: {0}.",
+  "You selected {0}.": "Seçiminiz: {0}.",
+  "Only modifiers from your add-ons will appear in the selection screen.": "Seçim ekranında yalnızca eklentilerinizdeki modifier'lar görünecek.",
+  "No modifiers will be applied.": "Hiçbir modifier uygulanmayacak.",
+  "Only modifiers from this season and your add-ons will appear in the selection screen.": "Seçim ekranında yalnızca bu sezondaki ve eklentilerinizdeki modifier'lar görünecek.",
+  "Only modifiers from this season will appear in the selection screen.": "Seçim ekranında yalnızca bu sezondaki modifier'lar görünecek.",
+  "Modifiers from all these seasons and your add-ons will appear in the selection screen.": "Seçim ekranında tüm bu sezonlardaki ve eklentilerinizdeki modifier'lar görünecek.",
+  "Modifiers from all these seasons will appear in the selection screen.": "Seçim ekranında tüm bu sezonlardaki modifier'lar görünecek.",
+  "YOUR SEASONS": "SEZONLARINIZ",
+  "YOUR SEASON": "SEZONUNUZ",
+  "CONTINUE": "DEVAM ET",
+  "BACK": "GERİ",
+  "CHOOSE A SEASON": "BİR SEZON SEÇİN",
+  "Pick one to play it as it was, or several to mix them.": "Aslına uygun oynamak için birini, karıştırmak için birkaçını seçin.",
+  "{0} common and {1} personal modifiers": "{0} ortak ve {1} kişisel modifier",
+  "SEASON {0}": "SEZON {0}",
+  "CUSTOM SEASON": "ÖZEL SEZON",
+  "Always available": "Her zaman mevcut",
+  "No season selected.": "Sezon seçilmedi.",
+  "{0}, with its own values.": "{0}, kendi değerleriyle.",
+  "Mixed. Where a modifier differs between seasons, you choose which one you want.": "Karışık. Bir modifier sezonlar arasında farklıysa hangisini istediğinizi siz seçersiniz.",
+
+  // Changing the modifiers of a character
+  "{0} can't be removed, so your character has to keep {1}.": "Şu kaldırılamaz: {0}. Bu yüzden karakteriniz şu sezonda kalmak zorunda: {1}.",
+  "Season stays": "Sezon kalıyor",
+  "You can't remove this again later: {0}.": "Bunu daha sonra kaldıramazsınız: {0}.",
+  "Save anyway?": "Yine de kaydedilsin mi?",
+  "Permanent modifier": "Kalıcı modifier",
+  "Something went wrong. BepInEx/LogOutput.log has the details. Restart the game before playing on.": "Bir şeyler ters gitti. Ayrıntılar BepInEx/LogOutput.log dosyasında. Oynamaya devam etmeden önce oyunu yeniden başlatın.",
+  "Modifiers not saved": "Modifier'lar kaydedilmedi",
+  "POINTS LEFT: {0}": "KALAN PUAN: {0}",
+  "EDIT": "DÜZENLE",
+  "SAVE": "KAYDET",
+  "CANCEL": "İPTAL",
+  "SEASONS": "SEZONLAR",
+  "{0} common, {1} personal": "{0} ortak, {1} kişisel",
+
+  // Picking padlocks
+  "Lockpicking {0:F1}": "Kilit Açma {0:F1}",
+  "Pick the lock": "Kilidi aletle aç",
+
+  // The Scav side
+  "This character can't play as a Scav": "Bu karakter Scav olarak oynayamaz",
+
+  // On the cards
+  "Always on": "Her zaman açık",
+  "Add-on": "Eklenti",
+  "Can't be removed later": "Daha sonra kaldırılamaz",
+  "Restart the game to get its tasks": "Görevlerini almak için oyunu yeniden başlatın",
+  "Ending reached in time. This character is safe": "Hikâyenin bir sonuna zamanında ulaşıldı. Bu karakter güvende",
+  "Missed. This is a backup, so it won't be wiped again": "Son tarih kaçırıldı. Bu bir yedek, bu yüzden tekrar sıfırlanmayacak",
+  "Time ran out. This character is wiped at the next game start": "Süre doldu. Bu karakter, oyun bir daha başlatıldığında sıfırlanacak",
+  "Deadline: {0} ({1})": "Son tarih: {0} ({1})",
+  "The Flea Market is open": "Bit Pazarı açık",
+  "Stays closed because of another modifier": "Başka bir modifier yüzünden kapalı kalıyor",
+  "Opens by {0} ({1})": "En geç {0} tarihinde açılır ({1})",
+  "Restart the game for its task.": "Görevini almak için oyunu yeniden başlatın.",
+  "{0} of {1} liters.": "{0} / {1} litre.",
+  "MMMM d, yyyy, HH:mm": "dd.MM.yyyy HH:mm",
+  "{0} days left": "{0} gün kaldı",
+  "{0} hours left": "{0} saat kaldı",
+  "{0} minutes left": "{0} dakika kaldı",
+  "about a minute left": "yaklaşık bir dakika kaldı",
+
+  // When changes can't be saved
+  "The game sent a request the server doesn't understand. Are both halves of the mod the same version?": "Oyun, sunucunun anlamadığı bir istek gönderdi. Modun iki parçası da aynı sürüm mü?",
+  "This profile has no character yet.": "Bu profilde henüz karakter yok.",
+  "The server doesn't have some of these modifiers any more. Restart the game.": "Bu modifier'ların bazıları artık sunucuda yok. Oyunu yeniden başlatın.",
+  "{0} can't be removed.": "\"{0}\" kaldırılamaz.",
+  "{0} is always on in {1}.": "\"{0}\" şu sezonda her zaman açıktır: {1}.",
+  "{0} is from {1}, so the character has to keep that season.": "\"{0}\" şu sezona ait: {1}. Bu yüzden karakter o sezonda kalmak zorunda.",
+  "{0} can only be picked for a new character.": "\"{0}\" yalnızca yeni bir karakter için seçilebilir.",
+  "{0} is from a season this character doesn't have.": "\"{0}\" bu karakterde olmayan bir sezona ait.",
+  "{0} needs {1}.": "\"{0}\" için şu gerekli: {1}.",
+  "You can only have one version of {0}.": "Şunun yalnızca bir sürümüne sahip olabilirsiniz: {0}.",
+  "The modifiers cost {0} more points than you have.": "Modifier'lar için {0} puanınız eksik.",
+  "{0} and {1} can't be combined.": "\"{0}\" ile \"{1}\" birlikte kullanılamaz.",
+
+  // Letters and other messages
+  "{0} didn't reach an ending before the deadline and was wiped. There's a backup. To play {0} again, close the game and the server and copy the file from {1} to {2}. The new character will be replaced.": "{0}, son tarihten önce hikâyenin bir sonuna ulaşamadı ve sıfırlandı. Bir yedek var. {0} ile tekrar oynamak için oyunu ve sunucuyu kapatıp dosyayı {1} konumundan {2} konumuna kopyalayın. Yeni karakterin yerini alacak.",
+  "Traders don't repair anything for this character.": "Tüccarlar bu karakter için hiçbir şeyi tamir etmez.",
+  "The Flea Market is open to you.": "Bit Pazarı size açık.",
+  "The others have brought enough fuel. The trucks are on the road, and the Flea Market is open to you.": "Diğerleri yeterince yakıt getirdi. Kamyonlar yolda ve Bit Pazarı size açık.",
+
+  // The task for the Flea Market
+  "{0}: {1} liters": "{0}: {1} litre",
+  "a day": "bir gün",
+  "{0} days": "{0} gün",
+  "Nobody trades on the Flea Market right now. The trucks that supplied it are ours, and they're standing still. Bring me {0} liters of fuel and they'll drive again.": "Şu anda Bit Pazarı'nda kimse ticaret yapmıyor. Oraya mal taşıyan kamyonlar bizim ve yerlerinden kıpırdamıyorlar. Bana {0} litre yakıt getirin, yeniden yola çıksınlar.",
+  "{0}. Only full tanks count, and you can mix them.": "{0}. Yalnızca dolu tanklar sayılır ve bunları karıştırabilirsiniz.",
+  "You're not the only one collecting. If you'd rather wait, the others will have enough {0} after you came here.": "Yakıt toplayan tek kişi siz değilsiniz. Beklemeyi tercih ederseniz, buraya gelişinizden {0} sonra diğerleri yeterince toplamış olacak.",
+  "{0} liters, in full tanks. I'll tell the drivers to get ready.": "{0} litre, dolu tanklarda. Şoförlere hazırlanmalarını söyleyeceğim.",
+  "That makes {0} liters. The trucks are on the road, and the Flea Market is open to you.": "Böylece {0} litre oldu. Kamyonlar yolda ve Bit Pazarı size açık.",
+  "Hand over the item: {0} (100% resource, {1} liters each)": "Eşyayı teslim et: {0} (%100 kaynak, her biri {1} litre)",
+
+  // Trading
+  "You can only buy {0} of these until the trader restocks.": "Tüccar stok yenileyene kadar bundan yalnızca {0} adet satın alabilirsiniz.",
+  "The Flea Market isn't open to this character yet.": "Bit Pazarı bu karaktere henüz açık değil.",
+  "The Flea Market doesn't take this currency.": "Bit Pazarı bu para birimini kabul etmiyor.",
+
+  // Letters about insured gear
+  "Your insured gear from {location} is being looked for. You'll hear from me.": "{location} bölgesindeki sigortalı ekipmanınız aranıyor. Benden haber alacaksınız.",
+  "Here is the gear you insured and lost on {date} at {time}. Collect it before the storage time runs out.": "{date} {time} tarihinde kaybettiğiniz sigortalı ekipman burada. Saklama süresi dolmadan teslim alın.",
+  "None of the gear you insured could be found on {location}.": "Sigortaladığınız ekipmanın hiçbiri {location} bölgesinde bulunamadı.",
+  "Nobody comes back from {location} with insured gear. It's gone.": "{location} bölgesinden kimse sigortalı ekipmanla dönmez. Ekipmanınız gitti.",
+  "The storage time of your insured gear is over.": "Sigortalı ekipmanınızın saklama süresi doldu.",
+  "The insurance from {date} at {time} is settled.": "{date} {time} tarihli sigorta işlemi kapandı."
+}

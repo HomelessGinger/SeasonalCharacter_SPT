@@ -21,6 +21,6 @@ internal static class NoScavTextPatch
     {
         if (!MoreEffects.Has(__instance._profile, MoreEffects.NoScav)) return;
         __instance._savagesBigButton.interactable = false;
-        __instance._savageBlockMessage.text = "This character can't play as a Scav";
+        __instance._savageBlockMessage.text = Words.Say("This character can't play as a Scav");
     }
 }

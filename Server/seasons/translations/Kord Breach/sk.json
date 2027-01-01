@@ -1,0 +1,294 @@
+{
+  // The tasks and modifiers of Kord Breach in Slovak. Machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Bez poistenia",
+  "69c41a19cd28c936320a7523 description": "• Pred raidom nie je možné poistiť predmety",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Domáci majster",
+  "69c41a86383fc5c9ad03f3d5 description": "• Čas výroby predmetov je skrátený o 50 %\n• Zručnosť Crafting začína na úrovni 51",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "Skúsení PMC",
+  "69c41adf883efd5e3b09ccae description": "• Tvoja postava získava o 25 % viac skúseností",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Nedostatok pancierov",
+  "69ce5d9296f3b267fa08f137 description": "• Obchodníci v celom Tarkove zápasia s nedostatkom pancierov",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• Na niektorých mapách môžeš naraziť na operátorov Black Division",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Úlohy Kord Breach",
+  "3341473f14047c8323e617a0 description": "• Úlohy sezóny sú dostupné, začínajú sa úlohou Uninvited Guests - Part 1 od Prapora\n• Vyžaduje Black Division",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Hideout bez FiR",
+  "69ce5eb3e4b79de94a0d78c8 description": "• Zóny v Hideoute nevyžadujú status Found in raid",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofília",
+  "69c3cd003ffdba4e68086bd7 description": "• Šanca na krvácanie je zvýšená o 25 %",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporóza",
+  "69c3cddcfb79911cf20022d6 description": "• Šanca na zlomeninu končatiny je zvýšená o 25 %\n• Pády z výšky spôsobujú o 20 % väčšie poškodenie",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Tak to bolelo!",
+  "69c3d036042c81ad9209eeae description": "• Všetky lekárničky spotrebúvajú o 25 % viac zdrojov",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Neschopný",
+  "69c3d21749d7d7c520026425 description": "• Všetky zručnosti postavy sa rozvíjajú o 25 % pomalšie (okrem Ostreľovacích pušiek)\n• Všetky zručnosti postavy je možné zvýšiť iba na úroveň 30 (okrem Craftingu)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polydipsia",
+  "69c3d2acfe3c5632e4045fe8 description": "• Hydratácia sa míňa o 15 % rýchlejšie",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Chronický únavový syndróm",
+  "69c3d35feaf97663fb0bb367 description": "• Energia sa míňa o 20 % rýchlejšie",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Osobnostné vákuum",
+  "69c3d43030f896ebef0ed357 description": "• Zručnosť Charisma nie je možné zvyšovať\n• Všetok tovar obchodníkov je o 20 % drahší",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Status Fresh wound nie je možné odstrániť až do konca raidu",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alergik",
+  "69c3d6a9af28f094100fe128 description": "• Získaš alergiu na 3 náhodné predmety z kategórie Potraviny alebo Zdravotnícka starostlivosť",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Bez Flea Marketu",
+  "69c3da8fc0e4deb02605f3c9 description": "• Obchodovanie s hráčmi na Flea Markete je vypnuté",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maratónec",
+  "69c3e8d8af28f094100fe130 description": "• Výdrž rúk a nôh sa míňa o 20 % pomalšie",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Zrodený v kríkoch",
+  "69c405a9d7a7b2ca660e0c56 description": "• Chôdza vegetáciou spôsobuje o 75 % menej hluku a spomalenia pohybu",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Čas na džús",
+  "69c406731d8aec4a2b0551bd description": "• Vypitie džúsu pridá efekt Painkiller na 60 sekúnd",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Pouličná daň",
+  "69c40cb782362c4aff041510 description": "• Raz za týždeň ti niektorí Scavovia zaplatia výpalné",
+  "69c40cb782362c4aff041510 mail": "Pár miestnych Scavov tu pre teba toto nechalo. Vraj je to za to, aby bol pokoj.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Strelec z Tarkova",
+  "69c40e131f8903ce7a06984c description": "• Rýchlosť rozvoja zručnosti Ostreľovacie pušky je zvýšená o 100 %\n• Zručnosť Ostreľovacie pušky začína na úrovni 25",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Diéta",
+  "69c40f9f9b5263783d0fe51d description": "• Všetky potraviny spotrebúvajú o 50 % menej zdrojov",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofília",
+  "69c4116a383fc5c9ad03f3d1 description": "• Šanca na krvácanie je znížená o 25 %",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hypodipsia",
+  "69c411d8883efd5e3b09ccab description": "• Hydratácia sa míňa o 20 % pomalšie",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polyfágia",
+  "69c412519b5263783d0fe520 description": "• Energia sa míňa o 20 % pomalšie",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Pevné kosti",
+  "69c41632d7a7b2ca660e0c59 description": "• Šanca na zlomeninu končatiny je znížená o 25 %\n• Pády z výšky spôsobujú o 20 % menšie poškodenie",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Tretia noha",
+  "69ce62886e199f4bbe0ab19b description": "• Rýchlosť pohybu je znížená o 1 %\n• Nákupy u Terapeutky sú o 5 % lacnejšie",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protokol Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Okamžite dostaneš bezpečnostný kontajner Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protokol Kappa: tvoj bezpečnostný kontajner je v prílohe. Nestrať ho.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Zázračné dieťa",
+  "6a578102e7737aa469066518 description": "• Získavaš o 30 % viac skúseností v zručnostiach",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Šťastlivec",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Smoliar",
+  "6a578ac032cea863f505beed description": "• Tvoja smola môže mať niekedy hrozivé následky",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Vyčerpanie",
+  "69c3ce913ffdba4e68086bdb description": "• Výdrž rúk a nôh sa obnovuje o 20 % pomalšie\n• Výdrž rúk a nôh je znížená o 10",
+  // Safecracker
+  "69c405332f253132020be099 name": "Kasár",
+  "69c405332f253132020be099 description": "• Mechanické kľúče majú 25% šancu, že sa pri použití neopotrebujú",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Námorníkova nostalgia",
+  "69c40ae21d8aec4a2b0551c2 description": "• Zjedenie rybej konzervy pridá efekt Health regeneration (+2) na 30 sekúnd",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Mladosť",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Energia sa míňa o 20 % pomalšie\n• Výdrž rúk a nôh je zvýšená o 10",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Herkules",
+  "69c410831f8903ce7a06984f description": "• Zručnosti Strength a Endurance začínajú na úrovni 15",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Šprintér",
+  "69c41111cd28c936320a7520 description": "• Rýchlosť behu je zvýšená o 5 %",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Priemerný",
+  "69ce64064e0a1c7ca20781d3 description": "• Všetky zručnosti postavy sú nastavené na úroveň 25, ale nie je možné ich ďalej zvyšovať (okrem Craftingu)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Outsider",
+  "6a578b8c5372fb646802e5fa description": "• Do sezóny vstupuješ neskôr než všetci ostatní, ale je priskoro ťa odpísať.\n• +4 body modifikátorov navyše.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Poškodený bezpečnostný kontajner",
+  "69c3da13eaf97663fb0bb36d description": "• Do bezpečnostného kontajnera môžeš vložiť iba hotovosť, kľúče, psie známky, špeciálne vybavenie, niektoré kontajnery a dokumenty Battle Passu",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Body zadarmo",
+  "8ed9fdc437c1844129fcff30 description": "• Cheat: dá 10000 bodov a nič iné nerobí",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "Á, to si ty. Som rád, že ešte žiješ... Niekto mi likviduje chlapov, rovno celé jednotky, chápeš? Jednoducho zmiznú zo sveta. A nikto nemá žiadne požiadavky! Ja tých hajzlov, čo za to môžu, nájdem, o tom nepochybuj. Ale teraz mám na krku niečo, čo nepočká. Pomôžeš mi? Najviac súri jeden kus techniky, ktorý som mal dostať z pobrežia ku klientovi na sever. Plán bol taký, že to moji chlapci prevezmú od kontaktu v prístave a odovzdajú vodičovi BTR. Lenže sa vôbec neozvali! Môžeš sa po mojich ľuďoch poobzerať, alebo aspoň po tej zásielke? Myslím, že ich dostali niekde pri pobreží, takže začni hľadať tam.",
+  "6a4f528221e50974ab006f6f finishMessage": "Vďaka, že si to dotiahol do konca. Klient už na to vybavenie čakal. Teraz sa môžeme pustiť do druhej časti tejto šlamastiky a nájsť toho, kto loví mojich chlapcov.",
+  "6a4f536ffbc8e969860a978a": "Nájdi Case with military equipment na mape Shoreline",
+  "43384ffe92152c7b498be62e": "Prezri búdu pri veži Sordi na mape Shoreline",
+  "807bed5ed66e720e558e2701": "Prezri druhé poschodie meteorologickej stanice na mape Shoreline",
+  "d700eb38581b05048f9afceb": "Prezri vodnú elektráreň na mape Shoreline",
+  "b15d5ea68b9bec9b2a795ef6": "Dones Case with military equipment BTR vodičovi",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Mladý muž. Určite ste počuli, že v Tarkove začal pôsobiť tím špecialistov z neznámej PMC. Podľa mojich informácií nepatria k žiadnej z miestnych frakcií, takže by mohli byť užitoční. Rada by som s nimi v istej záležitosti nadviazala kontakt. Podrobnosti prezradiť nemôžem a nebudem od vás žiadať, aby ste vyjednávali. Potrebujem len, aby ste doručili list s mojím návrhom. Nechajte ho na recepcii na druhom poschodí ústredia TerraGroup. Snažte sa nepriťahovať pozornosť. Za žiadnych okolností nepoužívajte signálne svetlice a neskrížte cestu Skierovmu vodičovi! Najlepšie bude odísť podzemnou chodbou pod neďalekým výškovým domom alebo cez bývalé kontrolné stanovište Emercom. A obsah listu je, samozrejme, dôverný. Ak sa ho pokúsite otvoriť, dozviem sa to.",
+  "6a4f83001b7350af050b2e1f finishMessage": "Nechali ste ten list na správnom mieste, však? Zatiaľ sa mi nikto neozval... Ale to už nie je vaša starosť. Tu je vaša odmena.",
+  "e11c872b9d943ead62ce13d4": "Ukry list od Terapeutky na recepcii na druhom poschodí kancelárií TerraGroup na mape Ground Zero (v jednom raide)",
+  "33b5da213c796b5334f98eab": "Opusti lokáciu cez východ Nakatani Basement Stairs alebo Emercom Checkpoint (v jednom raide)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "Prapor ti už všetko povedal. Od pobrežia bolo počuť poriadnu streľbu, takže by som nerátal s tým, že sa odtiaľ jeho chlapi dostali. Čakám na teba s tou debnou. Je to dôležitá zásielka!",
+  "6a4f53f6be2cd3a87c0b708d finishMessage": "Vďaka za pomoc. Nebyť teba, ešte stále by som sa snažil urovnať to s klientom...",
+  "6a4f54977f8bf26ebdf5efd0": "Získaj a odovzdaj Case with military equipment",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Tak dobre, je čas zistiť si niečo o tých kokotoch. Ty si na nich v teréne nenarazil, čo? Á, zabudni na to. Aj tak by si mi toho asi veľa nepovedal. Viem len to, že to nie sú BEAR ani USEC a že ich zaujímajú hlavne objekty TerraGroup. Ale musím si to všetko overiť. Môžeš zariadiť sledovanie trás, ktoré tí chlapi pravdepodobne používajú? Počul som, že sa vyhýbajú otvoreným priestranstvám, takže najprv zájdi do mesta. Tam máš väčšiu šancu, že niečo nájdeš. A pozri sa aj na pobrežie. Tým hajzlom sa tam nejako podarilo prepadnúť môj tím...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "Vybral si dobré miesta? No, dúfajme, že sa niečo chytí. Práve sa mi odmlčal ďalší tím v meste, tak som všetkým ostatným prikázal, nech sa zatiaľ držia pri zemi. Teraz môžeme len čakať, čo tvoje kamery zachytia.",
+  "9701faf1cae457c0831ac231": "Umiestni WI-FI Camera do Uralu pri vodnej elektrárni na mape Shoreline",
+  "3f957c309e835aced460c597": "Umiestni WI-FI Camera do bagra pri potoku neďaleko základne pašerákov na mape Shoreline",
+  "bcee43762846c3c9313c161a": "Umiestni WI-FI Camera do kabíny nákladného auta pri Mira Ave na mape Ground Zero",
+  "2e9c4cbd357ef2a577373b10": "Umiestni WI-FI Camera do žltého autobusu v podzemnom tuneli na mape Ground Zero",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "Konečne nejaké dobré správy, do piče! Tí kreténi sa ukázali na zopár kamerách v meste. Celá jednotka v čiernom, výstroj určite nie je ruský, ale na vybavenie USEC to tiež nevyzerá. To znamená, že ich niekto dostal cez hranice, a s priateľskými úmyslami sem teda sakra neprišli. Musíme sa im postaviť, kým nám neodrežú všetky trasy. Môžeš mi priniesť niečo z ich výstroja? Mám kamoša, ktorý sa v takýchto veciach vyzná. Možno nám povie, s kým to vlastne ideme do vojny. Budem potrebovať ich nepriestrelné vesty alebo nosné vesty.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Výborná práca. Myslím, že nikto iný ako ty by teraz takých bojovníkov nezložil. Čím skôr zistíme, kde takýchto vojakov cvičia a aký hajzel sa rozhodol poslať ich do Tarkova, tým lepšie... Nech už je za tým ktokoľvek, má kopu prostriedkov a ešte väčšie ambície.",
+  "2d440023af8086eaf7206d6e": "Odovzdaj akékoľvek nosiče plátov Black Division",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "Dúfam, že si po tých chlapoch v čiernom už nešiel, čo? Sme v poriadnych sračkách... Len čo som odovzdal ich výstroj, zazvonil mi telefón. Z najvyšších miest. Vraj sa do toho nemám miešať, nemám sa s tou jednotkou púšťať do boja a mám odstrániť všetky pozorovacie miesta. A kto sa mi bude zodpovedať za chlapov, ktorých som stratil, čo? Povedz mi, prídu azda tie tylové krysy a nahradia mŕtvych? Lenže ja s tým nemôžem urobiť ani hovno. Ak sa v tom budeme ďalej rýpať, bude to mať následky. To mi dali jasne najavo. Môžu ma zmiesť aj so všetkým, čo som vybudoval, a teba zomelú len tak mimochodom. O tom ani na sekundu nepochybuj. Takže tie kamery musia preč. Zvládneš to?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "Je z toho poriadny bordel, ale čo sa dá robiť. Drž sa pri zemi a zostaň nažive. S týmito návštevníkmi je teraz Tarkov oveľa nebezpečnejší.",
+  "2cc00f0e2608d1376c4da18c": "Vezmi späť WI-FI Camera z Uralu pri vodnej elektrárni na mape Shoreline",
+  "41a3c9245c20c115c5f97930": "Odovzdaj kameru",
+  "597820c48cd85c65eb5801d8": "Vezmi späť WI-FI Camera z bagra pri potoku neďaleko základne pašerákov na mape Shoreline",
+  "a941ca3d691f19b368fe1ff7": "Odovzdaj kameru",
+  "e6e92d21587a2029cfae1e2c": "Vezmi späť WI-FI Camera z kabíny nákladného auta pri Mira Ave na mape Ground Zero",
+  "a26b040febcd3dbb08a2fbb2": "Odovzdaj kameru",
+  "0970c1d42ad446ba3262f52d": "Vezmi späť WI-FI Camera zo žltého autobusu v podzemnom tuneli na mape Ground Zero",
+  "73ed6fc3ac62ebf0e60bd1ba": "Odovzdaj kameru",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "Nazdar, brat! Ani sa ťa nebudem pýtať, či si narazil na tých \"návštevníkov\" v čiernych uniformách. Hneď mi došlo, že si neprišiel náhodou. Vedel si, že pre teba v tejto veci budem mať prácu, čo? Zo všetkých vzoriek, čo sa ku mne dostali, je jasné, že títo chlapi sú naozajstní profíci. Takže sa nečudujem, že ma ľudia zasypali dopytom po výstroji s rovnakými vlastnosťami alebo aspoň s rovnakým maskovaním... Bol by som blázon, keby som si takú príležitosť nechal ujsť. Potrebujem kompletnú súpravu všetkého, čo nosia. Keď ju budem mať, dám dokopy vlastné verzie, alebo možno urobím presnú kópiu celého ich výstroja. A neboj sa, ty sa k nej dostaneš ako prvý! Len ma nesklam, dobre?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "No tak tomuto hovorím práca! Aj keď je trochu čudné, že chýbajú balistické pláty... ale to je len detail. Dôležité je, že si mi priniesol všetko, čo som potreboval. Vďaka! Teraz je rad na mne, aby som sa pustil do práce. Zastav sa neskôr, budem mať pre teba niečo nové.",
+  "e534660821534451853aebb2": "Odovzdaj predmet nájdený v raide: First Spear Siege-R Optimized M.A.S.S. Plate Carrier (Black Division)",
+  "ce00911289ec8df9089e8ca4": "Odovzdaj predmet nájdený v raide: Spiritus Systems LV-119 Plate Carrier (Black Division V2)",
+  "746a15b17a648b33b001fd52": "Odovzdaj predmet nájdený v raide: Ferro Concepts FCPC V5 Plate Carrier (Black Division)",
+  "6aa3298a1eb459458d3a6146": "Odovzdaj predmet nájdený v raide: Spiritus Systems LV-119 Plate Carrier (Black Division V1)",
+  "bc4c612bb38b06f356062ea4": "Odovzdaj predmet nájdený v raide: Tasmanian Tiger Modular Pack 45 Plus (MultiCam Black)",
+  "0d6a133957c64933c0a37b02": "Odovzdaj predmet nájdený v raide: Mystery Ranch 2 Day Assault Pack (Black)",
+  "bcd585f6a4836f5fb909cf38": "Odovzdaj predmet nájdený v raide: Mystery Ranch NICE Frame Load Sling",
+  "e60d28d93dbdd9295d743ffc": "Odovzdaj predmet nájdený v raide: Avon M53A1 gas mask",
+  "36d35905b8ff8bbda1fffd41": "Odovzdaj predmet nájdený v raide: Gentex Ops-Core SOTR respirator",
+  "383f1df1b09f18b7f2e9e68e": "Odovzdaj predmet nájdený v raide: Gatorz Specter MILSPEC ballistic glasses",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Určite si už počul o novom hráčovi v tom našom malom tarkovskom konflikte. Takú prácu by som neponúkol hocikomu, ale tá jednotka ma zaujala a chcem informácie priamo od zdroja. A tu prichádzaš na rad ty. Mojim ľuďom sa zatiaľ nepodarilo žiadneho z tých bojovníkov dostať. Akoby boli vždy vo výhodnejšej pozícii a nikdy sa nenechali zaskočiť... Takže riziká pre teba budú vyššie než zvyčajne. Ale ja chcem o ich cieľoch a plánoch vedieť viac a na rozdiel od Prapora mne nemá kto prikázať, aby som sa stiahol. Najprv musíme odpočúvať ich komunikáciu. Na to potrebujem čerstvé šifrovacie kľúče, ktoré majú pri sebe velitelia jednotiek. Myslíš, že ich dokážeš zohnať?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "Ako dlho ich už so sebou vláčiš? Čoskoro prestanú platiť. Daj ich sem. Ozvem sa ti, keď budem mať viac informácií.",
+  "622bbb73975c1f929ffe0461": "Získaj Black Division encryption keys",
+  "bf0f91f318d9dfec67f4430e": "Odovzdaj nájdený predmet",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "Tvoje kódy sa zišli, takže si si vyslúžil malú odmenu. Ich rádisti ten neoprávnený signál dosť rýchlo zachytili a prešli na rádiové ticho. Ale aspoň teraz máme s čím pracovať. Tá jednotka vykonáva niekoľko operácií denne. Všetky, ktoré sme zachytili, sa týkali odvozu dokumentov a materiálov TerraGroup. Hovorili aj o zničení zopár objektov, o ktorých som ani nevedel, že existujú. Na druhej strane, možno už v tom čase odpočúvanie našli a kŕmili nás sračkami. Tak či onak, teraz potrebujem vzorku materiálov, ktoré sa snažia dostať z mesta. Musíme zistiť, či sa vôbec oplatí míňať na tie dáta prostriedky. Prines mi niečo cenné a odmena ťa nesklame.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Tak v takýchto taškách prevážajú utajované dokumenty? Vyzerá to, že toho odvážajú toľko, že im už nestačia ani zabezpečené kontajnery. Alebo si možno myslia, že s týmito taškami majú väčšiu šancu prepašovať časť dát cez hranice. Čo ja kurva viem. Nestrácaj sa. Práce pre teba bude ešte kopa.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Nájdi v raide Briefcase with documents",
+  "196db518c2a763fcf0be5674": "Odovzdaj nájdený predmet",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Tie dokumenty, čo si mi priniesol, sa mi páčili. Ale na digitálnych úložiskách bude informácií oveľa viac a tie určite odvážajú spolu s tými malými zložkami. Možno sú dokonca nejako označené alebo zapečatené. Svojich ľudí zatiaľ riskovať nehodlám, takže táto práca je na tebe. Podľa mňa nemáš veľkú šancu nájsť ich tábory, takže plán zostáva rovnaký: odchyť ich v oblastiach, ktoré už poznáš, a dúfaj v dobrý úlovok. Prines mi každý disk s dátami, ktorý nájdeš. Nejaké otázky?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "To zatiaľ stačí. Človek sa pýta sám seba, či v tých objektoch TerraGroup po nájazdoch tých operátorov vôbec niečo zostalo. Pri takom množstve dát je jasné, že o každom zariadení TerraGroup mali podrobné informácie už vopred: polohu, prístupové kódy a všetko ostatné. Veci, ktoré nemám ani ja. A tie reči o neznámych zariadeniach v regióne? Nakoniec to nie sú žiadne kecy.",
+  "dc0650d0b2509bcdcfbae996": "Získaj 14-4 KORD SSD",
+  "acce49e5f6c8740328a5d758": "Odovzdaj nájdené informácie",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "Je čas na poriadnu prácu. Podarilo sa mi určiť polohu jedného z objektov, o ktorých okrem tých operátorov nikto nevie. A ak počítam správne, sami tam ešte neboli. Do toho objektu posielam svojich ľudí. Azda si si naozaj nemyslel, že by som ťa pustil do svojej operácie? Neboj sa, prácu pre teba mám aj tak. Vezmi ju a nebudeš ľutovať. Aby sa moji chlapci dostali hladko dnu aj von, musíme tých operátorov zamestnať a vyvolať trochu chaosu. Rátam, že už máš z ich výstroja nazbierané celkom dosť? Použi ho a rozhoď im operáciu.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Presne toto som potreboval. Moji ľudia sú už na ceste, ale tvoj podiel som dal bokom vopred, takže si ho pokojne vyzdvihni. Ešte jedna vec. Moji chlapi možno budú potrebovať niekoho, kto im bude kryť chrbát, takže radšej zostaň na príjme.",
+  "f8e9707d2ac1adeb9fe83707": "Zabi operátorov Black Division, pričom máš na sebe nosič plátov Black Division",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "Dobre, že si sa nestratil. Aj s tvojou pomocou mojich ľudí nejako odhalili. Všetkých do jedného ich zabili na spiatočnej ceste, keď prechádzali úsekom trasy cez samotné centrum mesta. Ale ešte predtým môj tím ohlásil, že našiel odolný notebook s naozaj tvrdým zabezpečením. V prípade útoku ho mali moji chlapci ukryť do jednej z tajných skrýš tam v centre. Nemám dôvod o nich pochybovať, takže by tam ten stroj mal stále byť. Prehľadaj tie skrýše, nájdi notebook a prines mi ho. Čokoľvek bolo uložené v takom uzavretom objekte TerraGroup, bude mať obrovskú cenu, aj keď možno nie priamo.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "Telá mojich ľudí si pri tých skrýšach nevidel? Tak to sa im podarilo tých operátorov odlákať, kým padli. To je dobre. Nie som nejaký lacný šmelinár. Keď uzavriem dohodu, dodržím ju. Odmena už na teba čaká. Choď si ju vyzdvihnúť.",
+  "6a4f64f1ca96a0831f08433a failMessage": "Ešte že cudzím neverím. Mal si vzácnu šancu spolupracovať so mnou a posral si ju kvôli nejakým naivným sračkám, ktorými ťa nakŕmil Mechanic. To som mal čakať. Vypadni, žoldnier.",
+  "b90d51bef00228bca2339d1a": "Nájdi notebook vo Fencovej skrýši na mape Streets of Tarkov",
+  "0a8398bd9116a29b5e1e703d": "Odovzdaj nájdený predmet",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Ahoj. Viem, že v poslednom čase pracuješ s Fencom. Nebudem ti robiť prednášku o tom, aké riskantné je mať s ním niečo spoločné, ale niečo ti povedať musím. Nejako sa mu podarilo nájsť zariadenia TerraGroup, o ktorých nikde nepadla ani zmienka, a teraz z nich odváža materiály a vybavenie. Zamysli sa, čo môže byť na takých miestach ukryté, keď sa aj pokusy na ľuďoch a smrtiace vírusy dali odhaliť ľahšie než tieto tajné objekty. Fence sa o okolitý svet už dávno nezaujíma a ja sám sa, úprimne povedané, tiež veľmi necítim byť jeho súčasťou. To však neznamená, že zdravý rozum pôjde bokom. Dať takéto materiály do rúk niekomu, kto ich predá každému, kto zaplatí, je obrovské riziko. Ak chceš, najprv si tie dokumenty prečítaj sám. Dám ti kľúče, aby si sa mohol pokúsiť prelomiť šifru. Dúfam, že sa rozhodneš správne a ten notebook prinesieš mne.",
+  "6a4f658002d214b87f065c47 finishMessage": "Som rád, že si na mojej strane. Chvíľu som si myslel, že tie dáta Fencovi naozaj predáš. Úprimne, ani by ma to neprekvapilo, keď vidím, kam tento svet speje... Ale ľudia ako ty mi dávajú nádej, že niečo z toho ešte dokážeme napraviť a nepozabíjať sa pritom navzájom.",
+  "6a4f658002d214b87f065c47 failMessage": "Neverím, že si sa tak rozhodol vedome. Možno si to uponáhľal, alebo si podcenil následky. Teraz môžeme len dúfať, že to zariadenie a dáta v ňom boli utajené z iných dôvodov než preto, aké sú nebezpečné alebo dôležité. Hoci, pravdupovediac, sám tomu neverím...",
+  "229d1a927bbc1d087b6cf9d5": "Dešifruj dáta z notebooku z tajného zariadenia",
+  "40c8444efce3b3feaccd4de1": "Prečítaj dáta získané z Fencovho notebooku",
+  "877b551afd428c25d30b94ba": "Odovzdaj notebook",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Ahoj. Už to nemôžem ďalej prehliadať. Nedávno sme sa spolu rozprávali o materiáloch, ktoré Black Division odváža z Tarkova. Vtedy si sa už rozhodol, ale žiadam ťa o pomoc znova. Podľa mojich informácií títo operátori vytlačili z laboratória TerraGroup všetkých ostatných a teraz sa tam pravidelne vracajú. Možno niečo hľadajú, alebo to tam možno úplne vypratávajú. Tak či onak je to pre nás len riziko. Čo ak mesto ešte nezrovnali so zemou iba kvôli nejakej obyčajnej sivej zložke s chemickým vzorcom vnútri? Túto teóriu by som si radšej na vlastnej koži neoveroval. Musíme to zariadenie vyčistiť, alebo aspoň operáciu Black Division spomaliť. Poskytnem ti všetky prostriedky, ktoré môžem, ale potrebujem, aby si sa do toho zapojil priamo ty.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Neviem, ako veľmi sme zmenili celkový pomer síl. V každom prípade teraz nie je vhodná chvíľa poľaviť v ostražitosti. Urobím, čo sa dá, aby som zistil viac o tom, ako sú ich sily koordinované. Len čo nájdem sľubnú stopu, dám ti vedieť.",
+  "40180d6f502dd8d90f687a9d": "Zabi operátorov Black Division na mape The Lab",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Poď, sadni si, nemá zmysel tu postávať... Cestou sem si na tých vojakov v čiernom nenarazil, však? Dobre. Partisan sa s nimi nedávno stretol, keď sa sťahoval, a ledva vyviazol živý. Treba s nimi niečo urobiť, inak to skončí zle. A nehovorím o rabovaní, akému sa venujú divosi. Toto je oveľa vážnejšia hrozba. Tí vojaci sú nebezpečnejší než ktokoľvek iný, s kým sme mali do činenia. Práve preto by bola chyba ísť proti nim čelne. Lovci majú dobrý dôvod klásť pasce, a nie vrhať sa na vlkov s nožom. Tí vojaci stále prehľadávajú okolie nášho sanatória Health Resort. A tam ich zasiahneme. Potrebujem, aby si pri každom vstupe do areálu umiestnil nálož TNT. Partisan zaujme pozíciu v neďalekom lese, a keď výbuchy urobia svoje, skupinu dorazí.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "Zopár tých výbuchov som azda počul aj sám. Vyzerá to, že si Partisan vyrovnal účty s tými, čo ho minule prepadli. Musíš poznať svojho nepriateľa a musíš poznať aj vlastné hranice. Tentoraz to vyšlo, ale týmto sa to neskončí. Tak si dávaj pozor a nevyhľadávaj problémy.",
+  "313fd1ce1f0b5a2f57b83810": "Umiestni tehlu TP-200 TNT pri západnej diere v plote Health Resort na mape Shoreline",
+  "e3b1f2de749b1faa0cf54833": "Umiestni tehlu TP-200 TNT pri severnej diere v plote Health Resort na mape Shoreline",
+  "e665588f840c29b786b9a306": "Umiestni tehlu TP-200 TNT pri východnej diere v plote Health Resort na mape Shoreline",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Späť k našej operácii. Našiel som zdroje tých rádiových prenosov. Tie signálne body tam predtým neboli a podľa ich rozmiestnenia niekto vybudoval celú sieť rádiových prevádzačov, aby úplne pokryl veľké územie. Na vlastné oči som tie prevádzače nevidel, ale som presvedčený, že patria k infraštruktúre Black Division. Koordinujú cez ne operácie a vďaka nim majú všetky ich jednotky dokonalý prehľad o situácii. V Tarkove im to dáva obrovskú výhodu, ale tú im môžeme vziať. Pomôžeš mi? Prejdi vyvýšené miesta a osobitne si všímaj najvyššie stavby: antény, veže, komíny a podobne. Niekde tam hore má Black Division svoje prevádzače. Vezmi si so sebou optiku a hľadaj dve vysielačky spojené do jedného celku. Keď ich nájdeš, znič ich.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Skvelá práca, priateľu. Dúfajme, že ich to aspoň na chvíľu spomalí.",
+  "6a6005143f5f3400df29df08": "Znič vysielač na továrenskom komíne pri nedokončenej stavbe na mape Customs",
+  "6a6005291934f2a1dc8149fe": "Znič vysielač na stožiari elektrického vedenia na mape Customs",
+  "6a600538ae3ecd4fe4cd0dc3": "Znič vysielač na vrchole hory na mape Woods",
+  "6a60053cfb7fdb4890ce1cf6": "Znič vysielač na veži mobilného operátora na mape Woods",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Myslím, že už viem, čo hľadajú. Každý z notebookov, ktoré Black Division zbiera v zariadeniach TerraGroup, obsahuje časti nejakého prístupového kódu... Môže to byť univerzálny kľúč, alebo možno príkaz na aktiváciu osobitného protokolu. Ten vzorec je vidieť až po prvotnom dešifrovaní, a aj potom len na niektorých notebookoch. Sám jednoducho nemám čas spracovať dosť dát, takže sa bez tvojej pomoci nezaobídem. Ak chceš zistiť, o čo Black Division naozaj ide, hľadaj notebooky s ich pečaťou. Potrebujem, aby si vykonal prvotné dešifrovanie, v podstate použil prvých pár \"kľúčov\", a hlavnú časť prelomenia potom prevezmem ja. Inštrukcie ti dám. Keď skončíš, prenes dáta na akékoľvek vhodné úložisko a prines mi ho. Za prácu ti zaplatím, či už nakoniec nájdeme všetky odpovede, alebo nie.",
+  "6a4f7a63e41198323708563b finishMessage": "Vďaka, že si tie disky priniesol. Dáta z niekoľkých získaných notebookov som už zanalyzoval a prebral som to s Elektronikom. S tým protokolom som sa mýlil. Myslím, že je to jednoducho distribuovaná databáza. Ale na rozdiel od komerčných systémov zo sveta IT je postavená úplne inak. TerraGroup zjavne obetovala výkon a dostupnosť v prospech viacvrstvového zabezpečenia a rozsiahleho systému riadenia prístupu. Takmer to vyzerá, že by o tie dáta radšej navždy prišli, než aby sa dostali do cudzích rúk. Takže sa obávam, že ti nič zaujímavé nepoviem, kým nebudem mať čas preskúmať tie notebooky oveľa dôkladnejšie.",
+  "12632684c21f7e8c5d232e9f": "Odovzdaj dáta z Black Division rugged laptop",
+
+  // Price for Information (Lightkeeper)
+  "6a4f8263880234875007d5fa description": "Samozrejme. Nie sú to obyčajní žoldnieri. Hrajú dôležitú úlohu v tom, čo sa deje teraz, aj v tom, čo sa stane neskôr.\n\nAle nepoviem ti viac, než potrebuješ vedieť. Už si im skrížil cestu. Zjavne chceš niečo ovplyvniť. Takto však nič nezmeníš. Len sa staneš ďalším z ich cieľov.\n\nNavrhujem inú dohodu. Naprav svoje chyby vlastnými rukami a možno sa s tebou o informácie, ktoré hľadáš, podelím.\n\nNajprv musíme vyčistiť jednu trasu. Prejdi cestu od pobrežia cez vojenskú základňu až do lesov a cestou odstráň všetky potenciálne hrozby. Ak však uvidíš Black Division, za žiadnych okolností sa s nimi nepúšťaj do boja.",
+  "6a4f8263880234875007d5fa finishMessage": "Naozaj to stále nechápeš, alebo jednoducho odmietaš veriť tomu, čo vidíš? USEC boli od samého začiatku nástrojom TerraGroup. A ako každý nástroj stratili hodnotu, len čo poslúžili svojmu účelu. Black Division sa však na rozdiel od nich zodpovedá priamo tým, ktorí určujú chod udalostí vo svete. A tým nemyslím manažérov TerraGroup.\n\nZariadenia korporácie v Tarkove už nepotrebujú ochranu. Mesto si vyžaduje presnejší nástroj, ktorý chirurgicky odstráni všetko, čo sem nepatrí. A neodporúčal by som ti do tej operácie zasahovať.",
+  "a5b9dd7702fe93d59a6ecdb5": "Použi tranzit zo Shoreline na Lighthouse (v jednom raide)",
+  "daa0a73915a25ad6a5107c0b": "Použi tranzit z Lighthouse na Reserve (v jednom raide)",
+  "d4ac418897df5e5c2ba40bce": "Použi tranzit z Reserve na Woods (v jednom raide)",
+  "3e752f0963c137ebc42dd735": "Zabi akýchkoľvek 10 cieľov okrem Black Division počas plnenia ostatných úloh",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "Chceš vidieť celý obraz, ale zabúdaš, že si stále len nástroj. Aby si sa dozvedel viac, musíš sa povzniesť nad situáciu a zabudnúť na strany konfliktu, ktoré poznáš. Si si istý, že si na to pripravený? Potom pozorne počúvaj svoju ďalšiu úlohu. Pokyny musíš dodržať presne. Najprv vyzdvihni predmet z kontajnera 14 v parkovacích garážach Ultra. Na to musíš obnoviť dodávku prúdu v elektrárni, potom vyjsť hore do Burger Spotu a nájsť na toaletách skrytý panel. Použi na paneli kartu s označením #11SR a zíď do zabezpečenej miestnosti TerraGroup v garážach. Je vedľa eskalátora z OLI a prierazu v stene garáží. Vnútri je páka, ktorá otvorí kontajner 14. Samotný kontajner stojí v garážach pod IDEA, pri výjazde smerom k elektrárni. Hľadaj zelený kontajner s označením TerraGroup. Keď budeš mať kufor, vydaj sa do centra. Dostaň sa do reštaurácie na treťom poschodí hotela Pinewood. Kufor nechaj na balkóne. Potom vystreľ žltú signálnu svetlicu blízko električky, ktorá sa prepadla do podzemia. A pamätaj: nesmú byť žiadni svedkovia. Operáciu vykonaj v noci a nenechávaj nažive nikoho, kto ťa mohol vidieť. Keď bude všetko hotové, vráť sa ku mne.",
+  "6a4f82d2c871d92f960543c6 finishMessage": "Keby som ti povedal, čo je vnútri, na túto prácu by si neprikývol. Ale neboj sa, nie je tam vírus ani radiácia.\n\nV jednej veci si mal pravdu. Black Division má aj iné úlohy než čistenie zariadení. V Tarkove sú stále vzorky, na ktorých získanie by najbližší konkurenti TerraGroup potrebovali najmenej desať rokov. Nepoviem ti, čo sú zač ani čo robia.\n\nNiektoré veci majú väčšiu cenu než celé mesto a všetci, ktorí v ňom žijú. Ľudia môžu zomrieť, ale dary musia prežiť do nového sveta. Po operácii Black Division v Tarkove už plánu nebude nič stáť v ceste.",
+  "77290e11928c2ae37676e2a9": "Zabi akékoľvek ciele medzi 20:00 a 08:00 na mape Interchange (v jednom raide)",
+  "866bf719f6365b5196afb0b3": "Nájdi skrytý panel na prístupovú kartu na toaletách Burger Spotu na mape Interchange (v jednom raide)",
+  "bb79b288bb6be0e773534022": "Nájdi skrytú zabezpečenú miestnosť TerraGroup na mape Interchange (v jednom raide)",
+  "54bd37365a37aa668bf6ad49": "Nájdi kontajner 14 na mape Interchange a získaj k nemu prístup (v jednom raide)",
+  "08ef80dd2e1fe09de81d30db": "Vezmi Carbon fiber case z kontajnera 14 (v jednom raide)",
+  "14b2e6fd6c15ae04b0ecd15e": "Použi tranzit z Interchange na Streets of Tarkov (v jednom raide)",
+  "7002d9c7e7322c1851882c6d": "Zabi akékoľvek ciele medzi 20:00 a 08:00 na mape Streets of Tarkov (v jednom raide)",
+  "befcb03860765559ce0263ae": "Ukry Carbon fiber case na balkóne reštaurácie na 3. poschodí hotela Pinewood na mape Streets of Tarkov (v jednom raide)",
+  "512a0cfeadf04665648d276a": "Vystreľ žltú signálnu svetlicu pri električke prepadnutej do kanalizácie na mape Streets of Tarkov (v jednom raide)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "Chceš vidieť celý obraz, ale zabúdaš, že si stále len nástroj. Aby si sa dozvedel viac, musíš sa povzniesť nad situáciu a zabudnúť na strany konfliktu, ktoré poznáš. Si si istý, že si na to pripravený? Potom pozorne počúvaj svoju ďalšiu úlohu. Pokyny musíš dodržať presne. Najprv vyzdvihni predmet z kontajnera 14 v parkovacích garážach Ultra. Na to musíš obnoviť dodávku prúdu v elektrárni, potom vyjsť hore do Burger Spotu a nájsť na toaletách skrytý panel. Použi na paneli kartu s označením #11SR a zíď do zabezpečenej miestnosti TerraGroup v garážach. Je vedľa eskalátora z OLI a prierazu v stene garáží. Vnútri je páka, ktorá otvorí kontajner 14. Samotný kontajner stojí v garážach pod IDEA, pri výjazde smerom k elektrárni. Hľadaj zelený kontajner s označením TerraGroup. Keď budeš mať kufor, vydaj sa do centra. Dostaň sa do reštaurácie na treťom poschodí hotela Pinewood. Kufor nechaj na balkóne. Potom vystreľ žltú signálnu svetlicu blízko električky, ktorá sa prepadla do podzemia. A pamätaj: nesmú byť žiadni svedkovia. Operáciu vykonaj v noci a nenechávaj nažive nikoho, kto ťa mohol vidieť. Keď bude všetko hotové, vráť sa ku mne.",
+  "6a8d4ea68a0ba8e3c5036b95 finishMessage": "Keby som ti povedal, čo je vnútri, na túto prácu by si neprikývol. Ale neboj sa, nie je tam vírus ani radiácia.\n\nV jednej veci si mal pravdu. Black Division má aj iné úlohy než čistenie zariadení. V Tarkove sú stále vzorky, na ktorých získanie by najbližší konkurenti TerraGroup potrebovali najmenej desať rokov. Nepoviem ti, čo sú zač ani čo robia.\n\nNiektoré veci majú väčšiu cenu než celé mesto a všetci, ktorí v ňom žijú. Ľudia môžu zomrieť, ale dary musia prežiť do nového sveta. Po operácii Black Division v Tarkove už plánu nebude nič stáť v ceste.",
+  "0638b515eaf091c77466060b": "Ohlás sa u Lightkeepera",
+
+  // Historical Prospects (Lightkeeper)
+  "6a4f82e11b7350af050b2e1c description": "To je lepšie prebrať so Svedkami. Sú ochotní urobiť čokoľvek, aby uzreli nový svet.\n\nVäčšina z nich podľa nových pravidiel nikdy nevystúpi na výslnie. Ale aj tie najmenšie činy a udalosti sa stanú základom, na ktorý sa bude ľudstvo po prechode spoliehať.\n\nPodstatu procesu, ktorého súčasťou si sa stal už len tým, že si v Tarkove, zrejme nepochopíš. Black Division má zohrať osobitnú úlohu, ale ani im nie je súdené znovuzrodenie.\n\nOni vydláždia cestu, po ktorej bude dovolené kráčať len niekoľkým vyvoleným. Ak sa budeš brániť nevyhnutnému, príde si Black Division aj po teba. Múdrejšie by bolo prijať realitu.\n\nSvedkovia hlásia, že nejaká skupina PMC narúša nočné operácie Black Division. Skoncuj s tým a ako dôkaz prines dogtagy zabitých na rituálne miesta.",
+  "6a4f82e11b7350af050b2e1c finishMessage": "Snažíš sa tú situáciu príliš zjednodušiť. S Thomasom som sa osobne nikdy nestretol, ale chápem, ako vidí svet. Roky služby v SAS urobili svoje a po incidente, pre ktorý ho stiahli z aktívnej služby... Nič ma neprekvapuje.\n\nV Black Division pracuje na operáciách, pri ktorých sa čistia zariadenia a likvidujú ciele, a lepšie uplatnenie by pre seba zrejme nikde inde nenašiel. Wedge sa stal, alebo skôr sám zo seba urobil nástroj, ktorý sa dokonale hodí na konkrétne úlohy, ale na nič iné už nie je.\n\nV znovuzrodenie ani v nový poriadok, ktorý príde po ňom, samozrejme neverí. Ale dejiny nikdy nezáviseli od viery ani názorov ľudí, ktorých zomleli ich mlynské kamene.",
+  "c984ee1ad51886a001e712a5": "Zabi 3 operátorov PMC medzi 22:00 a 08:00 na mape Customs",
+  "d6eadd47466a63949ea6910f": "Ukry 3 dogtagy PMC v označenej miestnosti na mape Customs",
+  "7438c8bd06323dcf6965cb2b": "Zabi 3 operátorov PMC medzi 22:00 a 08:00 na mape Woods",
+  "164510d8d6dbd6acdd2702f5": "Ukry 3 dogtagy PMC v označenom kruhu v opustenej dedine na mape Woods",
+  "2184c8dcf015e8ba1b5b283a": "Zabi 3 operátorov PMC medzi 22:00 a 08:00 na mape Streets of Tarkov",
+  "acac7fc973280b7042c80363": "Ukry 3 dogtagy PMC v označenom kruhu v byte na druhom poschodí na Nikitskaya St. 8 na mape Streets of Tarkov"
+}

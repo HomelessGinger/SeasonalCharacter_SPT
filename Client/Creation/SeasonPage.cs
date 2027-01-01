@@ -96,17 +96,22 @@ internal static class SeasonPage
     {
         var chosen = Choice.Now.Chosen;
         var hasAddOns = SeasonList.AddOns.Count > 0;
-        var andAddOns = hasAddOns ? " and your add-ons" : "";
         var text = chosen.Count switch
         {
-            0 when hasAddOns => "You selected zero seasons. Only modifiers from your add-ons will appear in the selection screen.",
-            0 => "You selected zero seasons. No modifiers will be applied.",
-            1 => $"You selected {chosen[0].Name} as your only season. " +
-                $"Only modifiers from this season{andAddOns} will appear in the selection screen.",
-            _ => $"You selected {string.Join(", ", chosen.Select(s => s.Name))}. " +
-                $"Modifiers from all these seasons{andAddOns} will appear in the selection screen.",
+            0 => Words.Say("You selected zero seasons."),
+            1 => Words.Say("You selected {0} as your only season.", chosen[0].Name),
+            _ => Words.Say("You selected {0}.", string.Join(", ", chosen.Select(s => s.Name))),
         };
-        AskToContinue(text, chosen.Count > 1 ? "YOUR SEASONS" : "YOUR SEASON", () =>
+        var effect = (chosen.Count, hasAddOns) switch
+        {
+            (0, true) => Words.Say("Only modifiers from your add-ons will appear in the selection screen."),
+            (0, false) => Words.Say("No modifiers will be applied."),
+            (1, true) => Words.Say("Only modifiers from this season and your add-ons will appear in the selection screen."),
+            (1, false) => Words.Say("Only modifiers from this season will appear in the selection screen."),
+            (_, true) => Words.Say("Modifiers from all these seasons and your add-ons will appear in the selection screen."),
+            (_, false) => Words.Say("Modifiers from all these seasons will appear in the selection screen."),
+        };
+        AskToContinue($"{text} {effect}", chosen.Count > 1 ? Words.Say("YOUR SEASONS") : Words.Say("YOUR SEASON"), () =>
         {
             SetPages();
             _screen!._nextButton.OnClick.Invoke();
@@ -122,8 +127,8 @@ internal static class SeasonPage
         foreach (var window in UnityEngine.Object.FindObjectsOfType<MessageWindow>())
         {
             if (window.WindowContext != shown) continue;
-            Relabel(window.AcceptButton, "CONTINUE");
-            Relabel(window.CancelButton, "BACK");
+            Relabel(window.AcceptButton, Words.Say("CONTINUE"));
+            Relabel(window.CancelButton, Words.Say("BACK"));
         }
 
         void Relabel(DefaultUIButton button, string words)

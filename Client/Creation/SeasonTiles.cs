@@ -25,8 +25,8 @@ internal static class SeasonTiles
         var box = page._perksContainer.Cast<RectTransform>();
         ClearBox(box, page._perkTemplate.transform);
 
-        page._title.text = "CHOOSE A SEASON";
-        page._description.text = "Pick one to play it as it was, or several to mix them.";
+        page._title.text = Words.Say("CHOOSE A SEASON");
+        page._description.text = Words.Say("Pick one to play it as it was, or several to mix them.");
         Tiles.Clear();
         Logos.Clear();
         var seasons = SeasonList.All;
@@ -97,7 +97,7 @@ internal static class SeasonTiles
         SeasonPageParts.Fill(edge.rectTransform, tile);
         edge.rectTransform.anchorMax = new Vector2(1, 0);
         edge.rectTransform.offsetMax = new Vector2(0, 4);
-        var counts = $"{season.Common} common and {season.Personal} personal modifiers";
+        var counts = Words.Say("{0} common and {1} personal modifiers", season.Common, season.Personal);
         SeasonPageParts.Text(page._perkTemplate, content, counts, 16, Grey, TextAlignmentOptions.Bottom, 0, 18);
 
         var button = CommonToggles.Box(tile, CheckboxTemplate(page));
@@ -112,7 +112,7 @@ internal static class SeasonTiles
     /// <summary>For seasons without a logo in the game: the number, a logo or the name, and the description.</summary>
     private static void AddHeading(SeasonalCommonPerksState page, RectTransform content, Season season)
     {
-        var kind = season.Number is { } number ? $"SEASON {number}" : "CUSTOM SEASON";
+        var kind = season.Number is { } number ? Words.Say("SEASON {0}", number) : Words.Say("CUSTOM SEASON");
         var above = SeasonPageParts.Text(page._perkTemplate, content, kind, 20, Color.white, TextAlignmentOptions.Center, 0, 62);
         above.characterSpacing = 20;
 
@@ -131,16 +131,16 @@ internal static class SeasonTiles
         }
 
         if (season.Description is { } description)
-            SeasonPageParts.Text(page._perkTemplate, content, description, 16, page._title.color, TextAlignmentOptions.Bottom, 24, 44);
+            SeasonPageParts.Text(page._perkTemplate, content, Words.Find($"{season.Id} description") ?? description, 16, page._title.color, TextAlignmentOptions.Bottom, 24, 44);
     }
 
     private static void AddAddOns(SeasonalCommonPerksState page, RectTransform box, List<(string Name, int Count)> addOns, float y)
     {
         var strip = SeasonPageParts.Card(page._perkTemplate, box, Middle, y, Width * 2 + Gap, 70);
         var names = string.Join(", ", addOns.Select(a => $"{a.Name} ({a.Count})"));
-        SeasonPageParts.Text(page._perkTemplate, strip, "ADD-ONS", 18, page._title.color, TextAlignmentOptions.MidlineLeft, 24, 0);
+        SeasonPageParts.Text(page._perkTemplate, strip, Words.Say("ADD-ONS"), 18, page._title.color, TextAlignmentOptions.MidlineLeft, 24, 0);
         SeasonPageParts.Text(page._perkTemplate, strip, names, 16, Grey, TextAlignmentOptions.MidlineLeft, 150, 0);
-        SeasonPageParts.Text(page._perkTemplate, strip, "Always available", 16, Grey, TextAlignmentOptions.MidlineRight, 24, 0);
+        SeasonPageParts.Text(page._perkTemplate, strip, Words.Say("Always available"), 16, Grey, TextAlignmentOptions.MidlineRight, 24, 0);
     }
 
     private static SeasonalPersonalPerkView? CheckboxTemplate(SeasonalCommonPerksState page) =>
@@ -168,9 +168,9 @@ internal static class SeasonTiles
         if (_status is null) return;
         _status.text = chosen.Count switch
         {
-            0 => "No season selected.",
-            1 => $"{chosen[0].Name}, with its own values.",
-            _ => "Mixed. Where a modifier differs between seasons, you choose which one you want.",
+            0 => Words.Say("No season selected."),
+            1 => Words.Say("{0}, with its own values.", chosen[0].Name),
+            _ => Words.Say("Mixed. Where a modifier differs between seasons, you choose which one you want."),
         };
     }
 }

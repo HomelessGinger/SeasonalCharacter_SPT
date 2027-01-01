@@ -1,0 +1,188 @@
+{
+  // The modifiers of UNTAR Control in Czech. Some have the game's own texts. The rest is machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of "../Kord Breach/en.json".
+
+  // The season
+  "season description": "OSN je v Tarkově a zásoby docházejí",
+
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Bez pojištění",
+  "69c41a19cd28c936320a7523 description": "• Pojištění není dostupné",
+  // Supply Shortage
+  "6acc9ac83e6ce6f2e705a42d name": "Nedostatek zásob",
+  "6acc9ac83e6ce6f2e705a42d description": "• Tarkov se potýká s nedostatkem jídla, zdravotnického materiálu, velkých batohů a výbušnin",
+  // Smart PMCs
+  "6acc9d81bd0cb72e350ce7ac name": "Chytří PMC",
+  "6acc9d81bd0cb72e350ce7ac description": "• Rychlost rozvoje dovedností je zvýšena o 25 %",
+  // Peace Market
+  "6acc9c0bab6ccf4ead084fb9 name": "Mírový trh",
+  "6acc9c0bab6ccf4ead084fb9 description": "• Bleší trh se otevře, jakmile předáte Peacekeeperovi 15 litrů paliva, nebo 7 dní po získání tohoto modifikátoru\n• Platí se na něm eury, poplatky jsou 7 % a nevyžaduje žádnou úroveň",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofilie",
+  "69c3cd003ffdba4e68086bd7 description": "• Pravděpodobnost krvácení je zvýšena o 70 %",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporóza",
+  "69c3cddcfb79911cf20022d6 description": "• Pravděpodobnost zlomenin je zvýšena o 50 %\n• Pády z výšky způsobují o 50 % více poškození",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Tak to bolelo!",
+  "69c3d036042c81ad9209eeae description": "• Všechny lékárničky spotřebovávají 33 % zdrojů navíc",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Neschopný",
+  "69c3d21749d7d7c520026425 description": "• Rychlost rozvoje dovedností je snížena o 100 %",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polydipsie",
+  "69c3d2acfe3c5632e4045fe8 description": "• Hydratace je spotřebovávána o 25 % rychleji",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Chronický únavový syndrom",
+  "69c3d35feaf97663fb0bb367 description": "• Energie je spotřebovávána o 20 % rychleji",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Osobnostní vakuum",
+  "69c3d43030f896ebef0ed357 description": "• Není možné zvyšovat dovednost Charisma\n• Obchodníci prodávají vše včetně služeb s 50% přirážkou",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Čerstvé rány není možné odebrat do konce raidu",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alergický",
+  "69c3d6a9af28f094100fe128 description": "• Získáte alergii na 4 náhodné předměty z kategorie proviantů a léčiv",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Žádný bleší trh",
+  "69c3da8fc0e4deb02605f3c9 description": "• Obchodování s ostatními hráči na bleším trhu je vypnuté",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Třetí noha",
+  "69ce62886e199f4bbe0ab19b description": "• Pohyb je zpomalen o 2 %\n• Terapeutka prodává předměty o 5 % levněji",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Smolař",
+  "6a578ac032cea863f505beed description": "• Vaše štěstí může mít někdy hrozivé následky",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Vyčerpání",
+  "69c3ce913ffdba4e68086bdb description": "• Výdrž rukou a nohou je snížena o 20 bodů",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Rozbitý zabezpečený kontejner",
+  "69c3da13eaf97663fb0bb36d description": "• Zabezpečené kontejnery pojmou jen hotovost, klíče, psí známky, stimulanty, speciální vybavení, některé kontejnery a Battle Pass dokumenty",
+  // Coagulopathy
+  "6abe354ab9c8e746a10e3816 name": "Koagulopatie",
+  "6abe354ab9c8e746a10e3816 description": "• Každé krvácení se okamžitě změní na Těžké krvácení",
+  // Three-Fingered
+  "6abff35e2fbf92ee0b0e5da0 name": "Tříprstý",
+  "6abff35e2fbf92ee0b0e5da0 description": "• 15% pravděpodobnost upuštění zásobníku při přebíjení",
+  // Shaky Aim
+  "6ac032680362b792d409e34d name": "Roztřesené míření",
+  "6ac032680362b792d409e34d description": "• Míření delší než 3 vteřiny způsobuje třes rukou, bolest a tunelovou vizi",
+  // Extrovert
+  "6accbd15b225cf16f80033c1 name": "Extrovert",
+  "6accbd15b225cf16f80033c1 description": "• Rychlost rozvoje dovedností je při sólo hře v raidech snížena o 30 %",
+  // Schizo
+  "6ace3ece69ee666558048e51 name": "Schíza",
+  "6ace3ece69ee666558048e51 description": "• Vaše postava občas slyší neexistující zvuky",
+  // Loose Tongue
+  "6ace43460ccbdf9a30010857 name": "Prořízlá pusa",
+  "6ace43460ccbdf9a30010857 description": "• Vaše postava občas něco prohodí po provedení jakékoli akce",
+  // No Scav Runs
+  "6acf704f83a32465a9090a80 name": "Bez raidů za Scava",
+  "6acf704f83a32465a9090a80 description": "• Není možné hrát za Scava",
+  // No Repairs
+  "6ae1c34d13281a98c807284a name": "Žádné opravy",
+  "6ae1c34d13281a98c807284a description": "• Předměty není možné opravit u obchodníků",
+  // Deadline
+  "6b0703efba7b3c1bd50f023f name": "Konečný termín",
+  "6b0703efba7b3c1bd50f023f description": "• Do 30 dnů musíte dosáhnout libovolného konce příběhu. Pokud termín nestihnete, sezónní postava bude resetována",
+  // Zero to Hero
+  "6b086468822b55e1e9020c30 name": "Z nuly hrdinou",
+  "6b086468822b55e1e9020c30 description": "• Začínáte se zcela prázdnou postavou, bez bonusových předmětů",
+  // No Love from Fence
+  "6aec881f81ace8c719023dd6 name": "V nemilosti u Fence",
+  "6aec881f81ace8c719023dd6 description": "• Začínáte s reputací -7,0 u Fence",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maratonský běžec",
+  "69c3e8d8af28f094100fe130 description": "• Výdrž rukou a nohou je spotřebovávána o 25 % pomaleji",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Křovák",
+  "69c405a9d7a7b2ca660e0c56 description": "• Chůze vegetací vytváří o 75 % méně hluku a nezpomaluje pohyb",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Čas na džusík",
+  "69c406731d8aec4a2b0551bd description": "• Konzumace ananasového džusu ruské armády přidá efekt \"na lécích\" na 240 vteřin",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Pouliční daň",
+  "69c40cb782362c4aff041510 description": "• Jednou týdně vám někteří Scavové zaplatí vysoké výpalné",
+  "69c40cb782362c4aff041510 mail": "Pár místních Scavů tu pro vás tohle nechalo. Prý je to za to, aby byl klid.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "Střelec z Tarkova",
+  "69c40e131f8903ce7a06984c description": "• Začínáte s dovedností Odstřelovací pušky na 51. úrovni",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Dieta",
+  "69c40f9f9b5263783d0fe51d description": "• Všechny provianty spotřebovávají o 50 % méně zdrojů",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofilie",
+  "69c4116a383fc5c9ad03f3d1 description": "• Pravděpodobnost krvácení je snížena o 100 %",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hypodipsie",
+  "69c411d8883efd5e3b09ccab description": "• Hydratace je spotřebovávána o 50 % pomaleji",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polyfagie",
+  "69c412519b5263783d0fe520 description": "• Energie je spotřebovávána o 45 % pomaleji",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Pevné kosti",
+  "69c41632d7a7b2ca660e0c59 description": "• Pravděpodobnost zlomenin je snížena o 50 %\n• Pády z výšky způsobují o 30 % méně poškození",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protokol Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Začínáte se zabezpečeným kontejnerem Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protokol Kappa: váš zabezpečený kontejner je v příloze. Neztraťte ho.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Talent",
+  "6a578102e7737aa469066518 description": "• Rychlost rozvoje dovedností je zvýšena o 20 %",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Štastlivý",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Safecracker
+  "69c405332f253132020be099 name": "Kasař",
+  "69c405332f253132020be099 description": "• Mechanické klíče a přístupové karty mají 40% pravděpodobnost se neopotřebovat při použití",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Námořníkův stesk",
+  "69c40ae21d8aec4a2b0551c2 description": "• Konzumace plechovky ryb přidá efekt regenerace zdraví (+1) na 600 vteřin",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Mládí",
+  "69c40c0f5e9ce5a8970f6be9 description": "• Energie je spotřebovávána o 20 % pomaleji\n• Výdrž rukou a nohou je zvýšena o 25 bodů",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Héraklés",
+  "69c410831f8903ce7a06984f description": "• Začínáte s dovednostmi Síla a Vytrvalost na 20. úrovni",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Sprinter",
+  "69c41111cd28c936320a7520 description": "• Rychlost běhání je zvýšena o 15 %",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Průměrný",
+  "69ce64064e0a1c7ca20781d3 description": "• Všechny dovednosti postavy jsou nastaveny na 30. úroveň a není je možné zvyšovat",
+  // Heavyweight
+  "6abe333493a068fa5608a316 name": "Těžká váha",
+  "6abe333493a068fa5608a316 description": "• Pohyb je zpomalen o 5 %\n• Maximální nosnost je zvýšena o 30 kg (hranice přetížení je zvýšena o 5 kg)",
+  // Tap, Rack, Roll
+  "6ac02be7be64ac9f53035556 name": "Klepni, natáhni, pal",
+  "6ac02be7be64ac9f53035556 description": "• Začínáte s dovedností Odstraňování problémů na 40. úrovni\n• Odstranění závady zbraně už nevyžaduje její kontrolu",
+  // Friend's Extract
+  "6ac2ca8562fbcb5a1f060a7c name": "Kamarádův východ",
+  "6ac2ca8562fbcb5a1f060a7c description": "• V každém raidu za PMC je dostupný jeden východ pro Scavy navíc (pokud je lokace má)",
+  // Introvert
+  "6accc062173abe0c9d02ee0a name": "Introvert",
+  "6accc062173abe0c9d02ee0a description": "• Rychlost rozvoje dovedností je při sólo hře v raidech zvýšena o 30 %",
+  // Kleptomaniac
+  "6acf72a083a32465a9090a83 name": "Kleptoman",
+  "6acf72a083a32465a9090a83 description": "• Začínáte s dovedností Prohledat na 40. úrovni\n• Rychlost rozvoje této dovednosti je zvýšena o 100 %",
+  // Lockpicker
+  "6ad9c731ed908ed04708dddd name": "Šperhák",
+  "6ad9c731ed908ed04708dddd description": "• Umožní vám otevírat visací zámky na dveřích a kontejnerech pomocí multifunkčního nářadí",
+  // Peacekeeper's Insurance
+  "6ae1c2eb0fc988b86c0100b0 name": "Pojištění od Peacekeepera",
+  "6ae1c2eb0fc988b86c0100b0 description": "• Peacekeeper poskytuje pojištění výstroje za eura",
+  // Advanced Hideout
+  "6aec8d6ec7db33989c01d221 name": "Pokročilý úkryt",
+  "6aec8d6ec7db33989c01d221 description": "• Začínáte s postavenými zónami Úkrytu: Bitcoinová farma, Posilovna, Schránka pro Scavy a další",
+  // Fast Crafting
+  "6acf71e39f88b4fdb903ca3c name": "Rychlá výroba",
+  "6acf71e39f88b4fdb903ca3c description": "• Začínáte s dovedností Výroba na 40. úrovni\n• Rychlost rozvoje této dovednosti je zvýšena o 100 %",
+  // Enhanced Secure Container
+  "6b08665f822b55e1e9020c39 name": "Vylepšený zabezpečený kontejner",
+  "6b08665f822b55e1e9020c39 description": "• Začínáte se zabezpečeným kontejnerem Epsilon, ve kterém si předměty zachovají status Nalezeno v raidu i po smrti",
+  "6b08665f822b55e1e9020c39 mail": "Vylepšený zabezpečený kontejner: váš Epsilon je v příloze. Předměty si v něm zachovají status Nalezeno v raidu, i když zemřete.",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Body zdarma",
+  "8ed9fdc437c1844129fcff30 description": "• Cheat: dá 10000 bodů a nic jiného nedělá"
+}

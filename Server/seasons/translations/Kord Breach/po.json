@@ -1,0 +1,287 @@
+{
+  // The tasks and modifiers of Kord Breach in Portuguese. Most of the modifiers have the game's own texts. The rest is machine-translated for this mod, not official: corrections are welcome.
+  // How these files work is at the top of en.json. A text that's missing here is shown in the game's own words, or else in English.
+
+  // MODIFIERS
+  // No Insurance
+  "69c41a19cd28c936320a7523 name": "Sem Seguro",
+  "69c41a19cd28c936320a7523 description": "• Não é possível colocar itens no seguro antes da incursão",
+  // Handyman
+  "69c41a86383fc5c9ad03f3d5 name": "Faz-Tudo",
+  "69c41a86383fc5c9ad03f3d5 description": "• O tempo de fabricação de itens é reduzido em 50%\n• A habilidade Fabricação começa no nível 51",
+  // Seasoned PMCs
+  "69c41adf883efd5e3b09ccae name": "PMCs Experientes",
+  "69c41adf883efd5e3b09ccae description": "• Seu personagem ganha 25% mais experiência de incursão",
+  // Armor Shortage
+  "69ce5d9296f3b267fa08f137 name": "Escassez de Coletes",
+  "69ce5d9296f3b267fa08f137 description": "• Os comerciantes em Tarkov estão enfrentando uma escassez de coletes",
+  // Black Division
+  "69ce5e104e0a1c7ca20781c9 name": "Black Division",
+  "69ce5e104e0a1c7ca20781c9 description": "• Operadores da Black Division podem ser encontrados em locais específicos",
+  // Kord Breach Tasks
+  "3341473f14047c8323e617a0 name": "Tarefas de Kord Breach",
+  "3341473f14047c8323e617a0 description": "• As tarefas da temporada estão disponíveis, começando por Uninvited Guests - Part 1 do Prapor\n• Requer Black Division",
+  // No FiR for Hideout
+  "69ce5eb3e4b79de94a0d78c8 name": "Sem FiR para o Esconderijo",
+  "69ce5eb3e4b79de94a0d78c8 description": "• As zonas do esconderijo não exigem o status de Encontrado em Incursão",
+  // Hemophilia
+  "69c3cd003ffdba4e68086bd7 name": "Hemofilia",
+  "69c3cd003ffdba4e68086bd7 description": "• A chance de sangramento é aumentada em 25%",
+  // Osteoporosis
+  "69c3cddcfb79911cf20022d6 name": "Osteoporose",
+  "69c3cddcfb79911cf20022d6 description": "• A chance de fratura de membros é aumentada em 25%\n• Quedas de altura causam 20% mais dano",
+  // Well That Hurt!
+  "69c3d036042c81ad9209eeae name": "Cacete de agulha!",
+  "69c3d036042c81ad9209eeae description": "• O uso de kits médicos consome 25% mais recurso",
+  // Incompetent
+  "69c3d21749d7d7c520026425 name": "Incompetente",
+  "69c3d21749d7d7c520026425 description": "• Todas as habilidades do personagem progridem 25% mais lentamente (exceto Fuzis de Ferrolho)\n• Todas as habilidades do personagem só podem ser aumentadas até o nível 30 (exceto Fabricação)",
+  // Polydipsia
+  "69c3d2acfe3c5632e4045fe8 name": "Polidipsia",
+  "69c3d2acfe3c5632e4045fe8 description": "• A hidratação é consumida 15% mais rápido",
+  // Chronic Fatigue Syndrome
+  "69c3d35feaf97663fb0bb367 name": "Síndrome da Fadiga Crônica",
+  "69c3d35feaf97663fb0bb367 description": "• A energia é consumida 20% mais rápido",
+  // Personality Vacuum
+  "69c3d43030f896ebef0ed357 name": "Vácuo de Personalidade",
+  "69c3d43030f896ebef0ed357 description": "• A habilidade Carisma não pode ser aumentada\n• Todos os itens dos comerciantes custam 20% mais",
+  // Dr. Jekyll
+  "69c3d4e949d7d7c52002642a name": "Dr. Jekyll",
+  "69c3d4e949d7d7c52002642a description": "• Depois de obter o status de Ferimento Recente, ele não pode ser removido até o fim da incursão",
+  // Allergic
+  "69c3d6a9af28f094100fe128 name": "Alérgico",
+  "69c3d6a9af28f094100fe128 description": "• Você se torna alérgico a 3 itens aleatórios das categorias Provisões ou Medicamentos",
+  // No Flea Market
+  "69c3da8fc0e4deb02605f3c9 name": "Sem Mercado",
+  "69c3da8fc0e4deb02605f3c9 description": "• A negociação com jogadores no mercado está desativada",
+  // Marathon Runner
+  "69c3e8d8af28f094100fe130 name": "Maratonista",
+  "69c3e8d8af28f094100fe130 description": "• O consumo de fôlego dos braços e pernas é 20% mais lento",
+  // Bushborne
+  "69c405a9d7a7b2ca660e0c56 name": "Zé Moita",
+  "69c405a9d7a7b2ca660e0c56 description": "• Andar em vegetação gera 75% menos ruído e redução de velocidade",
+  // Juice Time
+  "69c406731d8aec4a2b0551bd name": "Hora do Suco",
+  "69c406731d8aec4a2b0551bd description": "• Consumir uma bebida de suco concede o efeito Analgésico por 60 segundos",
+  // Street Tax
+  "69c40cb782362c4aff041510 name": "Miliciano",
+  "69c40cb782362c4aff041510 description": "• Uma vez por semana, alguns Scavs pagam a você uma taxa de proteção",
+  "69c40cb782362c4aff041510 mail": "Alguns Scavs da região deixaram isto para você. Dizem que é para manter a paz.",
+  // The Tarkov Shooter
+  "69c40e131f8903ce7a06984c name": "O Atirador de Tarkov",
+  "69c40e131f8903ce7a06984c description": "• A velocidade de progressão da habilidade Fuzis de Ferrolho é aumentada em 100%\n• A habilidade Fuzis de Ferrolho começa no nível 25",
+  // Diet
+  "69c40f9f9b5263783d0fe51d name": "Dieta",
+  "69c40f9f9b5263783d0fe51d description": "• Todas as provisões consomem 50% menos recurso",
+  // Thrombophilia
+  "69c4116a383fc5c9ad03f3d1 name": "Trombofilia",
+  "69c4116a383fc5c9ad03f3d1 description": "• A chance de sangramento é reduzida em 25%",
+  // Hypodipsia
+  "69c411d8883efd5e3b09ccab name": "Hipodipsia",
+  "69c411d8883efd5e3b09ccab description": "• A hidratação é consumida 20% mais lentamente",
+  // Polyphagia
+  "69c412519b5263783d0fe520 name": "Polifagia",
+  "69c412519b5263783d0fe520 description": "• A energia é consumida 20% mais lentamente",
+  // Sturdy Bones
+  "69c41632d7a7b2ca660e0c59 name": "Ossos Resistentes",
+  "69c41632d7a7b2ca660e0c59 description": "• A chance de fratura de membros é reduzida em 25%\n• Quedas de altura causam 20% menos dano",
+  // Third Leg
+  "69ce62886e199f4bbe0ab19b name": "Tripé",
+  "69ce62886e199f4bbe0ab19b description": "• A velocidade de movimento é reduzida em 1%\n• Comprar itens da Therapist é 5% mais barato",
+  // Kappa Protocol
+  "69ce64fe6e199f4bbe0ab1a1 name": "Protocolo Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 description": "• Recebe imediatamente o contêiner seguro Kappa",
+  "69ce64fe6e199f4bbe0ab1a1 mail": "Protocolo Kappa: seu contêiner seguro está em anexo. Não o perca.",
+  // Prodigy
+  "6a578102e7737aa469066518 name": "Prodígio",
+  "6a578102e7737aa469066518 description": "• O ganho de experiência de habilidade é aumentado em 30%",
+  // Lucky
+  "6a5789f713792e2c7c0d2a5b name": "Sortudo",
+  "6a5789f713792e2c7c0d2a5b description": "• Audentes fortuna iuvat!",
+  // Unlucky
+  "6a578ac032cea863f505beed name": "Azarado",
+  "6a578ac032cea863f505beed description": "• Sua má sorte às vezes pode ter consequências graves",
+  // Exhaustion
+  "69c3ce913ffdba4e68086bdb name": "Exaustão",
+  "69c3ce913ffdba4e68086bdb description": "• O fôlego dos braços e pernas se recupera 20% mais lentamente\n• O fôlego dos braços e pernas é reduzido em 10",
+  // Safecracker
+  "69c405332f253132020be099 name": "Arrombador de Cofres",
+  "69c405332f253132020be099 description": "• Chaves mecânicas têm 25% de chance de não perder durabilidade ao serem usadas",
+  // Sailor's Nostalgia
+  "69c40ae21d8aec4a2b0551c2 name": "Nostalgia de Marinheiro",
+  "69c40ae21d8aec4a2b0551c2 description": "• Consumir peixe enlatado concede o efeito Regeneração de Saúde (+2) por 30 segundos",
+  // Youth
+  "69c40c0f5e9ce5a8970f6be9 name": "Jovem",
+  "69c40c0f5e9ce5a8970f6be9 description": "• O consumo de energia é 20% mais lento\n• O fôlego dos braços e pernas é aumentado em 10",
+  // Hercules
+  "69c410831f8903ce7a06984f name": "Hércules",
+  "69c410831f8903ce7a06984f description": "• As habilidades Força e Resistência começam no nível 15",
+  // Sprinter
+  "69c41111cd28c936320a7520 name": "Velocista",
+  "69c41111cd28c936320a7520 description": "• A velocidade de corrida é aumentada em 5%",
+  // Average
+  "69ce64064e0a1c7ca20781d3 name": "Meia Boca",
+  "69ce64064e0a1c7ca20781d3 description": "• Todas as habilidades do personagem são definidas no nível 25 e não podem ser aumentadas (exceto a habilidade Fabricação)",
+  // Underdog
+  "6a578b8c5372fb646802e5fa name": "Azarão",
+  "6a578b8c5372fb646802e5fa description": "• Você começou a temporada depois de todo mundo, mas ainda é cedo demais para te descartar fora da disputa.\n• +4 Pontos de Modificadores adicionais.",
+  // Broken Secure Container
+  "69c3da13eaf97663fb0bb36d name": "Contêiner Seguro Quebrado",
+  "69c3da13eaf97663fb0bb36d description": "• O contêiner seguro só pode ser preenchido com dinheiro, chaves, dogtags, equipamentos especiais, determinados contêineres e documentos do Battle Pass",
+  // Free Points
+  "8ed9fdc437c1844129fcff30 name": "Pontos Grátis",
+  "8ed9fdc437c1844129fcff30 description": "• Trapaça: concede 10000 pontos e não faz mais nada",
+
+  // TASKS
+
+  // Uninvited Guests - Part 1 (Prapor)
+  "6a4f528221e50974ab006f6f description": "Ah, é você. Bom ver que ainda está vivo... Alguém anda apagando meus homens, esquadrões inteiros de uma vez, tá me entendendo? Eles simplesmente somem do mapa. E ninguém fez exigência nenhuma! Vou encontrar os desgraçados responsáveis, disso não tenha dúvida. Mas agora tenho negócios que não podem esperar. Pode me ajudar? O mais urgente é um equipamento técnico que eu tinha que fazer chegar da costa até um cliente no norte. O plano era meus rapazes pegarem com um contato no porto e entregarem ao motorista do blindado. Mas não tivemos nenhuma notícia deles! Você pode procurar meus homens, ou pelo menos o pacote? Imagino que foram atacados em algum ponto da costa, então é por lá que você deve começar a procurar.",
+  "6a4f528221e50974ab006f6f finishMessage": "Obrigado por terminar o serviço. O cliente já estava esperando por esse equipamento. Agora podemos passar para a segunda parte dessa confusão e encontrar quem está caçando meus rapazes.",
+  "6a4f536ffbc8e969860a978a": "Encontre o Case com equipamento militar na Shoreline",
+  "43384ffe92152c7b498be62e": "Verifique o barraco ao lado da torre Sordi na Shoreline",
+  "807bed5ed66e720e558e2701": "Verifique o segundo andar da estação meteorológica na Shoreline",
+  "d700eb38581b05048f9afceb": "Verifique a usina hidrelétrica na Shoreline",
+  "b15d5ea68b9bec9b2a795ef6": "Leve o Case com equipamento militar ao Motorista do Blindado",
+
+  // Unanswered Calls (Therapist)
+  "6a4f83001b7350af050b2e1f description": "Meu jovem. Tenho certeza de que você já ouviu falar que uma equipe de especialistas de uma PMC desconhecida começou a operar em Tarkov. Segundo minhas informações, eles não são afiliados a nenhuma das facções locais, o que os torna potencialmente úteis. Eu gostaria de estabelecer contato com eles a respeito de um certo assunto. Não posso revelar os detalhes, e não vou pedir que você negocie. Tudo o que preciso é que você entregue uma carta com a minha proposta. Deixe a carta no balcão da recepção, no segundo andar da sede da TerraGroup. Procure não chamar atenção. Em hipótese alguma use sinalizadores ou cruze o caminho do motorista do Skier! Sua melhor opção é sair pela passagem subterrânea debaixo do arranha-céu próximo ou pelo antigo posto de controle da Emercom. E, naturalmente, o conteúdo da carta é confidencial. Eu saberei se você tentar abri-la.",
+  "6a4f83001b7350af050b2e1f finishMessage": "Você deixou a carta no lugar certo, não foi? Ninguém entrou em contato comigo ainda... Mas isso não é mais da sua conta. Aqui está a sua recompensa.",
+  "e11c872b9d943ead62ce13d4": "Esconda a carta da Therapist no balcão da recepção no segundo andar do escritório da TerraGroup na Ground Zero (Em uma única incursão)",
+  "33b5da213c796b5334f98eab": "Extraia do local pela saída Nakatani Basement Stairs ou Posto de Controle da Emercom (Em uma única incursão)",
+
+  // Uninvited Guests - Part 2 (BTR Driver)
+  "6a4f53f6be2cd3a87c0b708d description": "O Prapor já te deixou a par. Ouvi muito tiroteio vindo da costa, então eu não contaria com os rapazes dele terem escapado. Estou te esperando com essa caixa. É uma entrega importante!",
+  "6a4f54977f8bf26ebdf5efd0": "Obtenha e entregue o Case com equipamento militar",
+
+  // Cast the Net (Prapor)
+  "6a4f5a3d6bfb56d6de0b2dd8 description": "Certo, hora de levantar umas informações sobre esses filhos da puta. Você não topou com eles lá fora, topou? Ah, deixa pra lá. Provavelmente não teria muita coisa pra me contar mesmo. O que eu sei é que eles não são BEAR nem USEC, e que se interessam principalmente pelas instalações da TerraGroup. Mas preciso confirmar tudo isso. Você consegue montar uma vigilância nas rotas que esses caras provavelmente estão usando? Pelo que ouvi, eles evitam áreas abertas, então vá primeiro para a cidade. Lá você tem mais chance de encontrar alguma coisa. E verifique a costa também. Aqueles desgraçados deram um jeito de emboscar minha equipe por lá...",
+  "6a4f5a3d6bfb56d6de0b2dd8 finishMessage": "Escolheu bons lugares? Bom, vamos torcer pra alguma coisa morder a isca. Mais uma equipe minha da cidade acabou de parar de dar sinal, então mandei todos os outros ficarem na encolha por enquanto. Agora só nos resta esperar pra ver o que as suas câmeras vão pegar.",
+  "9701faf1cae457c0831ac231": "Coloque uma Câmera WI-FI no Ural ao lado da usina hidrelétrica na Shoreline",
+  "3f957c309e835aced460c597": "Coloque uma Câmera WI-FI na escavadeira no riacho perto da base dos contrabandistas na Shoreline",
+  "bcee43762846c3c9313c161a": "Coloque uma Câmera WI-FI na cabine do caminhão de carga ao lado da avenida Mira na Ground Zero",
+  "2e9c4cbd357ef2a577373b10": "Coloque uma Câmera WI-FI no ônibus amarelo no túnel subterrâneo na Ground Zero",
+
+  // Know Your Enemy (Prapor)
+  "6a4f5b7a5bf30a99be02698c description": "Até que enfim uma notícia boa, porra! Aqueles cuzões apareceram em algumas câmeras da cidade. Um esquadrão inteiro vestido de preto; o equipamento com certeza não é russo, mas também não parece coisa da USEC. Isso significa que alguém botou eles pra dentro pela fronteira, e com certeza não vieram pra cá com boas intenções, caralho. Precisamos revidar antes que eles cortem todas as nossas rotas. Pode me trazer um pouco do equipamento deles? Tenho um amigo que entende desse tipo de coisa. Talvez ele consiga nos dizer com quem estamos prestes a entrar em guerra. Vou precisar dos coletes à prova de balas ou dos coletes táticos deles.",
+  "6a4f5b7a5bf30a99be02698c finishMessage": "Excelente trabalho. Acho que ninguém além de você conseguiria derrubar combatentes desse nível agora. Quanto antes descobrirmos onde treinam soldados assim, e qual foi o desgraçado que resolveu mandá-los pra Tarkov, melhor... Quem quer que esteja por trás disso tem muitos recursos e ambições maiores ainda.",
+  "2d440023af8086eaf7206d6e": "Entregue qualquer Plate Carrier da Black Division",
+
+  // Reverse Gear (Prapor)
+  "6a4f5c207368e70cae00e6ec description": "Você não foi atrás de mais nenhum daqueles caras de preto, foi? Estamos na merda até o pescoço... Assim que entreguei o equipamento deles, recebi uma ligação. Do alto escalão. Me mandaram ficar fora disso, não enfrentar aquela unidade e retirar todos os pontos de observação. E quem é que vai responder pelos homens que eu perdi, hein? Me diz, aqueles ratos de retaguarda vão vir ocupar o lugar dos mortos? Mas não tem porra nenhuma que eu possa fazer. Se a gente continuar fuçando, vai ter consequências. Isso eles deixaram bem claro. Eles podem me varrer do mapa junto com tudo o que eu construí, e de quebra ainda acabam com você. Não duvide disso nem por um segundo. Então as câmeras têm que sair de lá. Você dá conta?",
+  "6a4f5c207368e70cae00e6ec finishMessage": "Isso virou uma puta de uma confusão, mas fazer o quê. Fique na sua e continue vivo. Com esses visitantes por aqui, Tarkov acabou de ficar muito mais perigosa.",
+  "2cc00f0e2608d1376c4da18c": "Recupere a Câmera WI-FI do Ural ao lado da usina hidrelétrica na Shoreline",
+  "41a3c9245c20c115c5f97930": "Entregue a câmera",
+  "597820c48cd85c65eb5801d8": "Recupere a Câmera WI-FI da escavadeira no riacho perto da base dos contrabandistas na Shoreline",
+  "a941ca3d691f19b368fe1ff7": "Entregue a câmera",
+  "e6e92d21587a2029cfae1e2c": "Recupere a Câmera WI-FI da cabine do caminhão de carga ao lado da avenida Mira na Ground Zero",
+  "a26b040febcd3dbb08a2fbb2": "Entregue a câmera",
+  "0970c1d42ad446ba3262f52d": "Recupere a Câmera WI-FI do ônibus amarelo no túnel subterrâneo na Ground Zero",
+  "73ed6fc3ac62ebf0e60bd1ba": "Entregue a câmera",
+
+  // Riding the Wave (Ragman)
+  "6a4f833633bd1e904c091ef2 description": "E aí, irmão! Nem vou perguntar se você topou com aqueles \"visitantes\" de uniforme preto. Já imaginava que você não veio aqui por acaso. Sabia que eu ia ter um trabalho pra você sobre isso, não sabia? Por todas as amostras que chegaram até mim, é óbvio que esses caras são profissionais de verdade. Então não me surpreende que tenha chovido gente pedindo equipamento com as mesmas características, ou pelo menos com a mesma camuflagem... Eu seria um idiota se deixasse uma oportunidade dessas escapar. Preciso de um inventário completo de tudo o que eles vestem. Com isso em mãos, posso montar minhas próprias versões, ou talvez até fazer uma cópia exata do kit inteiro deles. E não se preocupe, você vai ser o primeiro a botar as mãos nele! Só não me decepcione, tá bom?",
+  "6a4f833633bd1e904c091ef2 finishMessage": "Agora sim, é disso que eu tô falando! É meio estranho as placas balísticas estarem faltando... mas isso é só um detalhe. O importante é que você me trouxe tudo o que eu precisava. Valeu! Agora é a minha vez de trabalhar. Passe aqui de novo mais tarde, que vou ter uma novidade pra você.",
+  "e534660821534451853aebb2": "Entregue o item encontrado em incursão: Plate Carrier First Spear Siege-R Optimized M.A.S.S. (Black Division)",
+  "ce00911289ec8df9089e8ca4": "Entregue o item encontrado em incursão: Plate Carrier LV-119 Spiritus Systems (Black Division V2)",
+  "746a15b17a648b33b001fd52": "Entregue o item encontrado em incursão: Colete Plate Carrier Ferro Concepts FCPC V5 (Black Division)",
+  "6aa3298a1eb459458d3a6146": "Entregue o item encontrado em incursão: Colete balístico Spiritus Systems LV-119 (Black Division V1)",
+  "bc4c612bb38b06f356062ea4": "Entregue o item encontrado em incursão: Mochila Modular Tasmanian Tiger 45 Plus (MultiCam Black)",
+  "0d6a133957c64933c0a37b02": "Entregue o item encontrado em incursão: Mochila Mystery Ranch 2 Day Assault (Preta)",
+  "bcd585f6a4836f5fb909cf38": "Entregue o item encontrado em incursão: Mochila transversal Mystery Ranch NICE Frame",
+  "e60d28d93dbdd9295d743ffc": "Entregue o item encontrado em incursão: Máscara de gás Avon M53A1",
+  "36d35905b8ff8bbda1fffd41": "Entregue o item encontrado em incursão: Respirador Gentex Ops-Core SOTR",
+  "383f1df1b09f18b7f2e9e68e": "Entregue o item encontrado em incursão: Óculos balísticos Gatorz Specter MILSPEC",
+
+  // Key to Understanding (Fence)
+  "6a4f5eed0aba4eefcd0b1cc7 description": "Tenho certeza de que você já ouviu falar do novo jogador no pequeno conflito de Tarkov. Eu não ofereceria esse tipo de trabalho a qualquer um, mas essa unidade chamou minha atenção, e quero informações direto da fonte. É aí que você entra. Até agora, meu pessoal não conseguiu interceptar nenhum desses combatentes. É como se eles estivessem sempre na posição de vantagem e nunca desse pra pegá-los desprevenidos... O que significa que os riscos pra você serão maiores do que o normal. Mas quero saber mais sobre os objetivos e os planos deles e, ao contrário do Prapor, não tem ninguém que possa me mandar recuar. A primeira coisa de que precisamos é escutar as comunicações deles. Pra isso, preciso de chaves de criptografia recentes, que os líderes de esquadrão carregam consigo. Acha que consegue?",
+  "6a4f5eed0aba4eefcd0b1cc7 finishMessage": "Há quanto tempo você está carregando essas chaves? Logo, logo elas não vão servir mais. Passe pra cá. Te chamo quando tiver reunido mais informações.",
+  "622bbb73975c1f929ffe0461": "Obtenha Chaves de criptografia da Black Division",
+  "bf0f91f318d9dfec67f4430e": "Entregue o item encontrado",
+
+  // What's in the Bag? (Fence)
+  "6a4f5f87c72b01b42201fc68 description": "Seus códigos acabaram sendo úteis, então você fez por merecer uma pequena recompensa. Os operadores de rádio deles detectaram o sinal não autorizado bem rápido e entraram em silêncio de rádio. Mesmo assim, pelo menos agora temos algo com que trabalhar. Essa unidade realiza várias operações por dia. Todas as que interceptamos envolviam a retirada de documentos e materiais da TerraGroup. Eles também falaram em destruir algumas instalações que eu nem sabia que existiam. Se bem que talvez, àquela altura, eles já tivessem descoberto a escuta e estivessem só falando merda pra gente. De qualquer forma, agora preciso de uma amostra dos materiais que eles estão tentando tirar da cidade. Precisamos descobrir se vale mesmo a pena gastar recursos com esses dados. Me traga algo de valor, e você não vai se decepcionar com a recompensa.",
+  "6a4f5f87c72b01b42201fc68 finishMessage": "Então é esse tipo de maleta que eles usam pra transportar documentos confidenciais? Pelo jeito, estão tirando tanto material que nem os contêineres seguros dão mais conta. Ou talvez achem que com essas maletas têm mais chance de passar parte dos dados pela fronteira. Sei lá, porra. Não suma. Ainda vai ter muito mais trabalho pra você.",
+  "b1fd9c83bc8ac0cb896e6b1a": "Encontre uma Maleta com documentos em incursão",
+  "196db518c2a763fcf0be5674": "Entregue o item encontrado",
+
+  // Forbidden Knowledge (Fence)
+  "6a4f5fda45f72a73f3089a8a description": "Gostei dos documentos que você me trouxe. Mas vai ter muito mais informação nos dispositivos de armazenamento digital, e esses com certeza estão sendo evacuados junto com aquelas pastinhas. Podem até estar etiquetados ou lacrados de alguma forma. Por enquanto, não estou disposto a arriscar meu próprio pessoal, então esse trabalho é seu. Não acho que você tenha muita chance de encontrar os acampamentos deles, então o plano continua o mesmo: interceptá-los nas áreas que você já conhece e torcer por um bom saque. Me traga todo disco rígido com dados que encontrar. Alguma pergunta?",
+  "6a4f5fda45f72a73f3089a8a finishMessage": "Isso basta por enquanto. Dá até pra se perguntar se sobra alguma coisa nessas instalações da TerraGroup depois que esses operativos terminam de saqueá-las. Com tantos dados assim, é óbvio que eles já tinham informações detalhadas sobre todas as instalações da TerraGroup: localizações, códigos de acesso e todo o resto. Coisas que nem eu tenho. E aqueles boatos sobre instalações desconhecidas na região? No fim das contas, não eram papo furado, porra.",
+  "dc0650d0b2509bcdcfbae996": "Obtenha unidades 14-4 KORD SSD",
+  "acce49e5f6c8740328a5d758": "Entregue as informações encontradas",
+
+  // Sheep in Wolf's Clothing (Fence)
+  "6a4f602f02d214b87f065c40 description": "Hora de trabalhar pra valer. Consegui descobrir a localização de uma das instalações que ninguém conhece além desses operativos. E, se meus cálculos estiverem certos, eles mesmos ainda não passaram por lá. Vou mandar meu próprio pessoal para esse local. Você não achou mesmo que eu ia deixar você entrar na minha operação, achou? Não se preocupe, ainda tenho um trabalho pra você. Aceite, e não vai se arrepender. Pra que meus rapazes entrem e saiam sem problemas, precisamos manter esses operativos distraídos e criar um pouco de caos. Imagino que a esta altura você já tenha juntado uma boa quantidade do equipamento deles, não? Use-o pra bagunçar a operação deles.",
+  "6a4f602f02d214b87f065c40 finishMessage": "Era exatamente disso que eu precisava. Meu pessoal já está a caminho, mas separei a sua parte com antecedência, então pode ir buscar. Mais uma coisa. Talvez meus rapazes precisem de alguém pra dar cobertura, então é melhor você manter contato.",
+  "f8e9707d2ac1adeb9fe83707": "Elimine operativos da Black Division enquanto veste um Plate Carrier da Black Division",
+
+  // Final Stretch (Fence)
+  "6a4f64f1ca96a0831f08433a description": "Ainda bem que você não sumiu. Mesmo com a sua ajuda, eles deram um jeito de descobrir meu pessoal. Foram todos mortos, até o último, no caminho de volta, enquanto atravessavam um trecho da rota pelo centro da cidade. Mas, antes disso, minha equipe informou que tinha encontrado um laptop resistente com uma proteção bem séria. Durante o ataque, meus rapazes deveriam escondê-lo em um dos esconderijos secretos que ficam ali no centro. Não tenho motivo pra duvidar deles, então o equipamento ainda deve estar lá. Verifique esses esconderijos, encontre o laptop e traga pra mim. O que quer que esteja guardado em uma instalação lacrada da TerraGroup como aquela vai valer muito, mesmo que não diretamente.",
+  "6a4f64f1ca96a0831f08433a finishMessage": "Você não viu os corpos do meu pessoal perto dos esconderijos? Então eles conseguiram atrair aqueles operativos pra longe antes de cair. Isso é bom. Não sou um trambiqueiro qualquer. Quando faço um acordo, eu cumpro. Sua recompensa já está esperando. Vá buscar.",
+  "6a4f64f1ca96a0831f08433a failMessage": "Ainda bem que não confio em gente de fora. Você teve uma rara chance de trabalhar comigo e jogou tudo fora por causa de uma merda ingênua que o Mechanic te contou. Eu devia ter previsto isso. Some daqui, merc.",
+  "b90d51bef00228bca2339d1a": "Encontre o laptop no esconderijo do Fence na Streets of Tarkov",
+  "0a8398bd9116a29b5e1e703d": "Entregue o item encontrado",
+
+  // Consequences of Our Decisions (Mechanic)
+  "6a4f658002d214b87f065c47 description": "Olá. Sei que você tem trabalhado com o Fence ultimamente. Não vou te dar sermão sobre os riscos de lidar com ele, mas há algo que preciso dizer. De alguma forma, ele conseguiu localizar instalações da TerraGroup que nunca foram mencionadas em lugar nenhum, e agora está retirando materiais e equipamentos de lá. Pense no que pode estar escondido em lugares assim, se até experimentos com humanos e vírus mortais foram mais fáceis de descobrir do que essas instalações secretas. O Fence parou de se importar com o mundo lá fora há muito tempo e, para ser sincero, eu também já não sinto que faço parte dele. Mas isso não significa que o bom senso deva ser jogado pela janela. Colocar materiais como esses nas mãos de alguém que os venderia a qualquer um disposto a pagar é um risco enorme. Se quiser, leia esses documentos você mesmo primeiro. Vou te dar as chaves para tentar quebrar a criptografia. Espero que você faça a escolha certa e traga esse laptop para mim.",
+  "6a4f658002d214b87f065c47 finishMessage": "Fico feliz que você esteja do meu lado. Por um tempo, achei que você fosse mesmo vender os dados para o Fence. Para ser sincero, isso não teria me surpreendido, considerando o rumo que este mundo está tomando... Mas pessoas como você me dão esperança de que ainda possamos consertar parte disso tudo sem matar uns aos outros no processo.",
+  "6a4f658002d214b87f065c47 failMessage": "Não acredito que você tenha feito essa escolha conscientemente. Talvez tenha se precipitado, ou talvez tenha subestimado as consequências. Agora só nos resta torcer para que aquela instalação e os dados que ela continha fossem confidenciais por outros motivos que não o perigo ou a importância deles. Se bem que, para dizer a verdade, nem eu acredito nisso...",
+  "229d1a927bbc1d087b6cf9d5": "Descriptografe os dados do laptop da instalação secreta",
+  "40c8444efce3b3feaccd4de1": "Leia os dados recuperados do laptop do Fence",
+  "877b551afd428c25d30b94ba": "Entregue o laptop",
+
+  // Desperate Assault (Mechanic)
+  "6a4f789e78d54a8494027cbf description": "Olá. Não posso mais ignorar isso. Há pouco tempo conversamos sobre os materiais que a Black Division vem retirando de Tarkov. Na época você já tomou sua decisão, mas estou pedindo sua ajuda mais uma vez. Segundo minhas informações, esses operativos expulsaram todas as outras forças do laboratório da TerraGroup, e agora voltam lá regularmente. Talvez estejam procurando alguma coisa, ou talvez estejam esvaziando o lugar por completo. De qualquer forma, para nós isso não passa de um risco. E se a única razão pela qual a cidade ainda não foi reduzida a escombros for uma simples pasta cinza com uma fórmula química dentro? Prefiro não testar essa teoria na própria pele. Precisamos limpar a instalação, ou pelo menos atrasar a operação da Black Division. Vou fornecer todos os recursos que puder, mas preciso que você participe diretamente.",
+  "6a4f789e78d54a8494027cbf finishMessage": "Não sei o quanto mudamos o equilíbrio geral de forças. De qualquer forma, não é hora de baixar a guarda. Vou fazer o possível para descobrir mais sobre como as forças deles são coordenadas. Aviso você assim que encontrar uma pista promissora.",
+  "40180d6f502dd8d90f687a9d": "Elimine operativos da Black Division em The Lab",
+
+  // Stay Clear of Blast Zone (Jaeger)
+  "6a4f8365d46563d5d90b6ccc description": "Venha, sente-se, não adianta ficar aí de pé... Você não topou com aqueles soldados de preto no caminho pra cá, topou? Ótimo. O Partisan cruzou com eles há pouco tempo, enquanto recuava, e mal escapou com vida. É preciso fazer alguma coisa a respeito deles, ou isso vai acabar mal. E não estou falando de pilhagem, como os Scavs fazem. Essa é uma ameaça muito mais séria. Esses soldados são mais perigosos do que qualquer outro que já enfrentamos. E é exatamente por isso que seria um erro enfrentá-los de frente. Não é à toa que os caçadores montam armadilhas em vez de partir pra cima dos lobos com uma faca. Esses soldados vivem vasculhando os arredores do nosso sanatório. É lá que vamos atingi-los. Preciso que você coloque cargas de TNT em todas as entradas do terreno. O Partisan vai tomar posição na floresta próxima e acabar com o grupo depois que as explosões fizerem o trabalho delas.",
+  "6a4f8365d46563d5d90b6ccc finishMessage": "Acho que eu mesmo ouvi algumas dessas explosões. Parece que o Partisan acertou as contas com os que o atacaram da última vez. É preciso conhecer o inimigo, e é preciso conhecer os próprios limites. Desta vez deu certo, mas isso não vai acabar por aqui. Então se cuide, e não saia procurando encrenca.",
+  "313fd1ce1f0b5a2f57b83810": "Coloque um Tijolo TNT TP-200 na brecha oeste da cerca do Sanatório na Shoreline",
+  "e3b1f2de749b1faa0cf54833": "Coloque um Tijolo TNT TP-200 na brecha norte da cerca do Sanatório na Shoreline",
+  "e665588f840c29b786b9a306": "Coloque um Tijolo TNT TP-200 na brecha leste da cerca do Sanatório na Shoreline",
+
+  // Break the Chain (Mechanic)
+  "6a4f79d1b62a467c220e4acd description": "Voltando à nossa operação. Localizei as fontes das transmissões de rádio. Esses pontos de sinal não existiam antes, e a posição deles sugere que alguém construiu uma rede inteira de estações repetidoras para dar cobertura total a uma área grande. Não vi esses repetidores com meus próprios olhos, mas estou convencido de que fazem parte da infraestrutura da Black Division. Eles os usam para coordenar operações e para que todos os esquadrões saibam o tempo todo o que está acontecendo. Em Tarkov, isso dá a eles uma vantagem enorme, e é uma vantagem que podemos tirar. Você vai ajudar? Verifique os pontos altos e preste atenção especial às estruturas mais altas: antenas, torres, chaminés, qualquer coisa do tipo. Em algum lugar lá em cima, a Black Division instalou as estações repetidoras. Leve uma luneta e procure dois rádios montados juntos como uma única unidade. Quando encontrá-los, destrua-os.",
+  "6a4f79d1b62a467c220e4acd finishMessage": "Ótimo trabalho, amigo. Vamos torcer para que isso os atrase, pelo menos por um tempo.",
+  "6a6005143f5f3400df29df08": "Destrua o transmissor na chaminé da fábrica perto do canteiro de obras inacabado na Customs",
+  "6a6005291934f2a1dc8149fe": "Destrua o transmissor na torre de transmissão de energia na Customs",
+  "6a600538ae3ecd4fe4cd0dc3": "Destrua o transmissor no topo da montanha na Woods",
+  "6a60053cfb7fdb4890ce1cf6": "Destrua o transmissor na torre de celular na Woods",
+
+  // Digital Puzzle (Mechanic)
+  "6a4f7a63e41198323708563b description": "Acho que descobri o que eles estão procurando. Cada um dos laptops que a Black Division vem recolhendo nas instalações da TerraGroup contém fragmentos de algum tipo de código de acesso... Pode ser uma chave universal, ou talvez um comando usado para ativar um protocolo especial. O padrão só fica visível depois de uma primeira etapa de descriptografia e, mesmo assim, só em alguns dos laptops. Eu simplesmente não tenho tempo para processar dados suficientes sozinho, então não consigo fazer isso sem a sua ajuda. Se quiser descobrir o que a Black Division realmente quer, procure os laptops com o selo deles. Preciso que você faça a descriptografia inicial, basicamente aplicando as primeiras \"chaves\", antes que eu assuma a parte principal do hackeamento. Vou te passar as instruções. Quando terminar, transfira os dados para qualquer dispositivo de armazenamento adequado e traga para mim. Vou pagar pelo seu trabalho, encontrando ou não todas as respostas.",
+  "6a4f7a63e41198323708563b finishMessage": "Obrigado por trazer essas unidades. Já analisei os dados de vários dos laptops que recuperamos e conversei sobre eles com o Elektronik. Eu estava errado quanto a ser um protocolo. Acho que é simplesmente um banco de dados distribuído. Mas, ao contrário dos sistemas comerciais do mundo da TI, esse banco de dados foi construído de um jeito bem diferente. A TerraGroup claramente sacrificou desempenho e acessibilidade em favor de segurança em camadas e de um amplo sistema de controle de acesso. Quase parece que eles prefeririam perder os dados para sempre a deixá-los cair nas mãos de outra pessoa. Então receio que não terei nada de interessante para te contar até ter tempo de me aprofundar muito mais nesses laptops.",
+  "12632684c21f7e8c5d232e9f": "Entregue os dados de um Laptop resistente da Black Division",
+
+  // Price for Information (Lightkeeper)
+  "a5b9dd7702fe93d59a6ecdb5": "Use a viagem da Shoreline para Lighthouse (Em uma única incursão)",
+  "daa0a73915a25ad6a5107c0b": "Use a viagem da Lighthouse para Reserve (Em uma única incursão)",
+  "d4ac418897df5e5c2ba40bce": "Use a viagem da Reserve para Woods (Em uma única incursão)",
+  "3e752f0963c137ebc42dd735": "Elimine quaisquer 10 alvos, exceto os da Black Division, enquanto completa os outros objetivos",
+
+  // In the Name of Humanity... (Lightkeeper)
+  "6a4f82d2c871d92f960543c6 description": "Você quer ver o quadro completo, mas esquece que ainda é apenas uma ferramenta. Para saber mais, terá de se elevar acima da situação e esquecer os lados do conflito que você conhece. Tem certeza de que está pronto para isso? Então ouça com atenção a sua próxima tarefa. Você deve seguir as instruções à risca. Primeiro, recupere o objeto do Contêiner 14 no estacionamento do Ultra. Para isso, restabeleça a energia na estação de energia, depois suba até o Burger Spot e encontre o painel oculto no banheiro. Use no painel o cartão marcado com #11SR e então desça até a sala segura da TerraGroup no estacionamento. Ela fica ao lado da escada rolante da OLI e da brecha na parede do estacionamento. Lá dentro há uma alavanca que abrirá o Contêiner 14. O contêiner em si está no estacionamento, embaixo da IDEA, ao lado da saída para a estação de energia. Procure o contêiner verde com a marca da TerraGroup. Depois de recuperar a maleta, siga para o centro da cidade. Vá até o restaurante no terceiro andar do Hotel Pinewood. Deixe a maleta na varanda. Em seguida, dispare um sinalizador amarelo perto do bonde que afundou no subsolo. E lembre-se: não pode haver testemunhas. Conduza a operação à noite e não deixe vivo ninguém que possa ter visto você. Quando tudo estiver feito, volte até mim.",
+  "77290e11928c2ae37676e2a9": "Elimine quaisquer alvos no período de 20:00 até 08:00 na Interchange (Em uma única incursão)",
+  "866bf719f6365b5196afb0b3": "Encontre o painel oculto de cartão de acesso no banheiro do Burger Spot na Interchange (Em uma única incursão)",
+  "bb79b288bb6be0e773534022": "Encontre a sala segura oculta da TerraGroup na Interchange (Em uma única incursão)",
+  "54bd37365a37aa668bf6ad49": "Encontre e acesse o Contêiner 14 na Interchange (Em uma única incursão)",
+  "08ef80dd2e1fe09de81d30db": "Pegue o Case de fibra de carbono do Contêiner 14 (Em uma única incursão)",
+  "14b2e6fd6c15ae04b0ecd15e": "Use a viagem da Interchange para Streets of Tarkov (Em uma única incursão)",
+  "7002d9c7e7322c1851882c6d": "Elimine quaisquer alvos no período de 20:00 até 08:00 na Streets of Tarkov (Em uma única incursão)",
+  "befcb03860765559ce0263ae": "Esconda o Case de fibra de carbono na varanda do 3º andar do restaurante do Hotel Pinewood na Streets of Tarkov (Em uma única incursão)",
+  "512a0cfeadf04665648d276a": "Dispare um sinalizador amarelo no bonde que afundou no esgoto na Streets of Tarkov (Em uma única incursão)",
+
+  // ...for the Good of the Chosen (Lightkeeper)
+  "6a8d4ea68a0ba8e3c5036b95 description": "Você quer ver o quadro completo, mas esquece que ainda é apenas uma ferramenta. Para saber mais, terá de se elevar acima da situação e esquecer os lados do conflito que você conhece. Tem certeza de que está pronto para isso? Então ouça com atenção a sua próxima tarefa. Você deve seguir as instruções à risca. Primeiro, recupere o objeto do Contêiner 14 no estacionamento do Ultra. Para isso, restabeleça a energia na estação de energia, depois suba até o Burger Spot e encontre o painel oculto no banheiro. Use no painel o cartão marcado com #11SR e então desça até a sala segura da TerraGroup no estacionamento. Ela fica ao lado da escada rolante da OLI e da brecha na parede do estacionamento. Lá dentro há uma alavanca que abrirá o Contêiner 14. O contêiner em si está no estacionamento, embaixo da IDEA, ao lado da saída para a estação de energia. Procure o contêiner verde com a marca da TerraGroup. Depois de recuperar a maleta, siga para o centro da cidade. Vá até o restaurante no terceiro andar do Hotel Pinewood. Deixe a maleta na varanda. Em seguida, dispare um sinalizador amarelo perto do bonde que afundou no subsolo. E lembre-se: não pode haver testemunhas. Conduza a operação à noite e não deixe vivo ninguém que possa ter visto você. Quando tudo estiver feito, volte até mim.",
+  "0638b515eaf091c77466060b": "Apresente-se ao Lightkeeper",
+
+  // Historical Prospects (Lightkeeper)
+  "c984ee1ad51886a001e712a5": "Elimine 3 operadores PMC no período de 22:00-08:00 na Customs",
+  "d6eadd47466a63949ea6910f": "Esconda 3 dogtags de PMC no quarto marcado na Customs",
+  "7438c8bd06323dcf6965cb2b": "Elimine 3 operadores PMC no período de 22:00-08:00 na Woods",
+  "164510d8d6dbd6acdd2702f5": "Esconda 3 dogtags de PMC no círculo marcado da vila abandonada na Woods",
+  "2184c8dcf015e8ba1b5b283a": "Elimine 3 operadores PMC no período de 22:00-08:00 na Streets of Tarkov",
+  "acac7fc973280b7042c80363": "Esconda 3 dogtags de PMC no círculo marcado do apartamento no segundo andar da rua Nikitskaya 8 na Streets of Tarkov"
+}
